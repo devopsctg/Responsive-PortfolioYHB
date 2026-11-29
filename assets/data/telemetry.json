@@ -1,48 +1,13 @@
 {
-  "generated_at": "2026-11-28T15:11:37Z",
+  "generated_at": "2026-11-29T03:28:19Z",
   "github": {
     "followers": 153,
     "public_repos": 31,
-    "bugbounty_lab101_stars": 586
+    "bugbounty_lab101_stars": 587
   },
   "contributions": {
-    "total_last_year": 2972,
+    "total_last_year": 2979,
     "days": [
-      {
-        "date": "2025-11-23",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-11-24",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-11-25",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-11-26",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-11-27",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-11-28",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-11-29",
-        "count": 0,
-        "level": 0
-      },
       {
         "date": "2025-11-30",
         "count": 0,
@@ -1860,8 +1825,13 @@
       },
       {
         "date": "2026-11-28",
-        "count": 3,
+        "count": 10,
         "level": 1
+      },
+      {
+        "date": "2026-11-29",
+        "count": 0,
+        "level": 0
       }
     ]
   },
@@ -1886,7 +1856,20 @@
       "state": "closed",
       "merged": true
     },
+    "redcanaryco/atomic-red-team#3504": {
+      "state": "open",
+      "merged": false,
+      "approvals": 0
+    },
     "magicsword-io/LOLRMM#253": {
+      "state": "closed",
+      "merged": true
+    },
+    "soxoj/maigret#3513": {
+      "state": "closed",
+      "merged": true
+    },
+    "soxoj/maigret#3514": {
       "state": "closed",
       "merged": true
     },
