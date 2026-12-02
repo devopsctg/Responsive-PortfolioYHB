@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-02T01:29:00Z",
+  "generated_at": "2026-12-02T12:54:56Z",
   "github": {
     "followers": 153,
     "public_repos": 33,
     "bugbounty_lab101_stars": 590
   },
   "contributions": {
-    "total_last_year": 3019,
+    "total_last_year": 3026,
     "days": [
       {
         "date": "2025-11-30",
@@ -1840,13 +1840,13 @@
       },
       {
         "date": "2026-12-01",
-        "count": 16,
+        "count": 18,
         "level": 2
       },
       {
         "date": "2026-12-02",
-        "count": 0,
-        "level": 0
+        "count": 5,
+        "level": 1
       }
     ]
   },
@@ -1909,6 +1909,14 @@
       "approvals": 0
     },
     "Azure/Azure-Sentinel#15693": {
+      "state": "closed",
+      "merged": true
+    },
+    "projectdiscovery/nuclei#8378": {
+      "state": "closed",
+      "merged": true
+    },
+    "projectdiscovery/nuclei#8379": {
       "state": "closed",
       "merged": true
     },

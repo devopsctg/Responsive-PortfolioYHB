@@ -107,7 +107,7 @@
 </div>
 <div aria-label="Research impact summary" class="rkpi-grid">
 <div class="rkpi-card">
-<div class="rkpi-val" id="kpiMergedCount">16</div>
+<div class="rkpi-val" id="kpiMergedCount">18</div>
 <div class="rkpi-lbl" data-i18n="kpi-merged-lbl">Merged Upstream PRs</div>
 </div>
 <div class="rkpi-card">
@@ -255,18 +255,18 @@
 <section aria-label="Upstream Traceability Matrix" class="matrix-section">
 <div class="matrix-header">
 <div class="rkicker" data-i18n="matrix-kicker"><i aria-hidden="true" class="bi bi-table"></i> Upstream Traceability Matrix</div>
-<span class="sync-pill" data-i18n="matrix-sync-pill" id="telemetrySyncBadge">Snapshot: 2026-11-28</span>
+<span class="sync-pill" data-i18n="matrix-sync-pill" id="telemetrySyncBadge">Snapshot: 2026-12-02</span>
 </div>
 <div class="matrix-toolbar">
 <div aria-label="Filter PRs by status" class="matrix-filters" role="group">
-<button aria-pressed="true" class="mfilt-btn active" data-filter="all" type="button">All (<span class="mfilt-count">14</span>)</button>
-<button aria-pressed="false" class="mfilt-btn" data-filter="merged" type="button">Merged (<span class="mfilt-count">8</span>)</button>
+<button aria-pressed="true" class="mfilt-btn active" data-filter="all" type="button">All (<span class="mfilt-count">16</span>)</button>
+<button aria-pressed="false" class="mfilt-btn" data-filter="merged" type="button">Merged (<span class="mfilt-count">10</span>)</button>
 <button aria-pressed="false" class="mfilt-btn" data-filter="approved" type="button">Approved (<span class="mfilt-count">3</span>)</button>
 <button aria-pressed="false" class="mfilt-btn" data-filter="review" type="button">In Review (<span class="mfilt-count">3</span>)</button>
 </div>
 <div class="matrix-search-wrap">
 <input aria-label="Filter upstream matrix" class="matrix-search" id="matrixSearch" placeholder="Filter repo, T-code, Sigma, KQL..." type="search"/>
-<span class="matrix-meta" id="matrixCount">Showing 14 / 14</span>
+<span class="matrix-meta" id="matrixCount">Showing 16 / 16</span>
 </div>
 </div>
 <div class="table-wrap">
@@ -350,6 +350,18 @@
 <td><a href="https://github.com/Azure/Azure-Sentinel/pull/15693" rel="noopener" target="_blank">Azure/Azure-Sentinel #15693</a></td>
 <td data-i18n="matrix-r12-dom">Sentinel KQL Hunting</td>
 <td data-i18n="matrix-r12-scope">Windows OpenSSH indirect execution (21-case ADX · 24/24 CI)</td>
+<td><span class="pipe-status status-merged" data-i18n="matrix-status-merged"><i aria-hidden="true" class="bi bi-check-circle-fill"></i> MERGED</span></td>
+</tr>
+<tr data-pr="projectdiscovery/nuclei#8378" data-status="merged">
+<td><a href="https://github.com/projectdiscovery/nuclei/pull/8378" rel="noopener" target="_blank">projectdiscovery/nuclei #8378</a></td>
+<td data-i18n="matrix-r15-dom">Go Scanner Core (Nuclei)</td>
+<td data-i18n="matrix-r15-scope">Preserve template markers &amp; DSL casing in <code>case-insensitive</code> word matchers</td>
+<td><span class="pipe-status status-merged" data-i18n="matrix-status-merged"><i aria-hidden="true" class="bi bi-check-circle-fill"></i> MERGED</span></td>
+</tr>
+<tr data-pr="projectdiscovery/nuclei#8379" data-status="merged">
+<td><a href="https://github.com/projectdiscovery/nuclei/pull/8379" rel="noopener" target="_blank">projectdiscovery/nuclei #8379</a></td>
+<td data-i18n="matrix-r16-dom">Go Scanner Core (Nuclei)</td>
+<td data-i18n="matrix-r16-scope">Fix <code>AND</code>/<code>OR</code> semantics on non-bool results &amp; marker errors in <code>MatchDSLWithOptions</code></td>
 <td><span class="pipe-status status-merged" data-i18n="matrix-status-merged"><i aria-hidden="true" class="bi bi-check-circle-fill"></i> MERGED</span></td>
 </tr>
 <tr data-pr="NVIDIA/garak#2357" data-status="review">

@@ -37,6 +37,8 @@ TRACKED_PRS = [
     "SigmaHQ/sigma#6323",
     "SigmaHQ/sigma#6585",
     "Azure/Azure-Sentinel#15693",
+    "projectdiscovery/nuclei#8378",
+    "projectdiscovery/nuclei#8379",
     "NVIDIA/garak#2357",
 ]
 
