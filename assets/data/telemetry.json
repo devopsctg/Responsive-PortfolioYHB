@@ -1,48 +1,13 @@
 {
-  "generated_at": "2026-12-05T15:18:26Z",
+  "generated_at": "2026-12-06T15:21:45Z",
   "github": {
     "followers": 153,
     "public_repos": 36,
     "bugbounty_lab101_stars": 591
   },
   "contributions": {
-    "total_last_year": 3064,
+    "total_last_year": 3074,
     "days": [
-      {
-        "date": "2025-11-30",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-01",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-02",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-03",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-04",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-05",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-06",
-        "count": 0,
-        "level": 0
-      },
       {
         "date": "2025-12-07",
         "count": 0,
@@ -1860,7 +1825,12 @@
       },
       {
         "date": "2026-12-05",
-        "count": 7,
+        "count": 13,
+        "level": 2
+      },
+      {
+        "date": "2026-12-06",
+        "count": 4,
         "level": 1
       }
     ]
