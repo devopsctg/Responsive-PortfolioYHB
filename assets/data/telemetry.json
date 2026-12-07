@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:41:41Z",
+  "generated_at": "2026-12-07T18:48:23Z",
   "github": {
     "followers": 154,
     "public_repos": 36,
@@ -1878,6 +1878,10 @@
       "state": "closed",
       "merged": true
     },
+    "soxoj/maigret#3629": {
+      "state": "closed",
+      "merged": true
+    },
     "elastic/detection-rules#6946": {
       "state": "open",
       "merged": false,
@@ -1907,6 +1911,10 @@
       "merged": true
     },
     "projectdiscovery/nuclei#8379": {
+      "state": "closed",
+      "merged": true
+    },
+    "nih-at/libzip#678": {
       "state": "closed",
       "merged": true
     },

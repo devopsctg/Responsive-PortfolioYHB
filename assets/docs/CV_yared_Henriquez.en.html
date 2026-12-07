@@ -193,7 +193,7 @@
               href="mailto:yared.henriquezb@gmail.com">yared.henriquezb@gmail.com</a></p>
           <p>Portfolio: <a href="https://dev101x.online/">dev101x.online</a> | Research Hub: <a
               href="https://dev101x.online/research/">dev101x.online/research/</a></p>
-          <p>GitHub: <a href="https://github.com/DevCop95">github.com/DevCop95</a> (#16 in Colombia) | LinkedIn: <a
+          <p>GitHub: <a href="https://github.com/DevCop95">github.com/DevCop95</a> (#15 in Colombia) | LinkedIn: <a
               href="https://www.linkedin.com/in/yared-dev">linkedin.com/in/yared-dev</a></p>
         </div>
       </header>
@@ -204,8 +204,8 @@
             DevCop95</strong>) pursuing an M.Sc. in Artificial Intelligence at the Universitat de Barcelona. Recognized
           in <strong>Microsoft Security Response Center (MSRC) Special Mentions (2027)</strong>, specializing in
           Offense-to-Defense detection engineering across <strong>Sigma</strong>, <strong>Microsoft Sentinel
-            KQL</strong>, and <strong>Elastic EQL</strong>, with <strong>18+ merged upstream PRs</strong> in
-          <strong>ProjectDiscovery Nuclei</strong>, <strong>LOLBAS</strong>, <strong>Microsoft Azure Sentinel</strong>,
+            KQL</strong>, and <strong>Elastic EQL</strong>, with <strong>20+ merged upstream PRs</strong> in
+          <strong>ProjectDiscovery Nuclei</strong>, <strong>nih-at/libzip</strong>, <strong>LOLBAS</strong>, <strong>Microsoft Azure Sentinel</strong>,
           <strong>Red Canary Atomic Red Team</strong>, <strong>LOLRMM</strong>, and <strong>Maigret</strong>, and
           defensive kernel-handle tooling
           formally cited by <strong>The Chinese University of Hong Kong (CUHK ITSC)</strong>. Experienced across
@@ -277,13 +277,16 @@
             defeating OpenSSH first-match-wins overrides (12/12 TP &amp; 0/9 FP in ADX, 24/24 CI), KeePass
             discovery/staging tests (T1555.005), safe Defender disk-exhaustion emulation in <code>%TEMP%</code> (T1685),
             and custom AnyDesk client detection rules (T1219).</li>
-          <li><strong>ProjectDiscovery Nuclei (#8378, #8379 &mdash; Merged), Multi-SIEM &amp; AI/OSINT:</strong> Fixed
+          <li><strong>ProjectDiscovery Nuclei (#8378, #8379) &amp; nih-at/libzip (#678) &mdash; Merged:</strong> Fixed
             Go core matcher engine defects in <strong>Nuclei</strong> (preserving template markers/DSL expressions in
-            <code>case-insensitive</code> word matchers and fixing <code>AND</code>/<code>OR</code> condition semantics
-            in <code>MatchDSLWithOptions</code>); approved detections in <strong>Elastic #6946</strong> (Approved
-            &times;2) and <strong>SigmaHQ #6310 / #6323</strong> (Approved); active reviews in <strong>SigmaHQ
-              #6585</strong>, <strong>Atomic #3504</strong>, and <strong>NVIDIA/garak #2357</strong>; plus <strong>9
-              merged PRs in <code>soxoj/maigret</code></strong>.</li>
+            <code>case-insensitive</code> word matchers and <code>AND</code>/<code>OR</code> condition semantics in
+            <code>MatchDSLWithOptions</code>) and hardened C integer/window seek overflow bounds in
+            <strong>libzip</strong> (<code>UNSIGNED_PLUS_SIGNED_FITS_CAPPED</code> &amp; <code>zip_source_window.c</code>,
+            verified under ASan/UBSan); approved detections in <strong>Elastic #6946</strong> (Approved &times;2) and
+            <strong>SigmaHQ #6310 / #6323</strong> (Approved); active reviews in <strong>AOMediaCodec/libavif
+              #3518/#3520</strong>, <strong>SigmaHQ #6585</strong>, <strong>Atomic #3504</strong>, and
+            <strong>NVIDIA/garak #2357</strong>; plus <strong>10 merged PRs in <code>soxoj/maigret</code></strong>
+            (incl. <code>#3629</code>).</li>
           <li><strong>Security Tooling Author:</strong> Creator of <code>bugbounty-lab101</code> (590+ GitHub stars,
             scope-gated bug bounty workflow), <code>pullgoscript</code> (Go/Assembly headless Windows audit &amp;
             fuzz-tested <code>127.0.0.1</code> console), <code>shodan_reconsx</code> (passive Shodan CTL enumerator),
@@ -324,7 +327,7 @@
         <p><strong>Detection Engineering &amp; Threat Research:</strong> Sigma, KQL (Microsoft Sentinel / MDE), Elastic
           EQL, MITRE ATT&amp;CK, Atomic Red Team, Sysmon / ETW, Win32 Internals, Penetration Testing, Bug Bounty, OWASP
           Top 10.</p>
-        <p><strong>Programming &amp; Applied AI Security:</strong> Python, Go (Golang), PowerShell, Bash, JavaScript
+        <p><strong>Programming &amp; Applied AI Security:</strong> Python, Go (Golang), C, PowerShell, Bash, JavaScript
           (ES6+), SQL, AI Agents &amp; MCP Security, LLM Guardrails, Claude Code.</p>
         <p><strong>Fullstack &amp; Cloud:</strong> Docker, Linux, Git / GitHub Actions, Laravel, Django, Flask, Vue.js,
           PostgreSQL, MySQL, Cloudflare Workers, Supabase, Salesforce.</p>

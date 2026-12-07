@@ -32,6 +32,7 @@ TRACKED_PRS = [
     "magicsword-io/LOLRMM#253",
     "soxoj/maigret#3513",
     "soxoj/maigret#3514",
+    "soxoj/maigret#3629",
     "elastic/detection-rules#6946",
     "SigmaHQ/sigma#6310",
     "SigmaHQ/sigma#6323",
@@ -39,6 +40,7 @@ TRACKED_PRS = [
     "Azure/Azure-Sentinel#15693",
     "projectdiscovery/nuclei#8378",
     "projectdiscovery/nuclei#8379",
+    "nih-at/libzip#678",
     "NVIDIA/garak#2357",
 ]
 
