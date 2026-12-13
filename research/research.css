@@ -65,6 +65,7 @@ a { color: inherit; text-decoration: none; transition: color .25s ease, border-c
 button { font: inherit; border: 0; background: none; color: inherit; cursor: pointer; }
 code, pre { font-family: var(--fm); }
 :not(pre) > code { overflow-wrap: anywhere; }
+.prose :is(a, p, li) { overflow-wrap: anywhere; }
 [hidden] { display: none !important; }
 
 ::selection { background: var(--accent); color: var(--on-accent); }
@@ -168,7 +169,8 @@ code, pre { font-family: var(--fm); }
 }
 .rtitle {
   font-size: clamp(2.1rem, 4.4vw, 3.4rem);
-  font-weight: 800; line-height: 1.08; letter-spacing: -.035em;
+  font-weight: 700; line-height: 1.08; letter-spacing: -.04em;
+  text-wrap: balance; overflow-wrap: anywhere;
   margin-bottom: 1.25rem;
   max-width: 24ch;
 }
@@ -176,7 +178,8 @@ code, pre { font-family: var(--fm); }
 .rlead {
   font-size: clamp(1rem, 1.35vw, 1.15rem);
   color: var(--ink2);
-  max-width: 72ch;
+  max-width: 70ch;
+  text-wrap: pretty;
   margin-bottom: 1.75rem;
 }
 
@@ -186,6 +189,7 @@ code, pre { font-family: var(--fm); }
 }
 .rmeta-pill {
   display: inline-flex; align-items: center; gap: .45rem;
+  max-width: 100%; overflow-wrap: anywhere; line-height: 1.5;
   padding: .38rem .85rem;
   background: var(--surface); border: 1px solid var(--line); border-radius: 50px;
   font-family: var(--fm); font-size: .7rem; color: var(--ink2);
@@ -312,7 +316,7 @@ code, pre { font-family: var(--fm); }
   padding: .24rem .65rem; border-radius: 50px;
   background: var(--bg2); border: 1px solid var(--line); color: var(--ink);
 }
-.hub-card h2 { font-size: 1.45rem; font-weight: 800; line-height: 1.2; letter-spacing: -.025em; margin: .85rem 0 .65rem; }
+.hub-card h2 { font-size: 1.45rem; font-weight: 700; line-height: 1.2; letter-spacing: -.025em; margin: .85rem 0 .65rem; text-wrap: balance; overflow-wrap: anywhere; }
 .hub-telemetry {
   font-family: var(--fm); font-size: .68rem; color: var(--muted);
   margin-bottom: .85rem; display: flex; flex-wrap: wrap; align-items: center; gap: .45rem;
@@ -765,7 +769,13 @@ table.rtable tr:last-child td { border-bottom: 0; }
   }
 }
 @media (max-width: 640px) {
-  .rkpi-grid, .rmethod-strip { grid-template-columns: 1fr; }
+  .rmethod-strip { grid-template-columns: 1fr; }
+  .rkpi-card { padding: .85rem; }
+  .rkpi-lbl { letter-spacing: .035em; line-height: 1.45; }
+  .rhero { padding-bottom: 2rem; margin-bottom: 2rem; }
+  .rtitle { font-size: clamp(1.75rem, 8vw, 2.25rem); }
+  .rmeta-row { gap: .45rem; }
+  .rmeta-pill { border-radius: var(--r-sm); }
   .rnav { padding: .65rem 4vw; gap: .5rem; overflow-x: clip; max-width: 100vw; box-sizing: border-box; }
   .nlogo { font-size: 1.15rem; white-space: nowrap; }
   .rnav-actions { gap: .45rem; flex-wrap: nowrap; flex-shrink: 0; }

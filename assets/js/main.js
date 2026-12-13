@@ -36,11 +36,11 @@ document.addEventListener('DOMContentLoaded', () => {
             "nav-contact": "Contacto",
             "nav-cta": "Hablemos",
             "hero-title-main": "Security Researcher",
-            "hero-title-sub": "Detection Engineering, seguridad ofensiva &amp; IA aplicada",
-            "hero-copy": "Investigador de seguridad ofensiva y detección (<strong>DevCop95 / Dev101x</strong>). Reconocido en <strong>Microsoft MSRC Special Mentions (2027)</strong>, cierro el ciclo completo <strong>Offense &rarr; Emulation &rarr; Detection</strong> con contribuciones mergeadas en <strong>ProjectDiscovery Nuclei</strong>, <strong>libzip</strong>, <strong>LOLBAS</strong>, <strong>Microsoft Azure Sentinel</strong>, <strong>Atomic Red Team</strong>, <strong>LOLRMM</strong> y <strong>Maigret</strong>, monitorización citada por <strong>CUHK ITSC</strong> y pentesting en Henkel.",
-            "hero-btn-research": "Leer Deep Dives",
+            "hero-title-sub": "Detection Engineering, seguridad ofensiva e IA aplicada",
+            "hero-copy": "Investigo cómo detectar amenazas y convierto los resultados en herramientas de código abierto. He contribuido a <strong>Microsoft Sentinel</strong>, <strong>LOLBAS</strong> y <strong>Atomic Red Team</strong>.",
+            "hero-btn-research": "Ver investigaciones",
             "hero-btn-portfolio": "Ver portafolio",
-            "hero-stat-exp": "PRs upstream mergeados",
+            "hero-stat-exp": "PRs aceptados en código abierto",
             "hero-stat-tech": "LOLBAS &middot; Atomic &middot; Sigma &middot; KQL &middot; EQL",
             "hero-stat-time": "GitHub Colombia &middot; committers.top",
             "about-label": "01 - Sobre mí",
@@ -160,7 +160,7 @@ document.addEventListener('DOMContentLoaded', () => {
             "portfolio-pullgo-header": "Systems Security Engineering · Go &amp; Assembly",
             "portfolio-pullgo-tag": "Windows Audit &amp; Hardened Console · Go + Assembly",
             "portfolio-pullgo-copy": "Toolkit en Go y Assembly para auditoría headless de exposición de credenciales en Windows orientada a equipos Blue Team y CI, junto a una consola endurecida en <code>127.0.0.1</code> con pruebas de fuzzing sobre guardas <code>Host</code>/<code>Origin</code> y análisis estático con <code>gosec</code>.",
-            "portfolio-research-cta": "Leer Deep Dives",
+            "portfolio-research-cta": "Ver investigaciones",
             "portfolio-lolbas-title": "Upstream Security Research · Contribuciones Oficiales",
             "portfolio-lolbas-project-tag": "Upstream Security Research · MITRE ATT&amp;CK T1685 · T1202 · T1059 · T1555.005 · T1219",
             "portfolio-lolbas-project-title": "LOLBAS, Nuclei, libzip, Azure Sentinel, Atomic Red Team, LOLRMM &amp; Maigret",
@@ -237,7 +237,7 @@ document.addEventListener('DOMContentLoaded', () => {
             "nav-cta": "Let's Talk",
             "hero-title-main": "Security Researcher",
             "hero-title-sub": "Detection Engineering, offensive security &amp; applied AI",
-            "hero-copy": "Offensive security &amp; detection researcher (<strong>DevCop95 / Dev101x</strong>). Recognized in <strong>Microsoft MSRC Special Mentions (2027)</strong>, closing the full <strong>Offense &rarr; Emulation &rarr; Detection</strong> loop with merged contributions in <strong>ProjectDiscovery Nuclei</strong>, <strong>libzip</strong>, <strong>LOLBAS</strong>, <strong>Microsoft Azure Sentinel</strong>, <strong>Atomic Red Team</strong>, <strong>LOLRMM</strong> and <strong>Maigret</strong>, defensive monitoring cited by <strong>CUHK ITSC</strong>, and pentesting at Henkel.",
+            "hero-copy": "I research how to detect threats and turn my findings into open-source tools. I’ve contributed to <strong>Microsoft Sentinel</strong>, <strong>LOLBAS</strong> and <strong>Atomic Red Team</strong>.",
             "hero-btn-research": "Read Deep Dives",
             "hero-btn-portfolio": "View Portfolio",
             "hero-stat-exp": "merged upstream PRs",
@@ -723,7 +723,7 @@ document.addEventListener('DOMContentLoaded', () => {
     syncThemeIcon();
 
     // ─── MOBILE MENU ─────────────────────────────────────────────────────────
-    const desktopNavQuery = window.matchMedia('(min-width: 901px)');
+    const desktopNavQuery = window.matchMedia('(min-width: 1081px)');
     const openMenu = () => {
         if (!mobileMenu) return;
         mobileMenu.scrollTop = 0;
