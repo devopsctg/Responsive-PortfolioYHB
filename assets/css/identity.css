@@ -1,0 +1,64 @@
+/* Shared by the portfolio, research pages and 404. */
+:root {
+  color-scheme: light;
+  --bg: #f8f7f4;
+  --bg2: #efeeec;
+  --surface: #fff;
+  --ink: #151517;
+  --ink2: #363638;
+  --muted: #615f63;
+  --accent: #b5241c;
+  --accent2: #931b14;
+  --on-accent: #fff;
+  --line: #dad8d5;
+  --nav-bg: rgba(248,247,244,.96);
+  --nav-border: var(--line);
+  --shadow: 0 12px 36px rgba(22,19,18,.04);
+  --glow: 0 0 24px rgba(203,42,30,.05);
+  --code-bg: #151517;
+  --code-ink: #f1efed;
+  --code-border: #303033;
+  --fh: 'Bricolage Grotesque', 'Segoe UI', sans-serif;
+  --fm: 'DM Mono', Consolas, monospace;
+  --ease: cubic-bezier(.23,1,.32,1);
+  --ease-in: cubic-bezier(.65,0,.35,1);
+  --glass: blur(20px) saturate(150%);
+  --r-sm: 5px;
+  --r-md: 8px;
+  --r-lg: 12px;
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0c0d0f;
+  --bg2: #18191d;
+  --surface: #121316;
+  --ink: #f6f4f0;
+  --ink2: #c5c5c8;
+  --muted: #a1a1a8;
+  --accent: #ff574b;
+  --accent2: #ff796f;
+  --on-accent: #120909;
+  --line: #292a2f;
+  --nav-bg: rgba(12,13,15,.95);
+  --shadow: 0 14px 36px rgba(0,0,0,.12);
+  --code-bg: #090a0d;
+  --code-border: #26272c;
+}
+
+.nlogo {
+  display: inline-flex;
+  align-items: center;
+  font: 800 1.5rem/1 var(--fh);
+  letter-spacing: -.05em;
+  white-space: nowrap;
+  color: var(--ink);
+}
+.nlogo::before {
+  content: '';
+  width: 1.12em;
+  height: .91em;
+  margin-right: .32em;
+  background: var(--accent);
+  clip-path: polygon(8% 0, 51% 47%, 51% 55%, 8% 100%, 0 86%, 34% 51%, 0 14%, 8% 0, 8% 100%, 50% 100%, 50% 84%, 100% 84%, 100% 100%, 8% 100%);
+}
+.nlogo em { font-style: normal; }

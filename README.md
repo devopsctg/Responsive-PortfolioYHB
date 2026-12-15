@@ -9,7 +9,7 @@
 - **Offense-to-Defense Research Hub (`/research/`)** — Casos de estudio de ingeniería de detección (*Windows OpenSSH* y *BigDiskBuster / fsutil.exe*), diagramas arquitectónicos SVG adaptativos al tema, resaltado de sintaxis sin dependencias (KQL, Sigma YAML, Elastic EQL, PowerShell, Bash, Regex), enlaces `#` por sección, matriz de cobertura MITRE ATT&CK y tabla interactiva filtrable de PRs upstream.
 - **Feed RSS (`/research/feed.xml`)** — Sindicación RSS 2.0 enlazada vía `<link rel="alternate">` en todas las páginas.
 - **Snapshot automático de telemetría** — Workflow diario en GitHub Actions (`scripts/update_telemetry.py` → `assets/data/telemetry.json`) que actualiza métricas de GitHub, calendario de contribuciones y estado de PRs upstream sin depender de rate limits en cliente (con fallback en vivo).
-- **Dark / Light mode** — Inicialización síncrona (`assets/js/theme-init.js`) respetando `prefers-color-scheme` y persistencia en `localStorage`, con transiciones de vista suaves.
+- **Identidad Dev101x** — Portada panorámica, prompt de terminal, capítulos numerados y enlaces a las contribuciones de [DevCop95](https://github.com/DevCop95). El tema oscuro se usa en la primera visita. La selección de tema se conserva en `localStorage` y se comparte con las páginas de investigación.
 - **i18n ES / EN completo** — Cambio de idioma dinámico con localización de fechas, calendario de contribuciones, `aria-label` y persistencia en `localStorage`.
 - **Project Showcase Deck & Carrusel de Certificaciones** — Deck interactivo accesible con navegación por teclado/tabs y modal lightbox para credenciales HTB (con verificación y enlaces PDF).
 - **Seguridad & SEO** — CSP estricta (`script-src 'self'`), hashes SRI en CDN CSS, `/.well-known/security.txt` (RFC 9116), página personalizada `404.html`, tarjetas Open Graph `1200×630` dedicadas, JSON-LD (`Person`, `ProfilePage`, `CollectionPage`, `TechArticle`, `BreadcrumbList`) y `sitemap.xml`.
@@ -20,13 +20,13 @@
 
 | # | Sección | Contenido |
 |---|---------|-----------|
-| 01 | About | Perfil profesional, Ranking `#16` GitHub Colombia (`committers.top`), Open Source Colombia y `cYHBernews` |
-| 02 | Research & Deep Dives | Pipeline `Offense → Emulation → Detection → Verification`, casos de estudio y acceso al Research Hub + RSS |
-| 03 | Skills | Detection Engineering & Threat Emulation, Offensive & Applied AI Security, Systems/Security y Web/Data |
-| 04 | Resume | Experiencia laboral (Henkel, EXIA S.A.S, Google Affiliate, Consultoría) y Educación (M.Sc. IA Universitat de Barcelona, UTB) |
-| 05 | Portfolio | Deck de 7 proyectos (Upstream Research, `bugbounty-lab101`, `BDB-Guardian`, `pullgoscript`, `dev101x-pentest-lab`, `dev101_bot`, Social Proof), proyectos destacados y certificaciones/tecnologías |
-| 06 | Services | Detection Engineering & Threat Emulation, AI Security & SecOps Automation, Pentesting & Security Engineering |
-| 07 | Contact | Enlaces directos email, LinkedIn, Hack The Box, CV en inglés (PDF) y WhatsApp |
+| 01 | Investigación | Casos de estudio, metodología de validación, archivo de investigación y RSS |
+| 02 | Proyectos | Contribuciones en siete repositorios, proyectos propios, perfiles, certificaciones y tecnologías |
+| 03 | Sobre mí | Perfil, reconocimiento de Microsoft MSRC, clasificación de GitHub Colombia y comunidad de código abierto |
+| 04 | Habilidades | Detección de amenazas, seguridad de IA, sistemas y desarrollo web |
+| 05 | Trayectoria | Experiencia profesional y formación universitaria |
+| 06 | Servicios | Ingeniería de detección, seguridad de IA y evaluación de seguridad |
+| 07 | Contacto | Correo, LinkedIn, Hack The Box, CV en inglés (PDF) y WhatsApp |
 
 ---
 
@@ -44,6 +44,7 @@ Responsive-PortfolioYHB/
 ├── .github/workflows/
 │   └── update-telemetry.yml                    ← Action diaria para actualizar telemetry.json
 ├── scripts/
+│   ├── social-cards.cjs                        ← Generador de vistas previas e icono de inicio
 │   └── update_telemetry.py                     ← Script Python stdlib para métricas y PRs
 ├── research/
 │   ├── index.html                              ← Offense-to-Defense Research Hub
@@ -55,6 +56,7 @@ Responsive-PortfolioYHB/
 │   └── bigdiskbuster-fsutil-defense-evasion/
 │       └── index.html                          ← Deep Dive 02 (T1685 · BDB-Guardian · Atomic · EQL)
 └── assets/
+    ├── css/identity.css                        ← Colores, tipografía y marca compartidos
     ├── css/style.css                           ← Estilos principales + contraste WCAG AA
     ├── js/
     │   ├── theme-init.js                       ← Inicialización síncrona de tema (sin inline JS)
@@ -70,6 +72,10 @@ Responsive-PortfolioYHB/
 ```
 
 ---
+
+## Vista previa local
+
+Desde la raíz del proyecto, ejecuta `python -m http.server 8000 --bind 127.0.0.1` y abre [el portafolio](http://127.0.0.1:8000/).
 
 ## CV en inglés
 

@@ -37,7 +37,7 @@ function projectMarks(marks, accent) {
         <g opacity=".5"><path d="M0 90H163M0 38H49L101 90M0 142H49L101 90M163 90H258"/>
         <circle cx="266" cy="90" r="7"/></g><circle cx="49" cy="38" r="4" fill="${accent}"/>
       </svg>
-      <img src="${src}" alt="" width="${size}" height="${size}" style="display:block;position:relative;box-sizing:border-box;padding:${size*.18}px;object-fit:contain;background:#fdfcf9;border:2px solid #d3cec5;border-radius:50%;margin:0 auto;box-shadow:0 7px 18px #06080812">
+      <img src="${src}" alt="" width="${size}" height="${size}" style="display:block;position:relative;box-sizing:border-box;padding:${size*.18}px;object-fit:contain;background:#18191d;border:2px solid #36363b;filter:grayscale(1) brightness(1.35);border-radius:50%;margin:0 auto;box-shadow:0 7px 18px #06080812">
       <div style="margin-top:14px;font-size:26px;font-weight:600;letter-spacing:-.02em">${name}</div>
       ${key === 'atomic' ? '<div style="font-size:20px;opacity:.78">Red Canary</div>' : ''}
     </div>`;
@@ -50,14 +50,16 @@ const fonts = process.env.CARD_FONTS
 
 function layout({slug, lines, marks}) {
   const home = slug === 'home';
-  const ink = home ? '#0c0d0e' : '#eae7e0';
-  const accent = home ? '#005c38' : '#00e87a';
-  const paper = home ? '#f3f0ea' : '#060808';
-  const face = home ? 184 : 64;
+  const ink = '#f6f4f0';
+  const accent = '#ff574b';
+  const paper = '#0c0d0f';
+  const face = home ? 164 : 64;
+  const mountain = data('assets/img/relay.webp', 'image/webp');
   const avatar = `<img src="${photo}" width="${face}" height="${face}" style="border-radius:50%;outline:2px solid ${accent};outline-offset:${home ? 7 : 4}px" alt="">`;
-  const brand = `<div style="font-size:38px;font-weight:800;letter-spacing:-.045em">Dev<span style="color:${accent}">101x</span></div>`;
+  const brand = `<div style="font-size:38px;font-weight:800;letter-spacing:-.045em"><span style="color:${accent};font-family:monospace">&gt;_</span> Dev101x</div>`;
   return `<!doctype html><html lang="en"><head><meta charset="utf-8">${fonts}</head>
 <body style="margin:0;overflow:hidden;color:${ink};background:${paper};font-family:Bricolage,'Bricolage Grotesque',sans-serif">
+  <img src="${mountain}" width="1200" height="630" style="position:absolute;inset:0;object-fit:cover;object-position:70% center;opacity:.32" alt="">
   <svg width="1200" height="630" style="position:absolute;inset:0" fill="${accent}">
     <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="15" cy="15" r="1.35" opacity=".15"/></pattern>
     <path d="M0 0h380v630H0z M820 0h380v630H820z" fill="url(#dots)"/>
@@ -80,6 +82,9 @@ async function render() {
   let sitemap = read('sitemap.xml');
   try {
     const page = await chrome.newPage();
+    await page.setViewport({width:180, height:180});
+    await page.setContent('<body style="margin:0;background:#0c0d0f">' + read('assets/img/dev101x.svg') + '</body>');
+    await page.screenshot({path:'assets/img/dev101x-180.png'});
     await page.setViewport({width:1200, height:630});
     for (const card of cards) {
       await page.setContent(layout(card));

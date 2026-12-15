@@ -7,7 +7,7 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://dev101x.online/assets/img/og-home.jpg?v=0edd0ec9a90f</image:loc>
+      <image:loc>https://dev101x.online/assets/img/og-home.jpg?v=098b100bd336</image:loc>
       <image:title>Yared Henriquez (Dev101x / DevCop95) - Detection Engineering &amp; AI Security Researcher</image:title>
       <image:caption>Security Researcher specializing in Detection Engineering (Offense-to-Defense) and Applied AI Security in Colombia.</image:caption>
     </image:image>
@@ -28,7 +28,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://dev101x.online/assets/img/og-research-hub.jpg?v=7e89c78b5171</image:loc>
+      <image:loc>https://dev101x.online/assets/img/og-research-hub.jpg?v=fc7d4cc3aa88</image:loc>
       <image:title>Dev101x Offense-to-Defense Research Hub</image:title>
       <image:caption>Detection Engineering case studies, MITRE ATT&amp;CK mapping, and Upstream Traceability Matrix.</image:caption>
     </image:image>
@@ -39,7 +39,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://dev101x.online/assets/img/og-research-openssh.jpg?v=9127ebaf0a5b</image:loc>
+      <image:loc>https://dev101x.online/assets/img/og-research-openssh.jpg?v=bcf710c3c7a1</image:loc>
       <image:title>Windows OpenSSH Indirect Execution &amp; Pure-RE2 First-Match-Wins Bypass</image:title>
       <image:caption>Pre-auth KnownHostsCommand vs. post-auth PermitLocalCommand, -F/.ssh/config lineage, and 19-case ADX validation.</image:caption>
     </image:image>
@@ -50,7 +50,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://dev101x.online/assets/img/og-research-bigdiskbuster.jpg?v=b575e46a4cfa</image:loc>
+      <image:loc>https://dev101x.online/assets/img/og-research-bigdiskbuster.jpg?v=dd513403c7b4</image:loc>
       <image:title>Defender Disk-Exhaustion DoS (fsutil.exe / BigDiskBuster) to Multi-SIEM &amp; Kernel Handles</image:title>
       <image:caption>BDB-Guardian Win32 handle correlation (cited by CUHK ITSC), LOLBAS #525, Atomic #3439, Sigma #6310, and Elastic #6946.</image:caption>
     </image:image>

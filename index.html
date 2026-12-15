@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es" data-theme="light">
+<html lang="es" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -22,8 +22,8 @@
     <meta property="og:url" content="https://dev101x.online/">
     <meta property="og:title" content="Yared Henriquez · Security Researcher | Dev101x">
     <meta property="og:description" content="Investigación en ciberseguridad, ingeniería de detección e IA aplicada. Proyectos de código abierto y artículos técnicos de Yared Henriquez.">
-    <meta property="og:image" content="https://dev101x.online/assets/img/og-home.jpg?v=0edd0ec9a90f">
-    <meta property="og:image:secure_url" content="https://dev101x.online/assets/img/og-home.jpg?v=0edd0ec9a90f">
+    <meta property="og:image" content="https://dev101x.online/assets/img/og-home.jpg?v=098b100bd336">
+    <meta property="og:image:secure_url" content="https://dev101x.online/assets/img/og-home.jpg?v=098b100bd336">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:type" content="image/jpeg">
@@ -37,7 +37,7 @@
     <meta name="twitter:url" content="https://dev101x.online/">
     <meta name="twitter:title" content="Yared Henriquez · Security Researcher | Dev101x">
     <meta name="twitter:description" content="Investigación en ciberseguridad, ingeniería de detección e IA aplicada. Proyectos de código abierto y artículos técnicos de Yared Henriquez.">
-    <meta name="twitter:image" content="https://dev101x.online/assets/img/og-home.jpg?v=0edd0ec9a90f">
+    <meta name="twitter:image" content="https://dev101x.online/assets/img/og-home.jpg?v=098b100bd336">
     <meta name="twitter:image:alt" content="Yared Henriquez · Security Researcher · Dev101x">
     <meta name="twitter:site" content="@Devcop101">
     <meta name="twitter:creator" content="@Devcop101">
@@ -180,10 +180,11 @@
     }
     </script>
 
+    <link rel="preload" href="assets/img/relay.webp" as="image" fetchpriority="high">
     <link rel="canonical" href="https://dev101x.online/">
     <link rel="alternate" type="application/rss+xml" title="Dev101x Security Research RSS" href="https://dev101x.online/research/feed.xml">
-    <link rel="icon" href="assets/img/favicon.png">
-    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+    <link rel="icon" href="assets/img/dev101x.svg">
+    <link rel="apple-touch-icon" href="assets/img/dev101x-180.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -192,8 +193,9 @@
     <link rel="stylesheet" id="devicon-css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" integrity="sha384-DjehTlU5SubGD1zUGe78SkwLgw+q2y9DXnmy3EaDbXA9nvFMPW3LP5verNrWr9rW" crossorigin="anonymous" media="print">
     <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" integrity="sha384-DjehTlU5SubGD1zUGe78SkwLgw+q2y9DXnmy3EaDbXA9nvFMPW3LP5verNrWr9rW" crossorigin="anonymous"></noscript>
 
-    <script src="assets/js/theme-init.js"></script>
-    <link rel="stylesheet" href="assets/css/style.css?v=23">
+    <script src="assets/js/theme-init.js?v=2"></script>
+    <link rel="stylesheet" href="assets/css/identity.css?v=1">
+    <link rel="stylesheet" href="assets/css/style.css?v=25">
 </head>
 <body>
 
@@ -203,20 +205,20 @@
 <nav id="mnav" aria-label="Navegación principal">
   <a href="#hero" class="nlogo">Dev<em>101x</em></a>
   <ul class="nlinks">
-    <li><a href="#about" data-i18n="nav-about">Sobre mí</a></li>
+    <li><a href="#hero" data-i18n="nav-hero">Inicio</a></li>
     <li><a href="#research" data-i18n="nav-research">Investigación</a></li>
+    <li><a href="#portfolio" data-i18n="nav-portfolio">Proyectos</a></li>
+    <li><a href="#about" data-i18n="nav-about">Sobre mí</a></li>
     <li><a href="#skills" data-i18n="nav-skills">Habilidades</a></li>
     <li><a href="#resume" data-i18n="nav-resume">Trayectoria</a></li>
-    <li><a href="#portfolio" data-i18n="nav-portfolio">Portafolio</a></li>
     <li><a href="#services" data-i18n="nav-services">Servicios</a></li>
-    <li><a href="#contact" data-i18n="nav-contact">Contacto</a></li>
   </ul>
   <div class="nav-controls">
     <button type="button" class="lang-toggle" id="langToggle" aria-label="Cambiar idioma">EN</button>
     <button type="button" class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
       <i class="bi bi-moon-stars-fill" aria-hidden="true"></i>
     </button>
-    <a href="#contact" class="ncta" data-i18n="nav-cta">Hablemos</a>
+    <a href="#contact" class="ncta"><span data-i18n="nav-contact">Contacto</span> <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
     <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
       <i class="bi bi-list" aria-hidden="true"></i>
     </button>
@@ -227,11 +229,12 @@
   <button type="button" class="mobile-menu-close" id="mobileClose" aria-label="Cerrar menú">
     <i class="bi bi-x-lg" aria-hidden="true"></i>
   </button>
-  <a href="#about" class="mobile-link" data-i18n="nav-about">Sobre mí</a>
+  <a href="#hero" class="mobile-link" data-i18n="nav-hero">Inicio</a>
   <a href="#research" class="mobile-link" data-i18n="nav-research">Investigación</a>
+  <a href="#portfolio" class="mobile-link" data-i18n="nav-portfolio">Proyectos</a>
+  <a href="#about" class="mobile-link" data-i18n="nav-about">Sobre mí</a>
   <a href="#skills" class="mobile-link" data-i18n="nav-skills">Habilidades</a>
   <a href="#resume" class="mobile-link" data-i18n="nav-resume">Trayectoria</a>
-  <a href="#portfolio" class="mobile-link" data-i18n="nav-portfolio">Portafolio</a>
   <a href="#services" class="mobile-link" data-i18n="nav-services">Servicios</a>
   <a href="#contact" class="mobile-link" data-i18n="nav-contact">Contacto</a>
   <div class="mobile-menu-controls">
@@ -243,161 +246,56 @@
 </div>
 
 <main id="main-content">
-<section id="hero">
-  <div class="reveal">
-    <div class="hero-intro">
-      <div>
-        <div class="hero-id">
-          <img src="assets/img/profile-img.webp" alt="" width="48" height="48">
-          <span>Yared Henriquez<small>@DevCop95</small></span>
-        </div>
-        <h1 class="hname">
-          <span class="scramble-wrapper">
-            <span id="scramble-ghost" class="scramble-ghost" aria-hidden="true">Security Researcher</span>
-            <span id="scramble-target" class="scramble-target" data-i18n="hero-title-main">Security Researcher</span>
-          </span>
-          <em data-i18n="hero-title-sub">Detection Engineering, seguridad ofensiva e IA aplicada</em>
-        </h1>
-        <p class="hero-copy" data-i18n="hero-copy">Investigo cómo detectar amenazas y convierto los resultados en herramientas de código abierto. He contribuido a <strong>Microsoft Sentinel</strong>, <strong>LOLBAS</strong> y <strong>Atomic Red Team</strong>.</p>
-        <div class="hbtns">
-          <a href="#research" class="btn-solid"><span data-i18n="hero-btn-research">Ver investigaciones</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
-          <a href="#portfolio" class="btn-line"><span data-i18n="hero-btn-portfolio">Ver portafolio</span></a>
-          <a href="mailto:yared.henriquezb@gmail.com" class="hero-email">yared.henriquezb@gmail.com</a>
-        </div>
-      </div>
-      <div class="security-map">
-        <svg class="security-links" viewBox="0 0 440 440" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
-          <g opacity=".55">
-            <path d="M220 133v46M95 155h30l55 55m165-55h-30l-55 55M111 345v-56l74-51m144 107v-56l-74-51"/>
-            <circle cx="220" cy="220" r="77" stroke-dasharray="2 7"/>
-          </g>
-          <g fill="currentColor">
-            <circle cx="125" cy="155" r="3"/><circle cx="315" cy="155" r="3"/>
-            <circle cx="111" cy="289" r="3"/><circle cx="329" cy="289" r="3"/>
-            <circle cx="220" cy="143" r="3"/>
-          </g>
-          <path fill="currentColor" d="M220 163q22 15 47 18v32q0 38-47 64-47-26-47-64v-32q25-3 47-18z"/>
-          <g stroke="var(--bg)" stroke-linecap="round" stroke-width="4.5">
-            <rect x="201" y="211" width="38" height="30" rx="6"/>
-            <path d="M208 211v-8a12 12 0 0 1 24 0v8m-12 12v6"/>
-          </g>
-        </svg>
-        <div class="security-node" style="--x:14%;--y:35%" title="Microsoft Sentinel">
-          <img src="assets/img/sentinel.svg" alt="Microsoft Sentinel" width="48" height="48">
-          <span aria-hidden="true">Sentinel</span>
-        </div>
-        <div class="security-node" style="--x:25%;--y:78%" title="LOLBAS">
-          <img src="assets/img/lolbas_official_logo.webp" alt="LOLBAS" width="48" height="48">
-          <span aria-hidden="true">LOLBAS</span>
-        </div>
-        <div class="security-node atomic-node" style="--x:50%;--y:10%" title="Atomic Red Team · Red Canary">
-          <img src="assets/img/lab-mark.svg" alt="Atomic Red Team · Red Canary" width="48" height="48">
-          <span aria-hidden="true">Atomic<small>Red Team</small><small>Red Canary</small></span>
-        </div>
-        <div class="security-node" style="--x:75%;--y:78%" title="Elastic">
-          <img src="assets/img/elastic.svg" alt="Elastic" width="48" height="48">
-          <span aria-hidden="true">Elastic</span>
-        </div>
-        <div class="security-node" style="--x:86%;--y:35%" title="Sigma">
-          <img src="assets/img/sigma.svg" alt="Sigma" width="48" height="48">
-          <span aria-hidden="true">Sigma</span>
-        </div>
-      </div>
+<section id="hero" aria-labelledby="profile-name">
+  <div class="hero-art" aria-hidden="true"></div>
+  <div class="hero-intro">
+    <div class="prompt" dir="ltr"><span>dev101x@kali</span>:~$ <b>whoami</b><i aria-hidden="true"></i></div>
+    <h1 id="profile-name">Yared Henriquez<span aria-hidden="true">.</span></h1>
+    <p class="hero-role" lang="en">Detection Engineering &amp; Applied AI Security</p>
+    <p class="hero-copy" data-i18n="hero-copy">Soy investigador de seguridad y trabajo como pentester en <strong>Henkel</strong>. Estudio amenazas en Windows y evalúo la seguridad de agentes de IA.</p>
+    <div class="hbtns">
+      <a href="#research" class="btn-solid"><span data-i18n="hero-btn-research">Ver investigaciones</span> <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+      <a href="assets/docs/CV_yared_Henriquez.pdf" class="btn-line" download hreflang="en" type="application/pdf">
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg> <span data-i18n="hero-btn-cv">Descargar CV</span>
+      </a>
     </div>
-    <div class="hstats">
-      <div>
-        <div class="hstat-n" data-count="20" data-suffix="+">20+</div>
-        <div class="hstat-l" data-i18n="hero-stat-exp">PRs aceptados en código abierto</div>
-      </div>
-      <div>
-        <div class="hstat-n hstat-n--compact">Offense &rarr; Defense</div>
-        <div class="hstat-l" data-i18n="hero-stat-tech">LOLBAS &middot; Atomic &middot; Sigma &middot; KQL &middot; EQL</div>
-      </div>
-      <div>
-        <div class="hstat-n">#15</div>
-        <div class="hstat-l" data-i18n="hero-stat-time">GitHub Colombia &middot; committers.top</div>
-      </div>
+    <div class="profile-links">
+      <a href="https://github.com/DevCop95" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> @DevCop95</a>
+      <a href="https://www.linkedin.com/in/yared-dev" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+      <a href="https://x.com/Devcop101" target="_blank" rel="noopener" aria-label="X (@Devcop101)"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+      <a href="mailto:yared.henriquezb@gmail.com" aria-label="yared.henriquezb@gmail.com"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 9 6a2 2 0 0 0 2 0l9-6"/></svg></a>
     </div>
+    <div class="hero-location"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg> Cartagena, Colombia <span>10.39° N &nbsp; 75.51° W</span></div>
   </div>
 </section>
 
+<div class="upstream">
+  <div class="upstream-inner">
+    <span class="upstream-label"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="18" r="3"/><circle cx="18" cy="6" r="3"/><path d="M6 3v12M18 9a9 9 0 0 1-9 9"/></svg> <span data-i18n="hero-contributions">Contribuciones</span></span>
+    <a href="https://github.com/Azure/Azure-Sentinel/pull/15693" target="_blank" rel="noopener">
+      <img src="assets/img/sentinel.svg" alt="" width="32" height="32"> Microsoft Sentinel
+    </a>
+    <a href="https://github.com/LOLBAS-Project/LOLBAS/pulls?q=is%3Apr+author%3ADevCop95" target="_blank" rel="noopener">
+      <img src="assets/img/lolbas_official_logo.webp" alt="" width="32" height="32"> LOLBAS
+    </a>
+    <a href="https://github.com/redcanaryco/atomic-red-team/pulls?q=is%3Apr+author%3ADevCop95" target="_blank" rel="noopener">
+      <img src="assets/img/lab-mark.svg" alt="" width="32" height="32"> Atomic Red Team
+    </a>
+    <a href="https://github.com/SigmaHQ/sigma/pulls?q=is%3Apr+author%3ADevCop95" target="_blank" rel="noopener">
+      <img src="assets/img/sigma.svg" alt="" width="32" height="32"> Sigma
+    </a>
+    <a href="https://github.com/elastic/detection-rules/pull/6946" target="_blank" rel="noopener">
+      <img src="assets/img/elastic.svg" alt="" width="32" height="32"> Elastic
+    </a>
+  </div>
+</div>
 
-<section class="section" id="about" aria-label="Sobre mí">
+<section class="section" id="research" aria-labelledby="research-heading">
   <div class="sec-label reveal">
-    <span class="sec-label-tag" data-i18n="about-label">01 - Sobre mí</span>
-    <div class="sec-label-line"></div>
-  </div>
-  <div class="about-grid">
-    <aside class="about-img reveal">
-      <div class="about-photo-wrap card">
-        <div class="wrapper">
-          <picture>
-            <source srcset="assets/img/profile-img.webp" type="image/webp">
-            <img src="assets/img/profile-img.jpg" alt="Yared Henriquez (Dev101x / DevCop95) - Detection Engineering &amp; AI Security Researcher" class="cover-image" width="1024" height="1024" loading="lazy" decoding="async">
-          </picture>
-        </div>
-        <a href="https://devcop95.github.io/cYHBernews" target="_blank" rel="noopener" class="cyber-hover-card" aria-label="cYHBernews - Noticias de Ciberseguridad">
-          <div class="chc-tag"><i class="bi bi-broadcast-pin" aria-hidden="true"></i> <span data-i18n="chc-tag">Noticias de Ciberseguridad</span></div>
-          <div class="chc-title">cYHBernews</div>
-          <div class="chc-arrow"><i class="bi bi-arrow-up-right" aria-hidden="true"></i> <span data-i18n="chc-arrow">Visitar</span></div>
-        </a>
-      </div>
-    </aside>
-    <div class="about-text reveal d1">
-      <h2 class="stit" data-i18n="about-title">De la explotación a la <em>detección verificada</em></h2>
-      <p data-i18n="about-copy">Soy <strong>Yared Henriquez (Dev101x / DevCop95)</strong>, investigador de seguridad especializado en <strong>Detection Engineering</strong> y <strong>Seguridad en IA Aplicada</strong>, radicado en Cartagena, Colombia. Reconocido en <strong>Microsoft MSRC Special Mentions (2027)</strong>, posicionado en el <strong>Top #15 de Colombia en GitHub</strong> (committers.top) y registrado en <strong>Open Source Colombia</strong>. Mi foco es traducir técnicas reales de evasión en estándares abiertos — con <strong>20+ PRs mergeados</strong> en <strong>ProjectDiscovery Nuclei</strong>, <strong>nih-at/libzip</strong>, <strong>LOLBAS</strong>, <strong>Microsoft Azure Sentinel</strong>, <strong>Red Canary Atomic Red Team</strong>, <strong>LOLRMM</strong> y <strong>Maigret</strong>, investigación defensiva citada por <strong>The Chinese University of Hong Kong (CUHK ITSC)</strong>, pentesting en <strong>Henkel</strong> y M.Sc. en Inteligencia Artificial (Universitat de Barcelona).</p>
-      <div class="about-meta-grid">
-        <div class="about-meta-card">
-          <div class="about-meta-k" data-i18n="about-meta-role">Especialidad</div>
-          <strong class="about-meta-v" data-i18n="about-meta-role-v">Detection &amp; AI Security</strong>
-        </div>
-        <div class="about-meta-card">
-          <div class="about-meta-k" data-i18n="about-meta-city">Ubicación</div>
-          <strong class="about-meta-v about-meta-v--accent" data-i18n="about-meta-city-v">Cartagena, Colombia 🇨🇴</strong>
-        </div>
-        <div class="about-meta-card">
-          <div class="about-meta-k" data-i18n="about-meta-rank">Ranking Nacional</div>
-          <strong class="about-meta-v" data-i18n="about-meta-rank-v">Top #15 GitHub Colombia</strong>
-        </div>
-        <div class="about-meta-card">
-          <div class="about-meta-k" data-i18n="about-meta-dir">Directorio Oficial</div>
-          <strong class="about-meta-v" data-i18n="about-meta-dir-v">Open Source Colombia</strong>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<section class="section" id="research" aria-label="Investigación y Deep Dives">
-  <div class="sec-label reveal">
-    <span class="sec-label-tag" data-i18n="research-label">02 - Investigación &amp; Deep Dives</span>
-    <div class="sec-label-line"></div>
-  </div>
-  <h2 class="stit reveal" data-i18n="research-title">Investigación técnica <em>de punta a punta</em></h2>
-  <p class="stit-sub reveal" data-i18n="research-intro">Casos de estudio completos (en inglés) que conectan la anatomía del abuso en Windows con telemetría real, emulación segura y reglas verificadas en producción.</p>
-
-  <div class="research-pipeline reveal" aria-label="Offense to Defense Methodology">
-    <div class="rp-step">
-      <span class="rp-num">01 · Tradecraft</span>
-      <strong class="rp-label" data-i18n="research-pipe-1-title">LOLBAS &amp; Win32</strong>
-      <span class="rp-sub" data-i18n="research-pipe-1-sub">Abuso nativo &amp; internals</span>
-    </div>
-    <div class="rp-step">
-      <span class="rp-num">02 · Emulation</span>
-      <strong class="rp-label" data-i18n="research-pipe-2-title">Atomic Red Team</strong>
-      <span class="rp-sub" data-i18n="research-pipe-2-sub">Pruebas seguras T1685 / T1555</span>
-    </div>
-    <div class="rp-step">
-      <span class="rp-num">03 · Detection</span>
-      <strong class="rp-label" data-i18n="research-pipe-3-title">Sigma · KQL · EQL</strong>
-      <span class="rp-sub" data-i18n="research-pipe-3-sub">Cobertura multi-SIEM portable</span>
-    </div>
-    <div class="rp-step">
-      <span class="rp-num">04 · Verification</span>
-      <strong class="rp-label" data-i18n="research-pipe-4-title">ADX &amp; CI Harnesses</strong>
-      <span class="rp-sub" data-i18n="research-pipe-4-sub">TP/FP medidos en laboratorio</span>
-    </div>
+    <span class="chapter-no" aria-hidden="true">01</span>
+    <h2 class="sec-label-tag" id="research-heading" data-i18n="research-label">Investigación destacada</h2>
+    <div class="sec-label-line" aria-hidden="true"></div>
+    <a class="chapter-more" href="research/"><span data-i18n="research-hub-cta">Ver toda la investigación</span> <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
   </div>
 
   <div class="research-grid">
@@ -406,12 +304,12 @@
         <span class="research-mitre">DEEP DIVE 01 &middot; T1202 &middot; T1059</span>
         <span class="research-stat">12/12 TP &middot; 0/9 FP (ADX)</span>
       </div>
-      <h3 class="research-title" data-i18n="research-1-title">Windows OpenSSH Indirect Execution &amp; Pure-RE2 First-Match-Wins Bypass</h3>
+      <h3 class="research-title" data-i18n="research-1-title">Detección de ejecución indirecta con OpenSSH en Windows</h3>
       <div class="research-telemetry">
         <i class="bi bi-activity" aria-hidden="true"></i>
         <span>DeviceProcessEvents &middot; Sysmon EID 1</span>
       </div>
-      <p class="proof-copy" data-i18n="research-1-copy">Análisis comparativo entre <code>KnownHostsCommand</code> (pre-auth) y <code>PermitLocalCommand</code>/<code>LocalCommand</code> (Star Blizzard RedFlick), detección de configuraciones ocultas vía <code>-F</code>/<code>.ssh/config</code> por linaje de procesos hijos y autómata RE2 puro para KQL validado en 21 escenarios en Azure Data Explorer (mergeado en <strong>Azure-Sentinel #15693</strong>).</p>
+      <p class="proof-copy" data-i18n="research-1-copy">Validé una consulta de Microsoft Sentinel con 21 casos en Azure Data Explorer. Identificó los 12 casos positivos y descartó los nueve controles.</p>
       <div class="research-chain">
         <span class="proof-pill">LOLBAS #539 &amp; #532</span>
         <span class="proof-pill">Azure-Sentinel #15693 Merged</span>
@@ -419,9 +317,9 @@
       </div>
       <div class="research-card-foot">
         <a class="proof-link" href="research/windows-openssh-indirect-execution/">
-          <span data-i18n="research-read-cta">Leer Deep Dive</span> <i class="bi bi-arrow-right" aria-hidden="true"></i>
+          <span data-i18n="research-read-cta">Leer estudio</span> <i class="bi bi-arrow-right" aria-hidden="true"></i>
         </a>
-        <span class="research-time" data-i18n="research-1-time">9 min lectura</span>
+        <span class="research-time" data-i18n="research-1-time">9 min de lectura</span>
       </div>
     </article>
 
@@ -430,12 +328,12 @@
         <span class="research-mitre">DEEP DIVE 02 &middot; T1685 &middot; T1562.001</span>
         <span class="research-stat" data-i18n="research-2-stat">Citado por CUHK ITSC</span>
       </div>
-      <h3 class="research-title" data-i18n="research-2-title">Defender Disk-Exhaustion DoS (<code>fsutil.exe</code> / BigDiskBuster) &rarr; Multi-SIEM &amp; Kernel Handles</h3>
+      <h3 class="research-title" data-i18n="research-2-title">BigDiskBuster y el agotamiento de disco en Windows Defender</h3>
       <div class="research-telemetry">
         <i class="bi bi-cpu" aria-hidden="true"></i>
         <span>Win32 Handles &middot; Sysmon EID 11 &middot; EQL</span>
       </div>
-      <p class="proof-copy" data-i18n="research-2-copy">Desde llamadas NT nativas sin rastro CLI hasta <code>fsutil.exe file createnew</code>: arquitectura Win32 de <strong>BDB-Guardian</strong> (resolución de heap corruption <code>0xC0000374</code> en <code>RM_PROCESS_INFO</code> y deadlocks de pipes), emulación segura en Atomic Red Team #3439 y reglas aprobadas en SigmaHQ #6310 y Elastic #6946.</p>
+      <p class="proof-copy" data-i18n="research-2-copy">Desarrollé <strong>BDB-Guardian</strong> para identificar qué procesos ocupan el disco. La investigación dio lugar a contribuciones en LOLBAS y Atomic Red Team.</p>
       <div class="research-chain">
         <span class="proof-pill">BDB-Guardian</span>
         <span class="proof-pill">LOLBAS #525</span>
@@ -444,539 +342,378 @@
       </div>
       <div class="research-card-foot">
         <a class="proof-link" href="research/bigdiskbuster-fsutil-defense-evasion/">
-          <span data-i18n="research-read-cta">Leer Deep Dive</span> <i class="bi bi-arrow-right" aria-hidden="true"></i>
+          <span data-i18n="research-read-cta">Leer estudio</span> <i class="bi bi-arrow-right" aria-hidden="true"></i>
         </a>
-        <span class="research-time" data-i18n="research-2-time">10 min lectura</span>
+        <span class="research-time" data-i18n="research-2-time">10 min de lectura</span>
       </div>
     </article>
   </div>
 
-  <div class="research-hub-cta reveal">
-    <a href="research/" class="btn-line">
-      <span data-i18n="research-hub-cta">Explorar Research Hub &amp; Matriz Upstream</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+  <div class="research-footer">
+    <details>
+      <summary data-i18n="research-method">Cómo valido mis hallazgos</summary>
+      <div class="research-pipeline" aria-label="Offense to Defense Methodology">
+        <div class="rp-step">
+          <span class="rp-num">01 · Tradecraft</span>
+          <strong class="rp-label" data-i18n="research-pipe-1-title">LOLBAS &amp; Win32</strong>
+          <span class="rp-sub" data-i18n="research-pipe-1-sub">Abuso nativo &amp; internals</span>
+        </div>
+        <div class="rp-step">
+          <span class="rp-num">02 · Emulation</span>
+          <strong class="rp-label" data-i18n="research-pipe-2-title">Atomic Red Team</strong>
+          <span class="rp-sub" data-i18n="research-pipe-2-sub">Pruebas seguras T1685 / T1555</span>
+        </div>
+        <div class="rp-step">
+          <span class="rp-num">03 · Detection</span>
+          <strong class="rp-label" data-i18n="research-pipe-3-title">Sigma · KQL · EQL</strong>
+          <span class="rp-sub" data-i18n="research-pipe-3-sub">Cobertura multi-SIEM portable</span>
+        </div>
+        <div class="rp-step">
+          <span class="rp-num">04 · Verification</span>
+          <strong class="rp-label" data-i18n="research-pipe-4-title">ADX &amp; CI Harnesses</strong>
+          <span class="rp-sub" data-i18n="research-pipe-4-sub">TP/FP medidos en laboratorio</span>
+        </div>
+      </div>
+    </details>
+    <a href="research/feed.xml" type="application/rss+xml">
+      <i class="bi bi-rss" aria-hidden="true"></i> <span data-i18n="research-rss-cta">Feed RSS</span>
     </a>
-    <a href="research/feed.xml" class="btn-line" type="application/rss+xml">
-      <i class="bi bi-rss-fill ico-accent" aria-hidden="true"></i> <span data-i18n="research-rss-cta">Feed RSS</span>
-    </a>
   </div>
 </section>
 
-
-<section class="section" id="skills" aria-label="Habilidades">
+<section class="section" id="portfolio" aria-labelledby="portfolio-heading">
   <div class="sec-label reveal">
-    <span class="sec-label-tag" data-i18n="skills-label">03 - Habilidades</span>
-    <div class="sec-label-line"></div>
-  </div>
-  <div class="ski-grid">
-    <div class="ski-left reveal">
-      <h2 class="stit" data-i18n="skills-title">Stack técnico<br><em>y especialización</em></h2>
-      <p data-i18n="skills-copy">Especializado en ingeniería de detección multiplataforma, emulación de adversarios y seguridad aplicada a sistemas de IA y agentes autónomos.</p>
-    </div>
-    <div class="skigroups reveal d1">
-      <div class="skigroup">
-        <div class="skig-title" data-i18n="skills-group-1">Detection Engineering &amp; Threat Emulation</div>
-        <div class="skitags">
-          <span class="skitag"><i class="bi bi-shield-check ico-accent" aria-hidden="true"></i> Sigma</span>
-          <span class="skitag"><i class="bi bi-terminal ico-blue" aria-hidden="true"></i> KQL (Sentinel/MDE)</span>
-          <span class="skitag"><i class="bi bi-diagram-3-fill ico-teal" aria-hidden="true"></i> Elastic EQL</span>
-          <span class="skitag"><i class="bi bi-bullseye ico-red" aria-hidden="true"></i> MITRE ATT&amp;CK</span>
-          <span class="skitag"><i class="bi bi-lightning-charge-fill ico-amber" aria-hidden="true"></i> Atomic Red Team</span>
-          <span class="skitag"><i class="bi bi-activity" aria-hidden="true"></i> Sysmon / ETW</span>
-        </div>
-      </div>
-      <div class="skigroup">
-        <div class="skig-title" data-i18n="skills-group-2">Offensive &amp; Applied AI Security</div>
-        <div class="skitags">
-          <span class="skitag"><i class="bi bi-shield-lock-fill ico-accent" aria-hidden="true"></i> Pentesting</span>
-          <span class="skitag"><i class="bi bi-cpu" aria-hidden="true"></i> AI Agents &amp; MCP</span>
-          <span class="skitag"><i class="bi bi-shield-shaded ico-purple" aria-hidden="true"></i> LLM Guardrails</span>
-          <span class="skitag"><i class="bi bi-safe2-fill ico-green" aria-hidden="true"></i> AppSec (OWASP)</span>
-          <span class="skitag"><i class="bi bi-layers-half ico-amber" aria-hidden="true"></i> <span data-i18n="skills-win-internals">Windows Internals</span></span>
-          <a href="https://profile.hackthebox.com/profile/019f8d0f-a8d2-73bb-8f12-d863b7261aa3" target="_blank" rel="noopener" class="skitag skitag--link" title="Ver perfil en Hack The Box"><i class="bi bi-patch-check-fill ico-accent" aria-hidden="true"></i> HTB Pro Labs <i class="bi bi-arrow-up-right skitag-arrow" aria-hidden="true"></i></a>
-        </div>
-      </div>
-      <div class="skigroup">
-        <div class="skig-title" data-i18n="skills-group-3">Systems &amp; Security Engineering</div>
-        <div class="skitags">
-          <span class="skitag"><i class="devicon-python-plain" aria-hidden="true"></i> Python</span>
-          <span class="skitag"><i class="devicon-go-original-wordmark colored" aria-hidden="true"></i> Go</span>
-          <span class="skitag"><i class="bi bi-terminal-fill ico-ps" aria-hidden="true"></i> PowerShell</span>
-          <span class="skitag"><i class="bi bi-code-square ico-bash" aria-hidden="true"></i> Bash</span>
-          <span class="skitag"><i class="devicon-docker-plain ico-docker" aria-hidden="true"></i> Docker</span>
-          <span class="skitag"><i class="devicon-linux-plain tcell-linux" aria-hidden="true"></i> Linux</span>
-          <span class="skitag"><i class="devicon-github-original" aria-hidden="true"></i> GitHub Actions</span>
-        </div>
-      </div>
-      <div class="skigroup">
-        <div class="skig-title" data-i18n="skills-group-4">Web, Data &amp; Enterprise</div>
-        <div class="skitags">
-          <span class="skitag"><i class="devicon-laravel-original ico-laravel" aria-hidden="true"></i> Laravel</span>
-          <span class="skitag"><i class="devicon-django-plain" aria-hidden="true"></i> Django</span>
-          <span class="skitag"><i class="devicon-flask-original" aria-hidden="true"></i> Flask</span>
-          <span class="skitag"><i class="devicon-vuejs-plain ico-vue" aria-hidden="true"></i> Vue.js</span>
-          <span class="skitag"><i class="devicon-postgresql-plain colored" aria-hidden="true"></i> Postgres</span>
-          <span class="skitag"><i class="devicon-mysql-plain colored" aria-hidden="true"></i> MySQL</span>
-          <span class="skitag"><i class="devicon-salesforce-plain" aria-hidden="true"></i> Salesforce</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<section class="section" id="resume" aria-label="Trayectoria">
-  <div class="sec-label reveal">
-    <span class="sec-label-tag" data-i18n="resume-label">04 - Trayectoria</span>
-    <div class="sec-label-line"></div>
+    <span class="chapter-no" aria-hidden="true">02</span>
+    <h2 class="sec-label-tag" id="portfolio-heading" data-i18n="portfolio-label">Proyectos de código abierto</h2>
+    <div class="sec-label-line" aria-hidden="true"></div>
+    <a class="chapter-more" href="https://github.com/DevCop95?tab=repositories" target="_blank" rel="noopener"><span data-i18n="portfolio-more">Ver repositorios</span> <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
   </div>
 
-  <div class="resume-tab-nav reveal" role="tablist" aria-label="Trayectoria profesional y académica">
-    <button type="button" class="rtab-btn active" id="rtab-btn-exp" role="tab" aria-selected="true" aria-controls="rtab-exp" data-rtab="exp"><i class="bi bi-briefcase-fill" aria-hidden="true"></i> <span data-i18n="resume-exp-title">Experiencia Laboral</span></button>
-    <button type="button" class="rtab-btn" id="rtab-btn-edu" role="tab" aria-selected="false" aria-controls="rtab-edu" data-rtab="edu"><i class="bi bi-mortarboard-fill" aria-hidden="true"></i> <span data-i18n="resume-edu-title">Educación</span></button>
-  </div>
-
-  <div class="resume-tab-content reveal">
-    <!-- Tab 1: Experiencia -->
-    <div class="rtab-pane active" id="rtab-exp" role="tabpanel" aria-labelledby="rtab-btn-exp">
-      <div class="tl">
-        <div class="tli">
-          <div class="tly" data-i18n="resume-date-0">2026 - Hoy</div>
-          <div class="tldo"></div>
-          <div>
-            <h3 class="tltit" data-i18n="resume-exp-0-title">Evaluador de Penetración</h3>
-            <div class="tlorg" data-i18n="resume-exp-0-org">Henkel · Suiza (Remoto · Jornada parcial)</div>
-            <p class="tldesc" data-i18n="resume-exp-0-desc">Pruebas de penetración ofensivas, auditorías de seguridad de redes y evaluación de vulnerabilidades en infraestructura corporativa.</p>
-          </div>
-        </div>
-        <div class="tli">
-          <div class="tly">2022 - 2025</div>
-          <div class="tldo"></div>
-          <div>
-            <h3 class="tltit" data-i18n="resume-exp-1-title">Chief Technology Officer (CTO)</h3>
-            <div class="tlorg" data-i18n="resume-exp-1-org">EXIA S.A.S - Energía Solar</div>
-            <p class="tldesc" data-i18n="resume-exp-1-desc">Liderazgo técnico en la integración de sensores IoT, monitoreo en tiempo real y automatización de procesos operativos.</p>
-          </div>
-        </div>
-        <div class="tli">
-          <div class="tly">2021 - 2024</div>
-          <div class="tldo"></div>
-          <div>
-            <h3 class="tltit" data-i18n="resume-exp-2-title">Associate Software Developer (QA &amp; Testing)</h3>
-            <div class="tlorg" data-i18n="resume-exp-2-org">Google (Filial / Extended Workforce)</div>
-            <p class="tldesc" data-i18n="resume-exp-2-desc">Desarrollo de software, aseguramiento de calidad (QA) y mejora de flujos de ingeniería en proyectos de alta escala.</p>
-          </div>
-        </div>
-        <div class="tli">
-          <div class="tly" data-i18n="resume-date-3">2020 - Hoy</div>
-          <div class="tldo"></div>
-          <div>
-            <h3 class="tltit" data-i18n="resume-exp-3-title">Consultoría en TI &amp; Automatización</h3>
-            <div class="tlorg" data-i18n="resume-exp-3-org">Independiente / Freelance</div>
-            <p class="tldesc" data-i18n="resume-exp-3-desc">Desarrollo de soluciones personalizadas en Python y arquitecturas web para clientes en diversos sectores.</p>
-          </div>
-        </div>
-        <div class="tli">
-          <div class="tly">2015 - 2016</div>
-          <div class="tldo"></div>
-          <div>
-            <h3 class="tltit" data-i18n="resume-exp-4-title">Asistente Administrativo</h3>
-            <div class="tlorg" data-i18n="resume-exp-4-org">Proyecto CIER NORTE</div>
-            <p class="tldesc" data-i18n="resume-exp-4-desc">Gestión administrativa y soporte operativo del proyecto.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Tab 2: Educación -->
-    <div class="rtab-pane" id="rtab-edu" role="tabpanel" aria-labelledby="rtab-btn-edu" hidden>
-      <div class="tl">
-        <div class="tli">
-          <div class="tly" data-i18n="resume-edu-1-date">2024 - Hoy</div>
-          <div class="tldo"></div>
-          <div>
-            <h3 class="tltit" data-i18n="resume-edu-1-title">Máster en Inteligencia Artificial</h3>
-            <div class="tlorg" data-i18n="resume-edu-1-org">Universitat de Barcelona</div>
-            <p class="tldesc" data-i18n="resume-edu-1-desc">Especialización en modelos generativos, agentes autónomos y visión por computadora.</p>
-          </div>
-        </div>
-        <div class="tli">
-          <div class="tly">2017 - 2021</div>
-          <div class="tldo"></div>
-          <div>
-            <h3 class="tltit" data-i18n="resume-edu-2-title">Ingeniería en Sistemas</h3>
-            <div class="tlorg" data-i18n="resume-edu-2-org">Universidad Tecnológica de Bolívar</div>
-            <p class="tldesc" data-i18n="resume-edu-2-desc">Formación integral en algoritmos, arquitectura de software y gestión de proyectos tecnológicos.</p>
-          </div>
-        </div>
-        <div class="tli">
-          <div class="tly">2013 - 2017</div>
-          <div class="tldo"></div>
-          <div>
-            <h3 class="tltit" data-i18n="resume-edu-3-title">Tecnólogo en Sistemas</h3>
-            <div class="tlorg" data-i18n="resume-edu-3-org">Universidad Tecnológica de Bolívar</div>
-            <p class="tldesc" data-i18n="resume-edu-3-desc">Base tecnológica en programación, redes y fundamentos de sistemas.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<section class="section" id="portfolio" aria-label="Portafolio">
-  <div class="sec-label reveal">
-    <span class="sec-label-tag" data-i18n="portfolio-label">05 - Portafolio</span>
-    <div class="sec-label-line"></div>
-  </div>
-  <h2 class="stit reveal" data-i18n="portfolio-title">Ingeniería &amp; <em>arsenal técnico</em></h2>
-  <p class="stit-sub reveal" data-i18n="portfolio-intro">Contribuciones upstream, monitores defensivos, herramientas en Go/Python y laboratorios con código abierto.</p>
-
-  <!-- PowerPoint Style Presentation Deck for Projects -->
   <div class="projects-deck-container reveal d1" id="projectsDeck">
     <div class="deck-header">
-      <div class="deck-title-badge">
-        <i class="bi bi-easel2-fill" aria-hidden="true"></i>
-        <span data-i18n="deck-title-badge">Project Showcase Deck</span>
-      </div>
       <div class="deck-nav-tabs" id="deckTabs" role="tablist" aria-label="Proyectos destacados">
-        <button type="button" class="deck-tab active" id="deck-tab-0" role="tab" aria-selected="true" aria-controls="deck-slide-0" data-slide="0"><i class="bi bi-shield-check" aria-hidden="true"></i> <span data-i18n="deck-tab-0">Upstream Research</span></button>
+        <button type="button" class="deck-tab active" id="deck-tab-0" role="tab" aria-selected="true" aria-controls="deck-slide-0" data-slide="0"><i class="bi bi-shield-check" aria-hidden="true"></i> <span data-i18n="deck-tab-0">Contribuciones</span></button>
         <button type="button" class="deck-tab" id="deck-tab-1" role="tab" aria-selected="false" aria-controls="deck-slide-1" data-slide="1"><i class="bi bi-bug-fill" aria-hidden="true"></i> <span data-i18n="deck-tab-1">BugBounty</span></button>
         <button type="button" class="deck-tab" id="deck-tab-2" role="tab" aria-selected="false" aria-controls="deck-slide-2" data-slide="2"><i class="bi bi-hdd-stack" aria-hidden="true"></i> <span data-i18n="deck-tab-2">BDB-Guardian</span></button>
         <button type="button" class="deck-tab" id="deck-tab-3" role="tab" aria-selected="false" aria-controls="deck-slide-3" data-slide="3"><i class="bi bi-lock-fill" aria-hidden="true"></i> <span data-i18n="deck-tab-3">pullgoscript</span></button>
         <button type="button" class="deck-tab" id="deck-tab-4" role="tab" aria-selected="false" aria-controls="deck-slide-4" data-slide="4"><i class="bi bi-hdd-network-fill" aria-hidden="true"></i> <span data-i18n="deck-tab-4">Pentest Lab</span></button>
         <button type="button" class="deck-tab" id="deck-tab-5" role="tab" aria-selected="false" aria-controls="deck-slide-5" data-slide="5"><i class="bi bi-telegram" aria-hidden="true"></i> <span data-i18n="deck-tab-5">dev101_bot</span></button>
-        <button type="button" class="deck-tab" id="deck-tab-6" role="tab" aria-selected="false" aria-controls="deck-slide-6" data-slide="6"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i> <span data-i18n="deck-tab-6">Social Proof</span></button>
+        <button type="button" class="deck-tab" id="deck-tab-6" role="tab" aria-selected="false" aria-controls="deck-slide-6" data-slide="6"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i> <span data-i18n="deck-tab-6">Perfiles</span></button>
       </div>
     </div>
 
     <div class="deck-viewport">
-      <!-- Slide 0: Upstream Security Research -->
-      <div class="deck-slide active" id="deck-slide-0" role="tabpanel" aria-labelledby="deck-tab-0" data-slide-index="0">
-        <div class="proof-title">
-          <span data-i18n="portfolio-lolbas-title">Upstream Security Research · Contribuciones Oficiales</span>
-          <i class="bi bi-shield-check ico-accent" aria-hidden="true"></i>
+      <div class="deck-slide active contributions-panel" id="deck-slide-0" role="tabpanel" aria-labelledby="deck-tab-0" data-slide-index="0">
+        <h3 class="contribution-title" data-i18n="portfolio-lolbas-title">20 contribuciones aceptadas en 7 proyectos</h3>
+        <ul class="contribution-list">
+          <li>
+            <a href="https://github.com/LOLBAS-Project/LOLBAS/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged" target="_blank" rel="noopener">
+              <i class="bi bi-diagram-2" aria-hidden="true"></i>
+              <strong>LOLBAS</strong><span>Windows</span><span>#525 · #532 · #539</span>
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged" target="_blank" rel="noopener">
+              <i class="bi bi-diagram-2" aria-hidden="true"></i>
+              <strong>ProjectDiscovery / Nuclei</strong><span>Go</span><span>#8378 · #8379</span>
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/nih-at/libzip/pull/678" target="_blank" rel="noopener">
+              <i class="bi bi-diagram-2" aria-hidden="true"></i>
+              <strong>libzip</strong><span>C</span><span>#678</span>
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/Azure/Azure-Sentinel/pull/15693" target="_blank" rel="noopener">
+              <i class="bi bi-diagram-2" aria-hidden="true"></i>
+              <strong>Microsoft Sentinel</strong><span>KQL</span><span>#15693</span>
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/redcanaryco/atomic-red-team/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged" target="_blank" rel="noopener">
+              <i class="bi bi-diagram-2" aria-hidden="true"></i>
+              <strong>Atomic Red Team</strong><span>YAML</span><span>#3433 · #3439</span>
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/magicsword-io/LOLRMM/pull/253" target="_blank" rel="noopener">
+              <i class="bi bi-diagram-2" aria-hidden="true"></i>
+              <strong>LOLRMM</strong><span>Sigma</span><span>#253</span>
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/soxoj/maigret/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged" target="_blank" rel="noopener">
+              <i class="bi bi-diagram-2" aria-hidden="true"></i>
+              <strong>Maigret</strong><span>Python</span><span>10 PRs</span>
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+          </li>
+        </ul>
+        <div class="proof-actions">
+          <a class="proof-link" href="research/#contributions">
+            <span data-i18n="portfolio-research-cta">Matriz de contribuciones</span> <i class="bi bi-journal-code" aria-hidden="true"></i>
+          </a>
+          <a class="proof-link" href="https://msrc.microsoft.com/special-mention" target="_blank" rel="noopener">
+            <span data-i18n="portfolio-msrc-cta">MSRC Special Mention</span> <i class="bi bi-award" aria-hidden="true"></i>
+          </a>
+          <a class="proof-link" href="https://www.itsc.cuhk.edu.hk/en/all-it/information-security/information-security-alerts/microsoft-denial-of-service-vulnerability-bigdiskbuster-cve-unknown/" target="_blank" rel="noopener">
+            <span data-i18n="portfolio-lolbas-cta-cuhk">Alerta CUHK</span> <i class="bi bi-building" aria-hidden="true"></i>
+          </a>
+          <button type="button" class="deck-more" aria-haspopup="dialog" aria-controls="project-info-0">
+            <span data-i18n="deck-details">Detalle técnico</span> <i class="bi bi-plus-lg" aria-hidden="true"></i>
+          </button>
+          <dialog class="project-info" id="project-info-0" aria-labelledby="info-title-0">
+            <div class="info-heading">
+              <h4 id="info-title-0"><span data-i18n="portfolio-details">Detalle técnico y otras propuestas</span></h4>
+              <form method="dialog"><button type="submit" class="info-close" autofocus><i class="bi bi-x-lg" aria-hidden="true"></i> <span data-i18n="deck-close">Cerrar</span></button></form>
+            </div>
+            <p class="proof-copy" data-i18n="portfolio-lolbas-project-copy">Veinte contribuciones upstream fusionadas en librerías críticas, herramientas y estándares de seguridad, junto al reconocimiento <strong>Microsoft MSRC Special Mention (2027)</strong>: <strong>nih-at/libzip (#678)</strong> endureciendo desbordamientos de enteros/seek en C (<code>UNSIGNED_PLUS_SIGNED_FITS_CAPPED</code> y <code>zip_source_window.c</code> con pruebas ASan/UBSan); <strong>ProjectDiscovery Nuclei (#8378, #8379)</strong> corrigiendo el motor Go de matchers; <strong>LOLBAS (#525, #532, #539)</strong> en <code>Fsutil.exe</code> (T1685) y <code>Ssh.exe</code> (T1202); <strong>Microsoft Azure-Sentinel (#15693)</strong> con la consulta KQL <code>SshIndirectCommandExecution.yaml</code>; <strong>Red Canary Atomic Red Team (#3433, #3439)</strong>; <strong>LOLRMM (#253)</strong>; y <strong>Maigret (&times;10)</strong> eliminando falsos positivos OSINT (incl. <code>#3629</code> ChaturBate). En revisión activa: <strong>AOMediaCodec/libavif #3518/#3520</strong>, <strong>Elastic #6946 (Approved &times;2)</strong>, <strong>SigmaHQ #6310/#6323 (Approved) &amp; #6585</strong>, <strong>Atomic #3504</strong> y <strong>NVIDIA/garak #2357</strong>.</p>
+          </dialog>
         </div>
-        <article class="proof-card">
-          <div class="proof-top">
-            <div class="cico lolbas-ico">
-              <picture><source srcset="assets/img/lolbas_official_logo.webp" type="image/webp"><img src="assets/img/lolbas_official_logo.png" alt="LOLBAS Logo" width="128" height="128" loading="lazy" decoding="async"></picture>
-            </div>
-            <div>
-              <div class="proof-kicker" data-i18n="portfolio-lolbas-project-tag">Upstream Security Research · MITRE ATT&amp;CK T1685 · T1202 · T1059 · T1555.005 · T1219</div>
-              <h3 class="proof-name" data-i18n="portfolio-lolbas-project-title">LOLBAS, Nuclei, libzip, Azure Sentinel, Atomic Red Team, LOLRMM &amp; Maigret</h3>
-              <div class="proof-handle">
-                <a href="https://github.com/LOLBAS-Project/LOLBAS/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged" target="_blank" rel="noopener">@LOLBAS (#525, #532, #539)</a> · <a href="https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged" target="_blank" rel="noopener">@nuclei (#8378, #8379)</a> · <a href="https://github.com/nih-at/libzip/pull/678" target="_blank" rel="noopener">@libzip #678</a> · <a href="https://github.com/Azure/Azure-Sentinel/pull/15693" target="_blank" rel="noopener">@Azure-Sentinel #15693</a> · <a href="https://github.com/redcanaryco/atomic-red-team/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged" target="_blank" rel="noopener">@atomic-red-team (#3433, #3439)</a> · <a href="https://github.com/magicsword-io/LOLRMM/pull/253" target="_blank" rel="noopener">@LOLRMM #253</a> · <a href="https://github.com/soxoj/maigret/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged" target="_blank" rel="noopener">@maigret (&times;10)</a>
-                <span class="proof-badge-inline" data-i18n="portfolio-lolbas-badge">&bull; 20 PRs Upstream Mergeados</span>
-              </div>
-            </div>
-          </div>
-          <div class="card-banner-wrap lolbas-banner">
-            <picture><source srcset="assets/img/lolbas_devcop95_banner.webp" type="image/webp"><img src="assets/img/lolbas_devcop95_banner.jpg" alt="LOLBAS Official Contribution Banner - DevCop95" width="1376" height="768" loading="lazy" decoding="async"></picture>
-          </div>
-          <p class="proof-copy" data-i18n="portfolio-lolbas-project-copy">Veinte contribuciones upstream fusionadas en librerías críticas, herramientas y estándares de seguridad, junto al reconocimiento <strong>Microsoft MSRC Special Mention (2027)</strong>: <strong>nih-at/libzip (#678)</strong> endureciendo desbordamientos de enteros/seek en C (<code>UNSIGNED_PLUS_SIGNED_FITS_CAPPED</code> y <code>zip_source_window.c</code> con pruebas ASan/UBSan); <strong>ProjectDiscovery Nuclei (#8378, #8379)</strong> corrigiendo el motor Go de matchers; <strong>LOLBAS (#525, #532, #539)</strong> en <code>Fsutil.exe</code> (T1685) y <code>Ssh.exe</code> (T1202); <strong>Microsoft Azure-Sentinel (#15693)</strong> con la consulta KQL <code>SshIndirectCommandExecution.yaml</code>; <strong>Red Canary Atomic Red Team (#3433, #3439)</strong>; <strong>LOLRMM (#253)</strong>; y <strong>Maigret (&times;10)</strong> eliminando falsos positivos OSINT (incl. <code>#3629</code> ChaturBate). En revisión activa: <strong>AOMediaCodec/libavif #3518/#3520</strong>, <strong>Elastic #6946 (Approved &times;2)</strong>, <strong>SigmaHQ #6310/#6323 (Approved) &amp; #6585</strong>, <strong>Atomic #3504</strong> y <strong>NVIDIA/garak #2357</strong>.</p>
-          <div class="proof-pill-list">
-            <span class="proof-pill">MSRC Special Mention 2027</span>
-            <span class="proof-pill">libzip #678 Merged</span>
-            <span class="proof-pill">Nuclei &times;2 Merged</span>
-            <span class="proof-pill">LOLBAS &times;3 Merged</span>
-            <span class="proof-pill">Azure-Sentinel #15693 Merged</span>
-            <span class="proof-pill">Atomic Red Team &times;2 Merged</span>
-            <span class="proof-pill">LOLRMM #253 Merged</span>
-            <span class="proof-pill">Maigret &times;10 Merged</span>
-            <span class="proof-pill">Elastic #6946 Approved</span>
-            <span class="proof-pill">Sigma #6310/#6323 Approved</span>
-          </div>
-          <div class="proof-actions">
-            <a class="proof-link" href="research/">
-              <span data-i18n="portfolio-research-cta">Ver investigaciones</span> <i class="bi bi-journal-code" aria-hidden="true"></i>
-            </a>
-            <a class="proof-link" href="https://msrc.microsoft.com/special-mention" target="_blank" rel="noopener">
-              <span data-i18n="portfolio-msrc-cta">MSRC Special Mention</span> <i class="bi bi-award" aria-hidden="true"></i>
-            </a>
-            <a class="proof-link" href="https://github.com/nih-at/libzip/pull/678" target="_blank" rel="noopener">
-              <span data-i18n="portfolio-libzip-cta">libzip (#678)</span> <i class="bi bi-cpu" aria-hidden="true"></i>
-            </a>
-            <a class="proof-link" href="https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged" target="_blank" rel="noopener">
-              <span data-i18n="portfolio-nuclei-cta">Nuclei (#8378, #8379)</span> <i class="bi bi-lightning-charge" aria-hidden="true"></i>
-            </a>
-            <a class="proof-link" href="https://github.com/LOLBAS-Project/LOLBAS/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged" target="_blank" rel="noopener">
-              <span data-i18n="portfolio-lolbas-cta-pr">LOLBAS (#525, #532, #539)</span> <i class="bi bi-github" aria-hidden="true"></i>
-            </a>
-            <a class="proof-link" href="https://github.com/redcanaryco/atomic-red-team/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged" target="_blank" rel="noopener">
-              <span data-i18n="portfolio-atomic-cta">Atomic Red Team (#3433, #3439)</span> <i class="bi bi-shield-shaded" aria-hidden="true"></i>
-            </a>
-            <a class="proof-link" href="https://www.itsc.cuhk.edu.hk/en/all-it/information-security/information-security-alerts/microsoft-denial-of-service-vulnerability-bigdiskbuster-cve-unknown/" target="_blank" rel="noopener">
-              <span data-i18n="portfolio-lolbas-cta-cuhk">Alerta CUHK</span> <i class="bi bi-building" aria-hidden="true"></i>
-            </a>
-          </div>
-        </article>
       </div>
 
-      <!-- Slide 1: BugBounty Flagship -->
-      <div class="deck-slide" id="deck-slide-1" role="tabpanel" aria-labelledby="deck-tab-1" data-slide-index="1" hidden>
-        <div class="proof-title">
-          <span data-i18n="portfolio-security-title">Security Research · Proyecto Estrella</span>
-          <i class="bi bi-shield-shaded ico-accent" aria-hidden="true"></i>
-        </div>
-        <article class="proof-card flagship-card">
-          <div class="flagship-glow" aria-hidden="true"></div>
-          <div class="proof-top">
-            <div class="cico"><i class="bi bi-bug-fill" aria-hidden="true"></i></div>
-            <div>
-              <div class="proof-kicker" data-i18n="portfolio-flagship-tag">Bug Bounty Workspace · HackerOne</div>
-              <h3 class="proof-name">bugbounty-lab101</h3>
-              <div class="proof-handle">@DevCop95/bugbounty-lab101</div>
-            </div>
-            <a class="flagship-stars" href="https://github.com/DevCop95/bugbounty-lab101" target="_blank" rel="noopener" aria-label="Estrellas en GitHub" data-repo="DevCop95/bugbounty-lab101">
-              <i class="bi bi-star-fill" aria-hidden="true"></i>
+      <div class="deck-slide repo-panel" id="deck-slide-1" role="tabpanel" aria-labelledby="deck-tab-1" data-slide-index="1" inert>
+        <div class="repo-heading">
+          <h3 class="contribution-title">bugbounty-lab101</h3>
+          <div class="repo-address">
+            <span><i class="bi bi-github" aria-hidden="true"></i> @DevCop95/bugbounty-lab101</span>
+            <a class="flagship-stars" href="https://github.com/DevCop95/bugbounty-lab101" target="_blank" rel="noopener" data-repo="DevCop95/bugbounty-lab101">
+              <i class="bi bi-star" aria-hidden="true"></i>
               <span class="fs-count" data-stars>-</span>
               <span class="fs-label" data-i18n="github-stars">estrellas</span>
             </a>
           </div>
-          <p class="proof-copy" data-i18n="portfolio-flagship-copy">Workspace completo de bug bounty para investigadores de HackerOne: enforcement de scope, pipeline automatizado de recon/vulnerabilidades con <strong>400+ herramientas</strong>, plantillas de reportes, watchlists de CVE/CWE y un lab local en VM. Construido para hunting disciplinado y ético.</p>
-          <div class="proof-pill-list">
-            <span class="proof-pill">Shell</span>
-            <span class="proof-pill">Scope Enforcement</span>
-            <span class="proof-pill">400+ Tools</span>
-            <span class="proof-pill">HackerOne</span>
-            <span class="proof-pill">CVE / CWE</span>
-          </div>
+        </div>
+        <p class="proof-copy" data-i18n="portfolio-flagship-copy">Workspace completo de bug bounty para investigadores de HackerOne: enforcement de scope, pipeline automatizado de recon/vulnerabilidades con <strong>400+ herramientas</strong>, plantillas de reportes, watchlists de CVE/CWE y un lab local en VM. Construido para hunting disciplinado y ético.</p>
+        <dl class="repo-spec">
+          <div><dt><span data-i18n="deck-tech">Tecnologías</span></dt><dd>Shell</dd></div>
+          <div><dt><span data-i18n="deck-platform">Plataforma</span></dt><dd>HackerOne</dd></div>
+          <div><dt><span data-i18n="deck-coverage">Cobertura</span></dt><dd>CVE / CWE</dd></div>
+        </dl>
+        <div class="proof-actions">
           <a class="proof-link" href="https://github.com/DevCop95/bugbounty-lab101" target="_blank" rel="noopener">
             <span data-i18n="portfolio-flagship-cta">Ver el repositorio</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
           </a>
-        </article>
+        </div>
       </div>
 
-      <!-- Slide 2: BDB-Guardian -->
-      <div class="deck-slide" id="deck-slide-2" role="tabpanel" aria-labelledby="deck-tab-2" data-slide-index="2" hidden>
-        <div class="proof-title">
-          <span data-i18n="portfolio-bdb-header">Kernel Handle Correlation · CUHK ITSC Cited</span>
-          <i class="bi bi-hdd-stack ico-accent" aria-hidden="true"></i>
+      <div class="deck-slide repo-panel" id="deck-slide-2" role="tabpanel" aria-labelledby="deck-tab-2" data-slide-index="2" inert>
+        <div class="repo-heading">
+          <h3 class="contribution-title">BDB-Guardian</h3>
+          <div class="repo-address">
+            <span><i class="bi bi-github" aria-hidden="true"></i> @DevCop95/BDB-Guardian</span>
+          </div>
         </div>
-        <article class="proof-card">
-          <div class="proof-top">
-            <div class="cico"><i class="bi bi-shield-fill-check" aria-hidden="true"></i></div>
-            <div>
-              <div class="proof-kicker" data-i18n="portfolio-bdb-tag">Defensive Windows Monitor · PowerShell &amp; Win32/C#</div>
-              <h3 class="proof-name">BDB-Guardian</h3>
-              <div class="proof-handle">@DevCop95/BDB-Guardian &middot; Cited by CUHK ITSC</div>
+        <p class="proof-copy" data-i18n="portfolio-bdb-copy">Monitor defensivo para ataques DoS tipo BigDiskBuster contra actualizaciones de Windows Defender. Correlaciona handles abiertos sobre <code>MRT.exe</code> y el volumen <code>C:</code> bajo un mismo PID mediante Restart Manager y <code>NtQuerySystemInformation</code>, e incluye reglas portables en Sigma y MDE KQL.</p>
+        <dl class="repo-spec">
+          <div><dt><span data-i18n="deck-tech">Tecnologías</span></dt><dd>PowerShell · Win32</dd></div>
+          <div><dt><span data-i18n="deck-platform">Plataforma</span></dt><dd>Windows</dd></div>
+          <div><dt><span data-i18n="deck-coverage">Cobertura</span></dt><dd>Sigma · KQL</dd></div>
+        </dl>
+        <div class="proof-actions">
+          <a class="proof-link" href="https://github.com/DevCop95/BDB-Guardian" target="_blank" rel="noopener">
+            <span data-i18n="portfolio-bdb-cta">Ver BDB-Guardian</span> <i class="bi bi-github" aria-hidden="true"></i>
+          </a>
+          <a class="proof-link" href="https://devcop95.github.io/BDB-Guardian/" target="_blank" rel="noopener">
+            <span data-i18n="portfolio-bdb-report-cta">Reporte de evidencia</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+          </a>
+          <a class="proof-link" href="research/bigdiskbuster-fsutil-defense-evasion/">
+            <span data-i18n="research-read-cta">Leer estudio</span> <i class="bi bi-journal-code" aria-hidden="true"></i>
+          </a>
+          <button type="button" class="deck-more" aria-haspopup="dialog" aria-controls="project-info-2">
+            <span data-i18n="deck-details">Detalle técnico</span> <i class="bi bi-plus-lg" aria-hidden="true"></i>
+          </button>
+          <dialog class="project-info" id="project-info-2" aria-labelledby="info-title-2">
+            <div class="info-heading">
+              <h4 id="info-title-2">BDB-Guardian</h4>
+              <form method="dialog"><button type="submit" class="info-close" autofocus><i class="bi bi-x-lg" aria-hidden="true"></i> <span data-i18n="deck-close">Cerrar</span></button></form>
             </div>
-          </div>
-          <div class="deck-terminal">
-            <div class="deck-terminal-head">
-              <span><i class="bi bi-cpu-fill" aria-hidden="true"></i> BDBMonitor.ps1 &rarr; Invoke-VolumeScan.ps1</span>
-              <span class="deck-terminal-status">&#9679; VERDICT: CRITICAL (SAME-PID)</span>
+            <div class="deck-terminal">
+              <div class="deck-terminal-head">
+                <span><i class="bi bi-cpu-fill" aria-hidden="true"></i> BDBMonitor.ps1 &rarr; Invoke-VolumeScan.ps1</span>
+                <span class="deck-terminal-status">&#9679; VERDICT: CRITICAL (SAME-PID)</span>
+              </div>
+              <div class="deck-terminal-grid">
+                <div class="deck-terminal-tile">
+                  <div class="deck-tile-kicker">IOC 01 &middot; RESTART MGR</div>
+                  <div class="deck-tile-title">MRT.exe Lock</div>
+                  <div class="deck-tile-sub">RM_PROCESS_INFO retry</div>
+                </div>
+                <div class="deck-terminal-tile">
+                  <div class="deck-tile-kicker">IOC 02 &middot; NT HANDLES</div>
+                  <div class="deck-tile-title">Volume C: Handle</div>
+                  <div class="deck-tile-sub">FILE_TYPE_DISK filter</div>
+                </div>
+                <div class="deck-terminal-tile">
+                  <div class="deck-tile-kicker">IOC 03 &middot; %TEMP%</div>
+                  <div class="deck-tile-title">Hidden GUID File</div>
+                  <div class="deck-tile-sub">6–14 s full scan</div>
+                </div>
+              </div>
             </div>
-            <div class="deck-terminal-grid deck-terminal-grid--3">
-              <div class="deck-terminal-tile">
-                <div class="deck-tile-kicker deck-tile-kicker--accent">IOC 01 &middot; RESTART MGR</div>
-                <div class="deck-tile-title">MRT.exe Lock</div>
-                <div class="deck-tile-sub">RM_PROCESS_INFO retry</div>
-              </div>
-              <div class="deck-terminal-tile">
-                <div class="deck-tile-kicker deck-tile-kicker--sky">IOC 02 &middot; NT HANDLES</div>
-                <div class="deck-tile-title">Volume C: Handle</div>
-                <div class="deck-tile-sub">FILE_TYPE_DISK filter</div>
-              </div>
-              <div class="deck-terminal-tile">
-                <div class="deck-tile-kicker deck-tile-kicker--amber">IOC 03 &middot; %TEMP%</div>
-                <div class="deck-tile-title">Hidden GUID File</div>
-                <div class="deck-tile-sub">6–14 s full scan</div>
-              </div>
-            </div>
-          </div>
-          <p class="proof-copy" data-i18n="portfolio-bdb-copy">Monitor defensivo para ataques DoS tipo BigDiskBuster contra actualizaciones de Windows Defender. Correlaciona handles abiertos sobre <code>MRT.exe</code> y el volumen <code>C:</code> bajo un mismo PID mediante Restart Manager y <code>NtQuerySystemInformation</code>, e incluye reglas portables en Sigma y MDE KQL.</p>
-          <div class="proof-pill-list">
-            <span class="proof-pill">PowerShell</span>
-            <span class="proof-pill">Win32 / P/Invoke</span>
-            <span class="proof-pill">Restart Manager</span>
-            <span class="proof-pill">CUHK ITSC</span>
-            <span class="proof-pill">MITRE T1562.001</span>
-          </div>
-          <div class="proof-actions">
-            <a class="proof-link" href="https://github.com/DevCop95/BDB-Guardian" target="_blank" rel="noopener">
-              <span data-i18n="portfolio-bdb-cta">Ver BDB-Guardian</span> <i class="bi bi-github" aria-hidden="true"></i>
-            </a>
-            <a class="proof-link" href="https://devcop95.github.io/BDB-Guardian/" target="_blank" rel="noopener">
-              <span data-i18n="portfolio-bdb-report-cta">Reporte de evidencia</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
-            </a>
-            <a class="proof-link" href="research/bigdiskbuster-fsutil-defense-evasion/">
-              <span data-i18n="research-read-cta">Leer Deep Dive</span> <i class="bi bi-journal-code" aria-hidden="true"></i>
-            </a>
-          </div>
-        </article>
+          </dialog>
+        </div>
       </div>
 
-      <!-- Slide 3: pullgoscript -->
-      <div class="deck-slide" id="deck-slide-3" role="tabpanel" aria-labelledby="deck-tab-3" data-slide-index="3" hidden>
-        <div class="proof-title">
-          <span data-i18n="portfolio-pullgo-header">Systems Security Engineering · Go &amp; Assembly</span>
-          <i class="bi bi-lock-fill ico-accent" aria-hidden="true"></i>
+      <div class="deck-slide repo-panel" id="deck-slide-3" role="tabpanel" aria-labelledby="deck-tab-3" data-slide-index="3" inert>
+        <div class="repo-heading">
+          <h3 class="contribution-title">pullgoscript</h3>
+          <div class="repo-address">
+            <span><i class="bi bi-github" aria-hidden="true"></i> @DevCop95/pullgoscript</span>
+          </div>
         </div>
-        <article class="proof-card">
-          <div class="proof-top">
-            <div class="cico"><i class="bi bi-shield-lock-fill" aria-hidden="true"></i></div>
-            <div>
-              <div class="proof-kicker" data-i18n="portfolio-pullgo-tag">Windows Audit &amp; Hardened Console · Go + Assembly</div>
-              <h3 class="proof-name">pullgoscript</h3>
-              <div class="proof-handle">@DevCop95/pullgoscript</div>
-            </div>
-          </div>
-          <div class="deck-terminal">
-            <div class="deck-terminal-head">
-              <span><i class="bi bi-terminal" aria-hidden="true"></i> pullgoscript --audit --bind 127.0.0.1</span>
-              <span class="deck-terminal-status">&#9679; GOSEC + FUZZ TESTED</span>
-            </div>
-            <div class="deck-terminal-grid">
-              <div class="deck-terminal-tile">
-                <div class="deck-tile-kicker deck-tile-kicker--accent">HEADLESS AUDIT</div>
-                <div class="deck-tile-title">Attack-Surface Check</div>
-                <div class="deck-tile-sub">CI &amp; Blue Team ready</div>
-              </div>
-              <div class="deck-terminal-tile">
-                <div class="deck-tile-kicker deck-tile-kicker--sky">BOUNDARY GUARD</div>
-                <div class="deck-tile-title">Host / Origin Fuzzing</div>
-                <div class="deck-tile-sub">Loopback 127.0.0.1</div>
-              </div>
-              <div class="deck-terminal-tile">
-                <div class="deck-tile-kicker deck-tile-kicker--amber">EXPLICIT GATING</div>
-                <div class="deck-tile-title">T1003 · T1555 · T1547</div>
-                <div class="deck-tile-sub">Flag-gated modules</div>
-              </div>
-            </div>
-          </div>
-          <p class="proof-copy" data-i18n="portfolio-pullgo-copy">Toolkit en Go y Assembly para auditoría headless de exposición de credenciales en Windows orientada a equipos Blue Team y CI, junto a una consola endurecida en <code>127.0.0.1</code> con pruebas de fuzzing sobre guardas <code>Host</code>/<code>Origin</code> y análisis estático con <code>gosec</code>.</p>
-          <div class="proof-pill-list">
-            <span class="proof-pill">Go</span>
-            <span class="proof-pill">Assembly</span>
-            <span class="proof-pill">Fuzzing</span>
-            <span class="proof-pill">gosec</span>
-            <span class="proof-pill">MITRE T1003 · T1555</span>
-          </div>
+        <p class="proof-copy" data-i18n="portfolio-pullgo-copy">Toolkit en Go y Assembly para auditoría headless de exposición de credenciales en Windows orientada a equipos Blue Team y CI, junto a una consola endurecida en <code>127.0.0.1</code> con pruebas de fuzzing sobre guardas <code>Host</code>/<code>Origin</code> y análisis estático con <code>gosec</code>.</p>
+        <dl class="repo-spec">
+          <div><dt><span data-i18n="deck-tech">Tecnologías</span></dt><dd>Go · Assembly</dd></div>
+          <div><dt><span data-i18n="deck-platform">Plataforma</span></dt><dd>Windows</dd></div>
+          <div><dt><span data-i18n="deck-checks">Pruebas</span></dt><dd>Fuzzing · gosec</dd></div>
+        </dl>
+        <div class="proof-actions">
           <a class="proof-link" href="https://github.com/DevCop95/pullgoscript" target="_blank" rel="noopener">
             <span data-i18n="portfolio-backend-project-cta">Explorar Código</span> <i class="bi bi-github" aria-hidden="true"></i>
           </a>
-        </article>
+          <button type="button" class="deck-more" aria-haspopup="dialog" aria-controls="project-info-3">
+            <span data-i18n="deck-details">Detalle técnico</span> <i class="bi bi-plus-lg" aria-hidden="true"></i>
+          </button>
+          <dialog class="project-info" id="project-info-3" aria-labelledby="info-title-3">
+            <div class="info-heading">
+              <h4 id="info-title-3">pullgoscript</h4>
+              <form method="dialog"><button type="submit" class="info-close" autofocus><i class="bi bi-x-lg" aria-hidden="true"></i> <span data-i18n="deck-close">Cerrar</span></button></form>
+            </div>
+            <div class="deck-terminal">
+              <div class="deck-terminal-head">
+                <span><i class="bi bi-terminal" aria-hidden="true"></i> pullgoscript --audit --bind 127.0.0.1</span>
+                <span class="deck-terminal-status">&#9679; GOSEC + FUZZ TESTED</span>
+              </div>
+              <div class="deck-terminal-grid">
+                <div class="deck-terminal-tile">
+                  <div class="deck-tile-kicker">HEADLESS AUDIT</div>
+                  <div class="deck-tile-title">Attack-Surface Check</div>
+                  <div class="deck-tile-sub">CI &amp; Blue Team ready</div>
+                </div>
+                <div class="deck-terminal-tile">
+                  <div class="deck-tile-kicker">BOUNDARY GUARD</div>
+                  <div class="deck-tile-title">Host / Origin Fuzzing</div>
+                  <div class="deck-tile-sub">Loopback 127.0.0.1</div>
+                </div>
+                <div class="deck-terminal-tile">
+                  <div class="deck-tile-kicker">EXPLICIT GATING</div>
+                  <div class="deck-tile-title">T1003 · T1555 · T1547</div>
+                  <div class="deck-tile-sub">Flag-gated modules</div>
+                </div>
+              </div>
+            </div>
+          </dialog>
+        </div>
       </div>
 
-      <!-- Slide 4: dev101x-pentest-lab -->
-      <div class="deck-slide" id="deck-slide-4" role="tabpanel" aria-labelledby="deck-tab-4" data-slide-index="4" hidden>
-        <div class="proof-title">
-          <span data-i18n="portfolio-pentestlab-header">Docker Security Lab · Multi-Stage Kill Chain</span>
-          <i class="bi bi-hdd-network-fill ico-accent" aria-hidden="true"></i>
+      <div class="deck-slide repo-panel" id="deck-slide-4" role="tabpanel" aria-labelledby="deck-tab-4" data-slide-index="4" inert>
+        <div class="repo-heading">
+          <h3 class="contribution-title">dev101x-pentest-lab</h3>
+          <div class="repo-address">
+            <span><i class="bi bi-github" aria-hidden="true"></i> @DevCop95/dev101x-pentest-lab</span>
+          </div>
         </div>
-        <article class="proof-card">
-          <div class="proof-top">
-            <div class="cico"><i class="bi bi-hdd-network-fill" aria-hidden="true"></i></div>
-            <div>
-              <div class="proof-kicker" data-i18n="portfolio-pentestlab-tag">Pro Lab Simulation · Docker &amp; Python</div>
-              <h3 class="proof-name" data-i18n="portfolio-aprendeapi-title">dev101x-pentest-lab: Multi-Stage Red Team Box</h3>
-              <div class="proof-handle">@DevCop95/dev101x-pentest-lab</div>
+        <p class="proof-copy" data-i18n="portfolio-aprendeapi-copy">Laboratorio autocontenido en Docker estilo Pro Lab para entrenamiento de seguridad ofensiva: encadena SQL Injection ciego en el perímetro, pivoteo hacia red interna aislada y escalada de privilegios vía binarios SUID en Linux, con validación de banderas en tiempo real.</p>
+        <dl class="repo-spec">
+          <div><dt><span data-i18n="deck-tech">Tecnologías</span></dt><dd>Docker · Python</dd></div>
+          <div><dt><span data-i18n="deck-environment">Entorno</span></dt><dd><span data-i18n="deck-local">Contenedores locales</span></dd></div>
+          <div><dt><span data-i18n="deck-format">Formato</span></dt><dd>Pro Lab</dd></div>
+        </dl>
+        <div class="proof-actions">
+          <a class="proof-link" href="https://github.com/DevCop95/dev101x-pentest-lab" target="_blank" rel="noopener">
+            <span data-i18n="portfolio-backend-project-cta">Explorar Código</span> <i class="bi bi-github" aria-hidden="true"></i>
+          </a>
+          <a class="proof-link" href="https://github.com/DevCop95/dev101x-pentest-lab#readme" target="_blank" rel="noopener">
+            <span data-i18n="portfolio-pentestlab-guide-cta">Arquitectura &amp; Guía</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+          </a>
+          <button type="button" class="deck-more" aria-haspopup="dialog" aria-controls="project-info-4">
+            <span data-i18n="deck-details">Detalle técnico</span> <i class="bi bi-plus-lg" aria-hidden="true"></i>
+          </button>
+          <dialog class="project-info" id="project-info-4" aria-labelledby="info-title-4">
+            <div class="info-heading">
+              <h4 id="info-title-4">dev101x-pentest-lab</h4>
+              <form method="dialog"><button type="submit" class="info-close" autofocus><i class="bi bi-x-lg" aria-hidden="true"></i> <span data-i18n="deck-close">Cerrar</span></button></form>
             </div>
-          </div>
-          <div class="deck-terminal">
-            <div class="deck-terminal-head">
-              <span><i class="bi bi-terminal-fill" aria-hidden="true"></i> root@dev101x-lab:~/killchain</span>
-              <span class="deck-terminal-status">&#9679; DOCKER COMPOSE MULTI-NET</span>
+            <div class="deck-terminal">
+              <div class="deck-terminal-head">
+                <span><i class="bi bi-terminal-fill" aria-hidden="true"></i> root@dev101x-lab:~/killchain</span>
+                <span class="deck-terminal-status">&#9679; DOCKER COMPOSE MULTI-NET</span>
+              </div>
+              <div class="deck-terminal-grid">
+                <div class="deck-terminal-tile">
+                  <div class="deck-tile-kicker">STAGE 01 · PERIMETER</div>
+                  <div class="deck-tile-title">Blind SQL Injection</div>
+                  <div class="deck-tile-sub">Auth bypass &amp; dump</div>
+                </div>
+                <div class="deck-terminal-tile">
+                  <div class="deck-tile-kicker">STAGE 02 · PIVOT</div>
+                  <div class="deck-tile-title">Internal Subnet</div>
+                  <div class="deck-tile-sub">Lateral movement</div>
+                </div>
+                <div class="deck-terminal-tile">
+                  <div class="deck-tile-kicker">STAGE 03 · PRIVESC</div>
+                  <div class="deck-tile-title">SUID Exploitation</div>
+                  <div class="deck-tile-sub">Root shell escalation</div>
+                </div>
+                <div class="deck-terminal-tile">
+                  <div class="deck-tile-kicker">STAGE 04 · VERIFY</div>
+                  <div class="deck-tile-title">Live Flag Engine</div>
+                  <div class="deck-tile-sub">Server-side validation</div>
+                </div>
+              </div>
             </div>
-            <div class="deck-terminal-grid">
-              <div class="deck-terminal-tile">
-                <div class="deck-tile-kicker deck-tile-kicker--accent">STAGE 01 · PERIMETER</div>
-                <div class="deck-tile-title">Blind SQL Injection</div>
-                <div class="deck-tile-sub">Auth bypass &amp; dump</div>
-              </div>
-              <div class="deck-terminal-tile">
-                <div class="deck-tile-kicker deck-tile-kicker--sky">STAGE 02 · PIVOT</div>
-                <div class="deck-tile-title">Internal Subnet</div>
-                <div class="deck-tile-sub">Lateral movement</div>
-              </div>
-              <div class="deck-terminal-tile">
-                <div class="deck-tile-kicker deck-tile-kicker--amber">STAGE 03 · PRIVESC</div>
-                <div class="deck-tile-title">SUID Exploitation</div>
-                <div class="deck-tile-sub">Root shell escalation</div>
-              </div>
-              <div class="deck-terminal-tile deck-terminal-tile--emerald">
-                <div class="deck-tile-kicker deck-tile-kicker--emerald">STAGE 04 · VERIFY</div>
-                <div class="deck-tile-title">Live Flag Engine</div>
-                <div class="deck-tile-sub">Server-side validation</div>
-              </div>
-            </div>
-          </div>
-          <p class="proof-copy" data-i18n="portfolio-aprendeapi-copy">Laboratorio autocontenido en Docker estilo Pro Lab para entrenamiento de seguridad ofensiva: encadena SQL Injection ciego en el perímetro, pivoteo hacia red interna aislada y escalada de privilegios vía binarios SUID en Linux, con validación de banderas en tiempo real.</p>
-          <div class="proof-pill-list">
-            <span class="proof-pill">Docker</span>
-            <span class="proof-pill">Python</span>
-            <span class="proof-pill">Blind SQLi</span>
-            <span class="proof-pill">Network Pivoting</span>
-            <span class="proof-pill">SUID Privesc</span>
-          </div>
-          <div class="proof-actions">
-            <a class="proof-link" href="https://github.com/DevCop95/dev101x-pentest-lab" target="_blank" rel="noopener">
-              <span data-i18n="portfolio-backend-project-cta">Explorar Código</span> <i class="bi bi-github" aria-hidden="true"></i>
-            </a>
-            <a class="proof-link" href="https://github.com/DevCop95/dev101x-pentest-lab#readme" target="_blank" rel="noopener">
-              <span data-i18n="portfolio-pentestlab-guide-cta">Arquitectura &amp; Guía</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
-            </a>
-          </div>
-        </article>
+          </dialog>
+        </div>
       </div>
 
-      <!-- Slide 5: dev101_bot -->
-      <div class="deck-slide" id="deck-slide-5" role="tabpanel" aria-labelledby="deck-tab-5" data-slide-index="5" hidden>
-        <div class="proof-title">
-          <span data-i18n="portfolio-backend-title">Threat Intelligence Pipeline · Serverless</span>
-          <i class="bi bi-telegram ico-accent" aria-hidden="true"></i>
+      <div class="deck-slide repo-panel" id="deck-slide-5" role="tabpanel" aria-labelledby="deck-tab-5" data-slide-index="5" inert>
+        <div class="repo-heading">
+          <h3 class="contribution-title">dev101_bot + cYHBernews</h3>
+          <div class="repo-address">
+            <span><i class="bi bi-github" aria-hidden="true"></i> @DevCop95/dev101_bot</span>
+          </div>
         </div>
-        <article class="proof-card">
-          <div class="proof-top">
-            <div class="cico"><i class="bi bi-telegram" aria-hidden="true"></i></div>
-            <div>
-              <div class="proof-kicker">Threat Intel &amp; Serverless</div>
-              <h3 class="proof-name" data-i18n="portfolio-dev101-title">dev101_bot + cYHBernews</h3>
-              <div class="proof-handle">@DevCop95/dev101_bot</div>
+        <p class="proof-copy" data-i18n="portfolio-dev101-copy">Sistema que recopila y resume inteligencia de amenazas e IA con Python y Groq, automatizado con Cloudflare Workers y GitHub Actions. Distribuye las alertas a Telegram y alimenta <strong>cYHBernews</strong>.</p>
+        <dl class="repo-spec">
+          <div><dt><span data-i18n="deck-tech">Tecnologías</span></dt><dd>Python · Groq</dd></div>
+          <div><dt><span data-i18n="deck-automation">Automatización</span></dt><dd>GitHub Actions · Cloudflare Workers</dd></div>
+          <div><dt><span data-i18n="deck-distribution">Distribución</span></dt><dd>Telegram · cYHBernews</dd></div>
+        </dl>
+        <div class="proof-actions">
+          <a class="proof-link" href="https://devcop95.github.io/cYHBernews/" target="_blank" rel="noopener">
+            <span data-i18n="portfolio-dev101-demo">Ver cYHBernews</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+          </a>
+          <a class="proof-link" href="https://github.com/DevCop95/dev101_bot" target="_blank" rel="noopener">
+            <span data-i18n="portfolio-backend-project-cta">Explorar Código</span> <i class="bi bi-github" aria-hidden="true"></i>
+          </a>
+          <button type="button" class="deck-more" aria-haspopup="dialog" aria-controls="project-info-5">
+            <span data-i18n="deck-screenshot">Ver captura</span> <i class="bi bi-plus-lg" aria-hidden="true"></i>
+          </button>
+          <dialog class="project-info" id="project-info-5" aria-labelledby="info-title-5">
+            <div class="info-heading">
+              <h4 id="info-title-5">dev101_bot + cYHBernews</h4>
+              <form method="dialog"><button type="submit" class="info-close" autofocus><i class="bi bi-x-lg" aria-hidden="true"></i> <span data-i18n="deck-close">Cerrar</span></button></form>
             </div>
-          </div>
-          <div class="project-image-wrap bot-banner">
-            <picture><source srcset="assets/img/bot101.webp" type="image/webp"><img src="assets/img/bot101.png" alt="cYHBernews" width="1774" height="887" loading="lazy" decoding="async"></picture>
-          </div>
-          <p class="proof-copy" data-i18n="portfolio-dev101-copy">Sistema que recopila y resume inteligencia de amenazas e IA con Python y Groq, automatizado con Cloudflare Workers y GitHub Actions. Distribuye las alertas a Telegram y alimenta <strong>cYHBernews</strong>.</p>
-          <div class="proof-pill-list">
-            <span class="proof-pill">Cloudflare Workers</span>
-            <span class="proof-pill">GitHub Actions</span>
-            <span class="proof-pill">Python</span>
-            <span class="proof-pill">Groq</span>
-          </div>
-          <div class="proof-actions">
-            <a class="proof-link" href="https://devcop95.github.io/cYHBernews/" target="_blank" rel="noopener">
-              <span data-i18n="portfolio-dev101-demo">Ver cYHBernews</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
-            </a>
-            <a class="proof-link" href="https://github.com/DevCop95/dev101_bot" target="_blank" rel="noopener">
-              <span data-i18n="portfolio-backend-project-cta">Explorar Código</span> <i class="bi bi-github" aria-hidden="true"></i>
-            </a>
-          </div>
-        </article>
+            <div class="bot-banner">
+              <picture><source srcset="assets/img/bot101.webp" type="image/webp"><img src="assets/img/bot101.png" alt="cYHBernews" width="1774" height="887" loading="lazy" decoding="async"></picture>
+            </div>
+          </dialog>
+        </div>
       </div>
 
-      <!-- Slide 6: Social Proof -->
-      <div class="deck-slide" id="deck-slide-6" role="tabpanel" aria-labelledby="deck-tab-6" data-slide-index="6" hidden>
-        <div class="proof-title">
-          <span data-i18n="portfolio-proof-title">Engineering Presence · Social Proof</span>
-          <i class="bi bi-shield-check ico-accent" aria-hidden="true"></i>
-        </div>
-        <div class="proof-grid">
-          <!-- GitHub Card -->
-          <article class="proof-card">
-            <div class="proof-top">
-              <picture>
-                <source srcset="assets/img/social/github-avatar.webp" type="image/webp">
-                <img src="assets/img/social/github-avatar.jpg" alt="DevCop95" class="proof-avatar" width="128" height="128" loading="lazy" decoding="async">
-              </picture>
-              <div>
-                <div class="proof-kicker" data-i18n="portfolio-github-status">GitHub Status</div>
-                <h3 class="proof-name">Yared Henriquez</h3>
-                <div class="proof-handle">@DevCop95</div>
-              </div>
-            </div>
+      <div class="deck-slide profiles-panel" id="deck-slide-6" role="tabpanel" aria-labelledby="deck-tab-6" data-slide-index="6" inert>
+        <h3 class="contribution-title" data-i18n="portfolio-proof-title">Actividad y credenciales</h3>
+        <div class="profiles-grid">
+          <article>
+            <h4><i class="bi bi-github" aria-hidden="true"></i> GitHub <span>@DevCop95</span></h4>
             <div class="github-metrics" aria-describedby="github-metrics-note">
               <div>
                 <strong data-gh-stat="followers">-</strong>
@@ -987,32 +724,11 @@
                 <span data-i18n="github-public-repos">Repositorios públicos</span>
               </div>
               <div>
-                <strong class="gh-metric-accent">#16</strong>
+                <strong>#16</strong>
                 <span data-i18n="github-rank-colombia">Rank Colombia</span>
               </div>
             </div>
-            <p class="proof-note" id="github-metrics-note" data-i18n="github-metrics-note">Fuente: API de GitHub &amp; committers.top Colombia. Un guion indica un dato no disponible.</p>
-            <div class="proof-pill-list">
-              <span class="proof-pill">Top #16 Colombia</span>
-              <span class="proof-pill">MSRC Special Mention 2027</span>
-              <span class="proof-pill">Open Source Colombia</span>
-              <span class="proof-pill">Pull Shark</span>
-              <span class="proof-pill">Pair Extraordinaire</span>
-              <span class="proof-pill">YOLO</span>
-            </div>
-            <div class="proof-actions">
-              <a class="proof-link" href="https://github.com/DevCop95" target="_blank" rel="noopener">
-                <span data-i18n="portfolio-github-cta">Acceder al código</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
-              </a>
-              <a class="proof-link" href="https://msrc.microsoft.com/special-mention" target="_blank" rel="noopener">
-                <span data-i18n="portfolio-msrc-cta">MSRC Special Mention</span> <i class="bi bi-award" aria-hidden="true"></i>
-              </a>
-            </div>
             <div class="gh-chart-wrap">
-              <div class="gh-chart-head">
-                <i class="bi bi-graph-up-arrow" aria-hidden="true"></i>
-                <span data-i18n="github-chart-header">Contribuciones en GitHub</span>
-              </div>
               <div class="gh-chart-scroll">
                 <div class="gh-chart" id="ghChart" data-gh-user="DevCop95" role="img" aria-label="Calendario de contribuciones en GitHub"></div>
               </div>
@@ -1021,49 +737,34 @@
                   <i class="bi bi-calendar3" aria-hidden="true"></i> <span data-i18n="github-chart-range">Últimos 12 meses</span>
                   · <span data-gh-total>—</span> <span data-i18n="github-chart-total-label">contribuciones</span>
                 </p>
-                <p class="gh-chart-hint">
-                  <i class="bi bi-arrow-left-right" aria-hidden="true"></i> <span data-i18n="github-scroll-hint">Desliza para ver meses</span>
-                </p>
               </div>
             </div>
+            <p class="profile-note">Open Source Colombia · Pull Shark · Pair Extraordinaire · YOLO</p>
+            <p class="proof-note" id="github-metrics-note" data-i18n="github-metrics-note">Datos de GitHub y committers.top Colombia.</p>
           </article>
-
-          <!-- Salesforce Card -->
-          <article class="proof-card">
-            <div class="proof-top">
+          <article>
+            <h4><i class="bi bi-cloud" aria-hidden="true"></i> Salesforce Trailhead <span>Yared Dev</span></h4>
+            <div class="trailhead-status">
+              <span data-i18n="trailhead-rank-label">Rango actual</span>
+              <strong>Ranger</strong>
+            </div>
+            <div class="trailhead-badges">
               <picture>
-                <source srcset="assets/img/social/salesforce-avatar.webp" type="image/webp">
-                <img src="assets/img/social/salesforce-avatar.jpg" alt="Yared Dev" class="proof-avatar" width="128" height="128" loading="lazy" decoding="async">
+                <source srcset="assets/img/social/trailhead-ranger.webp" type="image/webp">
+                <img src="assets/img/social/trailhead-ranger.png" alt="Salesforce Ranger Rank" class="trailhead-ranger-img" width="177" height="142" loading="lazy" decoding="async">
               </picture>
-              <div>
-                <div class="proof-kicker">Salesforce Trailhead</div>
-                <h3 class="proof-name">Yared Dev</h3>
-                <div class="proof-handle">Ranger Rank</div>
-              </div>
+              <picture>
+                <source srcset="assets/img/social/trailhead-agentblazer-2025.webp" type="image/webp">
+                <img src="assets/img/social/trailhead-agentblazer-2025.png" alt="Agentblazer 2025" class="trailhead-agent-img" width="400" height="86" loading="lazy" decoding="async">
+              </picture>
             </div>
-            <div class="trailhead-status-wrap">
-              <div class="trailhead-badges">
-                <picture>
-                  <source srcset="assets/img/social/trailhead-ranger.webp" type="image/webp">
-                  <img src="assets/img/social/trailhead-ranger.png" alt="Salesforce Ranger Rank" class="trailhead-ranger-img" width="177" height="142" loading="lazy" decoding="async">
-                </picture>
-                <picture>
-                  <source srcset="assets/img/social/trailhead-agentblazer-2025.webp" type="image/webp">
-                  <img src="assets/img/social/trailhead-agentblazer-2025.png" alt="Agentblazer 2025" class="trailhead-agent-img" width="400" height="86" loading="lazy" decoding="async">
-                </picture>
-              </div>
-              <div class="trailhead-kicker" data-i18n="trailhead-rank-label">Rango Actual</div>
-              <div class="trailhead-rank">RANGER</div>
-            </div>
-            <div class="proof-pill-list">
-              <span class="proof-pill">Agentblazer</span>
-              <span class="proof-pill">4 Superbadges</span>
-              <span class="proof-pill">Architect</span>
-            </div>
-            <a class="proof-link" href="https://www.salesforce.com/trailblazer/yhenriquezblanquicett" target="_blank" rel="noopener">
-              <span data-i18n="portfolio-trailhead-cta">Ver perfil oficial</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
-            </a>
+            <p class="profile-note">Agentblazer · 4 Superbadges · Architect</p>
           </article>
+        </div>
+        <div class="proof-actions">
+          <a class="proof-link" href="https://github.com/DevCop95" target="_blank" rel="noopener"><span data-i18n="portfolio-github-cta">Ver GitHub</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+          <a class="proof-link" href="https://www.salesforce.com/trailblazer/yhenriquezblanquicett" target="_blank" rel="noopener"><span data-i18n="portfolio-trailhead-cta">Ver Trailhead</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+          <a class="proof-link" href="https://msrc.microsoft.com/special-mention" target="_blank" rel="noopener"><span data-i18n="portfolio-msrc-cta">MSRC Special Mention</span> <i class="bi bi-award" aria-hidden="true"></i></a>
         </div>
       </div>
     </div>
@@ -1071,7 +772,7 @@
     <!-- Deck Footer Controls -->
     <div class="deck-footer">
       <button type="button" class="deck-nav-btn" id="deckPrevBtn"><i class="bi bi-chevron-left" aria-hidden="true"></i> <span data-i18n="deck-btn-prev">Anterior</span></button>
-      <div class="deck-counter"><span id="deckCurrentIndex">1</span> / <span id="deckTotalCount">7</span></div>
+      <div class="deck-counter" aria-live="polite" aria-atomic="true"><span id="deckCurrentIndex">1</span> / <span id="deckTotalCount">7</span></div>
       <div class="deck-dots-container" id="deckDots"></div>
       <button type="button" class="deck-nav-btn" id="deckNextBtn"><span data-i18n="deck-btn-next">Siguiente</span> <i class="bi bi-chevron-right" aria-hidden="true"></i></button>
     </div>
@@ -1323,11 +1024,220 @@
   </div>
 </section>
 
-
-<section class="section" id="services" aria-label="Servicios">
+<section class="section" id="about" aria-labelledby="about-heading">
   <div class="sec-label reveal">
-    <span class="sec-label-tag" data-i18n="services-label">06 - Servicios</span>
-    <div class="sec-label-line"></div>
+    <span class="chapter-no" aria-hidden="true">03</span>
+    <div class="sec-label-tag" id="about-heading" data-i18n="about-label">Sobre mí</div>
+    <div class="sec-label-line" aria-hidden="true"></div>
+  </div>
+  <div class="about-grid">
+    <aside class="about-img reveal">
+      <div class="about-photo-wrap card">
+        <div class="wrapper">
+          <picture>
+            <source srcset="assets/img/profile-img.webp" type="image/webp">
+            <img src="assets/img/profile-img.jpg" alt="Yared Henriquez (Dev101x / DevCop95) - Detection Engineering &amp; AI Security Researcher" class="cover-image" width="1024" height="1024" loading="lazy" decoding="async">
+          </picture>
+        </div>
+        <a href="https://devcop95.github.io/cYHBernews" target="_blank" rel="noopener" class="cyber-hover-card" aria-label="cYHBernews - Noticias de Ciberseguridad">
+          <div class="chc-tag"><i class="bi bi-broadcast-pin" aria-hidden="true"></i> <span data-i18n="chc-tag">Noticias de Ciberseguridad</span></div>
+          <div class="chc-title">cYHBernews</div>
+          <div class="chc-arrow"><i class="bi bi-arrow-up-right" aria-hidden="true"></i> <span data-i18n="chc-arrow">Visitar</span></div>
+        </a>
+      </div>
+    </aside>
+    <div class="about-text reveal d1">
+      <h2 class="stit" data-i18n="about-title">De la investigación a la <em>detección</em></h2>
+      <p data-i18n="about-copy">Soy <strong>Yared Henriquez</strong>. En GitHub firmo como <strong>DevCop95</strong> y en la comunidad de seguridad me conocen como <strong>Dev101x</strong>. Trabajo como pentester en Henkel y curso el máster en Inteligencia Artificial de la Universitat de Barcelona.</p>
+      <p data-i18n="about-impact">Me interesa qué señales quedan cuando una amenaza pasa inadvertida. He contribuido a Microsoft Sentinel, LOLBAS, Nuclei y libzip, entre otros proyectos. Mi trabajo con <strong>BDB-Guardian</strong> fue citado por el equipo de TI de la Universidad China de Hong Kong.</p>
+      <div class="about-meta-grid">
+        <a class="about-meta-card" href="https://github.com/search?q=is%3Apr+author%3ADevCop95+is%3Amerged&amp;type=pullrequests" target="_blank" rel="noopener">
+          <div class="about-meta-k" data-i18n="about-meta-role">Código abierto</div>
+          <strong class="about-meta-v" data-i18n="about-meta-role-v">20+ PR aceptadas</strong>
+        </a>
+        <a class="about-meta-card" href="https://msrc.microsoft.com/special-mention" target="_blank" rel="noopener">
+          <div class="about-meta-k" data-i18n="about-meta-city">Reconocimiento</div>
+          <strong class="about-meta-v about-meta-v--accent" data-i18n="about-meta-city-v">Microsoft MSRC · 2027</strong>
+        </a>
+        <a class="about-meta-card" href="https://committers.top/colombia" target="_blank" rel="noopener">
+          <div class="about-meta-k" data-i18n="about-meta-rank">Actividad en GitHub</div>
+          <strong class="about-meta-v" data-i18n="about-meta-rank-v">Ranking de Colombia</strong>
+        </a>
+        <a class="about-meta-card" href="https://github.com/Mteheran/opensource-colombia" target="_blank" rel="noopener">
+          <div class="about-meta-k" data-i18n="about-meta-dir">Comunidad</div>
+          <strong class="about-meta-v" data-i18n="about-meta-dir-v">Open Source Colombia</strong>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="skills" aria-labelledby="skills-heading">
+  <div class="sec-label reveal">
+    <span class="chapter-no" aria-hidden="true">04</span>
+    <div class="sec-label-tag" id="skills-heading" data-i18n="skills-label">Habilidades</div>
+    <div class="sec-label-line" aria-hidden="true"></div>
+  </div>
+  <div class="ski-grid">
+    <div class="ski-left reveal">
+      <h2 class="stit" data-i18n="skills-title">Stack técnico<br><em>y especialización</em></h2>
+      <p data-i18n="skills-copy">Especializado en ingeniería de detección multiplataforma, emulación de adversarios y seguridad aplicada a sistemas de IA y agentes autónomos.</p>
+    </div>
+    <div class="skigroups reveal d1">
+      <div class="skigroup">
+        <div class="skig-title" data-i18n="skills-group-1">Detection Engineering &amp; Threat Emulation</div>
+        <div class="skitags">
+          <span class="skitag"><i class="bi bi-shield-check ico-accent" aria-hidden="true"></i> Sigma</span>
+          <span class="skitag"><i class="bi bi-terminal ico-blue" aria-hidden="true"></i> KQL (Sentinel/MDE)</span>
+          <span class="skitag"><i class="bi bi-diagram-3-fill ico-teal" aria-hidden="true"></i> Elastic EQL</span>
+          <span class="skitag"><i class="bi bi-bullseye ico-red" aria-hidden="true"></i> MITRE ATT&amp;CK</span>
+          <span class="skitag"><i class="bi bi-lightning-charge-fill ico-amber" aria-hidden="true"></i> Atomic Red Team</span>
+          <span class="skitag"><i class="bi bi-activity" aria-hidden="true"></i> Sysmon / ETW</span>
+        </div>
+      </div>
+      <div class="skigroup">
+        <div class="skig-title" data-i18n="skills-group-2">Offensive &amp; Applied AI Security</div>
+        <div class="skitags">
+          <span class="skitag"><i class="bi bi-shield-lock-fill ico-accent" aria-hidden="true"></i> Pentesting</span>
+          <span class="skitag"><i class="bi bi-cpu" aria-hidden="true"></i> AI Agents &amp; MCP</span>
+          <span class="skitag"><i class="bi bi-shield-shaded ico-purple" aria-hidden="true"></i> LLM Guardrails</span>
+          <span class="skitag"><i class="bi bi-safe2-fill ico-green" aria-hidden="true"></i> AppSec (OWASP)</span>
+          <span class="skitag"><i class="bi bi-layers-half ico-amber" aria-hidden="true"></i> <span data-i18n="skills-win-internals">Windows Internals</span></span>
+          <a href="https://profile.hackthebox.com/profile/019f8d0f-a8d2-73bb-8f12-d863b7261aa3" target="_blank" rel="noopener" class="skitag skitag--link" title="Ver perfil en Hack The Box"><i class="bi bi-patch-check-fill ico-accent" aria-hidden="true"></i> HTB Pro Labs <i class="bi bi-arrow-up-right skitag-arrow" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div class="skigroup">
+        <div class="skig-title" data-i18n="skills-group-3">Systems &amp; Security Engineering</div>
+        <div class="skitags">
+          <span class="skitag"><i class="devicon-python-plain" aria-hidden="true"></i> Python</span>
+          <span class="skitag"><i class="devicon-go-original-wordmark colored" aria-hidden="true"></i> Go</span>
+          <span class="skitag"><i class="bi bi-terminal-fill ico-ps" aria-hidden="true"></i> PowerShell</span>
+          <span class="skitag"><i class="bi bi-code-square ico-bash" aria-hidden="true"></i> Bash</span>
+          <span class="skitag"><i class="devicon-docker-plain ico-docker" aria-hidden="true"></i> Docker</span>
+          <span class="skitag"><i class="devicon-linux-plain tcell-linux" aria-hidden="true"></i> Linux</span>
+          <span class="skitag"><i class="devicon-github-original" aria-hidden="true"></i> GitHub Actions</span>
+        </div>
+      </div>
+      <div class="skigroup">
+        <div class="skig-title" data-i18n="skills-group-4">Web, Data &amp; Enterprise</div>
+        <div class="skitags">
+          <span class="skitag"><i class="devicon-laravel-original ico-laravel" aria-hidden="true"></i> Laravel</span>
+          <span class="skitag"><i class="devicon-django-plain" aria-hidden="true"></i> Django</span>
+          <span class="skitag"><i class="devicon-flask-original" aria-hidden="true"></i> Flask</span>
+          <span class="skitag"><i class="devicon-vuejs-plain ico-vue" aria-hidden="true"></i> Vue.js</span>
+          <span class="skitag"><i class="devicon-postgresql-plain colored" aria-hidden="true"></i> Postgres</span>
+          <span class="skitag"><i class="devicon-mysql-plain colored" aria-hidden="true"></i> MySQL</span>
+          <span class="skitag"><i class="devicon-salesforce-plain" aria-hidden="true"></i> Salesforce</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="resume" aria-labelledby="resume-heading">
+  <div class="sec-label reveal">
+    <span class="chapter-no" aria-hidden="true">05</span>
+    <h2 class="sec-label-tag" id="resume-heading" data-i18n="resume-label">Trayectoria</h2>
+    <div class="sec-label-line" aria-hidden="true"></div>
+  </div>
+
+  <div class="resume-tab-nav reveal" role="tablist" aria-label="Trayectoria profesional y académica">
+    <button type="button" class="rtab-btn active" id="rtab-btn-exp" role="tab" aria-selected="true" aria-controls="rtab-exp" data-rtab="exp"><i class="bi bi-briefcase-fill" aria-hidden="true"></i> <span data-i18n="resume-exp-title">Experiencia Laboral</span></button>
+    <button type="button" class="rtab-btn" id="rtab-btn-edu" role="tab" aria-selected="false" aria-controls="rtab-edu" data-rtab="edu"><i class="bi bi-mortarboard-fill" aria-hidden="true"></i> <span data-i18n="resume-edu-title">Educación</span></button>
+  </div>
+
+  <div class="resume-tab-content reveal">
+    <!-- Tab 1: Experiencia -->
+    <div class="rtab-pane active" id="rtab-exp" role="tabpanel" aria-labelledby="rtab-btn-exp">
+      <div class="tl">
+        <div class="tli">
+          <div class="tly" data-i18n="resume-date-0">2026 - Hoy</div>
+          <div class="tldo"></div>
+          <div>
+            <h3 class="tltit" data-i18n="resume-exp-0-title">Evaluador de Penetración</h3>
+            <div class="tlorg" data-i18n="resume-exp-0-org">Henkel · Suiza (Remoto · Jornada parcial)</div>
+            <p class="tldesc" data-i18n="resume-exp-0-desc">Pruebas de penetración ofensivas, auditorías de seguridad de redes y evaluación de vulnerabilidades en infraestructura corporativa.</p>
+          </div>
+        </div>
+        <div class="tli">
+          <div class="tly">2022 - 2025</div>
+          <div class="tldo"></div>
+          <div>
+            <h3 class="tltit" data-i18n="resume-exp-1-title">Chief Technology Officer (CTO)</h3>
+            <div class="tlorg" data-i18n="resume-exp-1-org">EXIA S.A.S - Energía Solar</div>
+            <p class="tldesc" data-i18n="resume-exp-1-desc">Liderazgo técnico en la integración de sensores IoT, monitoreo en tiempo real y automatización de procesos operativos.</p>
+          </div>
+        </div>
+        <div class="tli">
+          <div class="tly">2021 - 2024</div>
+          <div class="tldo"></div>
+          <div>
+            <h3 class="tltit" data-i18n="resume-exp-2-title">Associate Software Developer (QA &amp; Testing)</h3>
+            <div class="tlorg" data-i18n="resume-exp-2-org">Google (Filial / Extended Workforce)</div>
+            <p class="tldesc" data-i18n="resume-exp-2-desc">Desarrollo de software, aseguramiento de calidad (QA) y mejora de flujos de ingeniería en proyectos de alta escala.</p>
+          </div>
+        </div>
+        <div class="tli">
+          <div class="tly" data-i18n="resume-date-3">2020 - Hoy</div>
+          <div class="tldo"></div>
+          <div>
+            <h3 class="tltit" data-i18n="resume-exp-3-title">Consultoría en TI &amp; Automatización</h3>
+            <div class="tlorg" data-i18n="resume-exp-3-org">Independiente / Freelance</div>
+            <p class="tldesc" data-i18n="resume-exp-3-desc">Desarrollo de soluciones personalizadas en Python y arquitecturas web para clientes en diversos sectores.</p>
+          </div>
+        </div>
+        <div class="tli">
+          <div class="tly">2015 - 2016</div>
+          <div class="tldo"></div>
+          <div>
+            <h3 class="tltit" data-i18n="resume-exp-4-title">Asistente Administrativo</h3>
+            <div class="tlorg" data-i18n="resume-exp-4-org">Proyecto CIER NORTE</div>
+            <p class="tldesc" data-i18n="resume-exp-4-desc">Gestión administrativa y soporte operativo del proyecto.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tab 2: Educación -->
+    <div class="rtab-pane" id="rtab-edu" role="tabpanel" aria-labelledby="rtab-btn-edu" hidden>
+      <div class="tl">
+        <div class="tli">
+          <div class="tly" data-i18n="resume-edu-1-date">2024 - Hoy</div>
+          <div class="tldo"></div>
+          <div>
+            <h3 class="tltit" data-i18n="resume-edu-1-title">Máster en Inteligencia Artificial</h3>
+            <div class="tlorg" data-i18n="resume-edu-1-org">Universitat de Barcelona</div>
+            <p class="tldesc" data-i18n="resume-edu-1-desc">Especialización en modelos generativos, agentes autónomos y visión por computadora.</p>
+          </div>
+        </div>
+        <div class="tli">
+          <div class="tly">2017 - 2021</div>
+          <div class="tldo"></div>
+          <div>
+            <h3 class="tltit" data-i18n="resume-edu-2-title">Ingeniería en Sistemas</h3>
+            <div class="tlorg" data-i18n="resume-edu-2-org">Universidad Tecnológica de Bolívar</div>
+            <p class="tldesc" data-i18n="resume-edu-2-desc">Formación integral en algoritmos, arquitectura de software y gestión de proyectos tecnológicos.</p>
+          </div>
+        </div>
+        <div class="tli">
+          <div class="tly">2013 - 2017</div>
+          <div class="tldo"></div>
+          <div>
+            <h3 class="tltit" data-i18n="resume-edu-3-title">Tecnólogo en Sistemas</h3>
+            <div class="tlorg" data-i18n="resume-edu-3-org">Universidad Tecnológica de Bolívar</div>
+            <p class="tldesc" data-i18n="resume-edu-3-desc">Base tecnológica en programación, redes y fundamentos de sistemas.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="services" aria-labelledby="services-heading">
+  <div class="sec-label reveal">
+    <span class="chapter-no" aria-hidden="true">06</span>
+    <div class="sec-label-tag" id="services-heading" data-i18n="services-label">Servicios</div>
+    <div class="sec-label-line" aria-hidden="true"></div>
   </div>
   <h2 class="stit reveal" data-i18n="services-title">Lo que puedo <em>aportar</em></h2>
   <p class="stit-sub reveal d1" data-i18n="services-copy">Ingeniería de detección, seguridad en ecosistemas de IA y evaluación ofensiva respaldada por evidencia reproducible.</p>
@@ -1353,16 +1263,16 @@
   </div>
 </section>
 
-
-<section class="section" id="contact" aria-label="Contacto">
+<section class="section" id="contact" aria-labelledby="contact-heading">
   <div class="sec-label reveal">
-    <span class="sec-label-tag" data-i18n="contact-label">07 - Contacto</span>
-    <div class="sec-label-line"></div>
+    <span class="chapter-no" aria-hidden="true">07</span>
+    <div class="sec-label-tag" id="contact-heading" data-i18n="contact-label">Contacto</div>
+    <div class="sec-label-line" aria-hidden="true"></div>
   </div>
   <div class="con-grid">
     <div class="reveal">
-      <h2 class="con-cta" data-i18n="contact-title">¿Listo para <em>ejecutar?</em></h2>
-      <p class="con-body" data-i18n="contact-copy">Si buscas ingeniería de detección, investigación de amenazas, auditoría de agentes de IA o pentesting con evidencia reproducible, hablemos.</p>
+      <h2 class="con-cta" data-i18n="contact-title"><em>Hablemos</em></h2>
+      <p class="con-body" data-i18n="contact-copy">Estoy abierto a colaborar en investigación de amenazas, ingeniería de detección y seguridad de agentes de IA. Puedes escribirme en español o en inglés.</p>
       <div class="conlinks">
         <a class="clink" href="mailto:yared.henriquezb@gmail.com"><span class="cico"><i class="bi bi-envelope-at" aria-hidden="true"></i></span> yared.henriquezb@gmail.com</a>
         <a class="clink" href="https://www.linkedin.com/in/yared-dev" target="_blank" rel="noopener"><span class="cico"><i class="bi bi-linkedin" aria-hidden="true"></i></span> <span data-i18n="contact-cta-linkedin">Perfil en LinkedIn</span></a>
@@ -1371,8 +1281,8 @@
       </div>
     </div>
     <div class="contact-signal" id="contact-signal">
-      <h3 class="signal-title" data-i18n="contact-signal-title">Tu próxima idea.<br><em>La aseguramos y construimos.</em></h3>
-      <p class="signal-copy" data-i18n="contact-signal-copy">Detection Engineering, seguridad ofensiva e IA aplicada. Cuéntame qué quieres resolver.</p>
+      <h3 class="signal-title" data-i18n="contact-signal-title">Contacto directo</h3>
+      <p class="signal-copy" data-i18n="contact-signal-copy">Cuéntame en qué estás trabajando y dónde necesitas apoyo.</p>
       <div class="contact-scene" aria-hidden="true">
         <div class="signal-assembly">
           <div class="signal-sphere">
@@ -1389,7 +1299,7 @@
         </div>
         <span class="signal-node signal-node-api"><i class="bi bi-shield-lock"></i> <span>SEC</span></span>
         <span class="signal-node signal-node-ai"><i class="bi bi-cpu"></i> <span>AI</span></span>
-        <span class="signal-coordinate">10.39° N / 75.48° W</span>
+        <span class="signal-coordinate">10.39° N / 75.51° W</span>
         <span class="signal-caption">OFFENSE &gt; DETECT &gt; SHIP</span>
       </div>
       <a href="https://wa.me/573015185270" target="_blank" rel="noopener" class="signal-cta">
@@ -1408,18 +1318,17 @@
 </main>
 
 <footer>
-  <p>&copy; <span id="year"></span> <strong>Dev101x</strong>. <span data-i18n="footer-copy">Construido por</span> <strong>Yared Henriquez</strong> — <span data-i18n="footer-colombia">Detection Engineering &amp; AI Security · Cartagena, Colombia 🇨🇴</span></p>
+  <p>&copy; <span id="year"></span> <strong>Dev101x</strong>. <span data-i18n="footer-copy">Construido por</span> <strong>Yared Henriquez</strong> — <span data-i18n="footer-colombia">Detection Engineering &amp; AI Security · Cartagena, Colombia</span></p>
   <div class="fsoc">
     <a href="#about" data-i18n="nav-about">Sobre mí</a>
     <a href="research/" data-i18n="nav-research">Investigación</a>
     <a href="research/feed.xml">RSS</a>
-    <a href="#portfolio" data-i18n="nav-portfolio">Portafolio</a>
+    <a href="#portfolio" data-i18n="nav-portfolio">Proyectos</a>
     <a href="https://cursos.dev101x.online/" target="_blank" rel="noopener" data-i18n="footer-courses">Cursos</a>
     <a href="#contact" data-i18n="nav-contact">Contacto</a>
   </div>
 </footer>
 
-<a href="https://wa.me/573015185270" class="waf" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
 <button type="button" class="scroll-top" id="scrollTop" aria-label="Volver arriba"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
 
 <div id="certModal" class="fmodal" role="dialog" aria-modal="true" aria-labelledby="cmodal-title" aria-hidden="true">
@@ -1432,6 +1341,6 @@
   </div>
 </div>
 
-<script src="assets/js/main.js?v=21"></script>
+<script src="assets/js/main.js?v=23"></script>
 </body>
 </html>

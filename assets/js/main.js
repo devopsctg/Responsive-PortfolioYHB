@@ -27,38 +27,34 @@ document.addEventListener('DOMContentLoaded', () => {
     const translations = {
         es: {
             "skip-link": "Saltar al contenido",
+            "nav-hero": "Inicio",
             "nav-about": "Sobre mí",
             "nav-research": "Investigación",
             "nav-skills": "Habilidades",
             "nav-resume": "Trayectoria",
-            "nav-portfolio": "Portafolio",
+            "nav-portfolio": "Proyectos",
             "nav-services": "Servicios",
             "nav-contact": "Contacto",
-            "nav-cta": "Hablemos",
-            "hero-title-main": "Security Researcher",
-            "hero-title-sub": "Detection Engineering, seguridad ofensiva e IA aplicada",
-            "hero-copy": "Investigo cómo detectar amenazas y convierto los resultados en herramientas de código abierto. He contribuido a <strong>Microsoft Sentinel</strong>, <strong>LOLBAS</strong> y <strong>Atomic Red Team</strong>.",
+            "hero-copy": "Soy investigador de seguridad y trabajo como pentester en <strong>Henkel</strong>. Estudio amenazas en Windows y evalúo la seguridad de agentes de IA.",
             "hero-btn-research": "Ver investigaciones",
-            "hero-btn-portfolio": "Ver portafolio",
-            "hero-stat-exp": "PRs aceptados en código abierto",
-            "hero-stat-tech": "LOLBAS &middot; Atomic &middot; Sigma &middot; KQL &middot; EQL",
-            "hero-stat-time": "GitHub Colombia &middot; committers.top",
-            "about-label": "01 - Sobre mí",
+            "hero-btn-cv": "Descargar CV",
+            "hero-contributions": "Contribuciones",
+            "about-label": "Sobre mí",
             "chc-tag": "Noticias de Ciberseguridad",
             "chc-arrow": "Visitar",
-            "about-title": "De la explotación a la <em>detección verificada</em>",
-            "about-copy": "Soy <strong>Yared Henriquez (Dev101x / DevCop95)</strong>, investigador de seguridad especializado en <strong>Detection Engineering</strong> y <strong>Seguridad en IA Aplicada</strong>, radicado en Cartagena, Colombia. Reconocido en <strong>Microsoft MSRC Special Mentions (2027)</strong>, posicionado en el <strong>Top #15 de Colombia en GitHub</strong> (committers.top) y registrado en <strong>Open Source Colombia</strong>. Mi foco es traducir técnicas reales de evasión en estándares abiertos — con <strong>20+ PRs mergeados</strong> en <strong>ProjectDiscovery Nuclei</strong>, <strong>nih-at/libzip</strong>, <strong>LOLBAS</strong>, <strong>Microsoft Azure Sentinel</strong>, <strong>Red Canary Atomic Red Team</strong>, <strong>LOLRMM</strong> y <strong>Maigret</strong>, investigación defensiva citada por <strong>The Chinese University of Hong Kong (CUHK ITSC)</strong>, pentesting en <strong>Henkel</strong> y M.Sc. en Inteligencia Artificial (Universitat de Barcelona).",
-            "about-meta-role": "Especialidad",
-            "about-meta-role-v": "Detection &amp; AI Security",
-            "about-meta-city": "Ubicación",
-            "about-meta-city-v": "Cartagena, Colombia 🇨🇴",
-            "about-meta-rank": "Ranking Nacional",
-            "about-meta-rank-v": "Top #15 GitHub Colombia",
-            "about-meta-dir": "Directorio Oficial",
+            "about-title": "De la investigación a la <em>detección</em>",
+            "about-copy": "Soy <strong>Yared Henriquez</strong>. En GitHub firmo como <strong>DevCop95</strong> y en la comunidad de seguridad me conocen como <strong>Dev101x</strong>. Trabajo como pentester en Henkel y curso el máster en Inteligencia Artificial de la Universitat de Barcelona.",
+            "about-impact": "Me interesa qué señales quedan cuando una amenaza pasa inadvertida. He contribuido a Microsoft Sentinel, LOLBAS, Nuclei y libzip, entre otros proyectos. Mi trabajo con <strong>BDB-Guardian</strong> fue citado por el equipo de TI de la Universidad China de Hong Kong.",
+            "about-meta-role": "Código abierto",
+            "about-meta-role-v": "20+ PR aceptadas",
+            "about-meta-city": "Reconocimiento",
+            "about-meta-city-v": "Microsoft MSRC · 2027",
+            "about-meta-rank": "Actividad en GitHub",
+            "about-meta-rank-v": "Ranking de Colombia",
+            "about-meta-dir": "Comunidad",
             "about-meta-dir-v": "Open Source Colombia",
-            "research-label": "02 - Investigación &amp; Deep Dives",
-            "research-title": "Investigación técnica <em>de punta a punta</em>",
-            "research-intro": "Casos de estudio completos (en inglés) que conectan la anatomía del abuso en Windows con telemetría real, emulación segura y reglas verificadas en producción.",
+            "research-label": "Investigación destacada",
+            "research-method": "Cómo valido mis hallazgos",
             "research-pipe-1-title": "LOLBAS &amp; Win32",
             "research-pipe-1-sub": "Abuso nativo &amp; internals",
             "research-pipe-2-title": "Atomic Red Team",
@@ -67,17 +63,17 @@ document.addEventListener('DOMContentLoaded', () => {
             "research-pipe-3-sub": "Cobertura multi-SIEM portable",
             "research-pipe-4-title": "ADX &amp; CI Harnesses",
             "research-pipe-4-sub": "TP/FP medidos en laboratorio",
-            "research-1-title": "Windows OpenSSH Indirect Execution &amp; Pure-RE2 First-Match-Wins Bypass",
-            "research-1-copy": "Análisis comparativo entre <code>KnownHostsCommand</code> (pre-auth) y <code>PermitLocalCommand</code>/<code>LocalCommand</code> (Star Blizzard RedFlick), detección de configuraciones ocultas vía <code>-F</code>/<code>.ssh/config</code> por linaje de procesos hijos y autómata RE2 puro para KQL validado en 21 escenarios en Azure Data Explorer (mergeado en <strong>Azure-Sentinel #15693</strong>).",
-            "research-1-time": "9 min lectura",
+            "research-1-title": "Detección de ejecución indirecta con OpenSSH en Windows",
+            "research-1-copy": "Validé una consulta de Microsoft Sentinel con 21 casos en Azure Data Explorer. Identificó los 12 casos positivos y descartó los nueve controles.",
+            "research-1-time": "9 min de lectura",
             "research-2-stat": "Citado por CUHK ITSC",
-            "research-2-title": "Defender Disk-Exhaustion DoS (<code>fsutil.exe</code> / BigDiskBuster) &rarr; Multi-SIEM &amp; Kernel Handles",
-            "research-2-copy": "Desde llamadas NT nativas sin rastro CLI hasta <code>fsutil.exe file createnew</code>: arquitectura Win32 de <strong>BDB-Guardian</strong> (resolución de heap corruption <code>0xC0000374</code> en <code>RM_PROCESS_INFO</code> y deadlocks de pipes), emulación segura en Atomic Red Team #3439 y reglas aprobadas en SigmaHQ #6310 y Elastic #6946.",
-            "research-2-time": "10 min lectura",
-            "research-read-cta": "Leer Deep Dive",
-            "research-hub-cta": "Explorar Research Hub &amp; Matriz Upstream",
+            "research-2-title": "BigDiskBuster y el agotamiento de disco en Windows Defender",
+            "research-2-copy": "Desarrollé <strong>BDB-Guardian</strong> para identificar qué procesos ocupan el disco. La investigación dio lugar a contribuciones en LOLBAS y Atomic Red Team.",
+            "research-2-time": "10 min de lectura",
+            "research-read-cta": "Leer estudio",
+            "research-hub-cta": "Ver toda la investigación",
             "research-rss-cta": "Feed RSS",
-            "skills-label": "03 - Habilidades",
+            "skills-label": "Habilidades",
             "skills-title": "Stack técnico<br><em>y especialización</em>",
             "skills-copy": "Especializado en ingeniería de detección multiplataforma, emulación de adversarios y seguridad aplicada a sistemas de IA y agentes autónomos.",
             "skills-group-1": "Detection Engineering &amp; Threat Emulation",
@@ -85,7 +81,7 @@ document.addEventListener('DOMContentLoaded', () => {
             "skills-group-3": "Systems &amp; Security Engineering",
             "skills-group-4": "Web, Data &amp; Enterprise",
             "skills-win-internals": "Windows Internals",
-            "resume-label": "04 - Trayectoria",
+            "resume-label": "Trayectoria",
             "resume-exp-title": "Experiencia Laboral",
             "resume-date-0": "2026 - Hoy",
             "resume-date-3": "2020 - Hoy",
@@ -115,9 +111,8 @@ document.addEventListener('DOMContentLoaded', () => {
             "resume-edu-3-title": "<span class='text-bold'>Tecnólogo en Sistemas</span>",
             "resume-edu-3-org": "Universidad Tecnológica de Bolívar",
             "resume-edu-3-desc": "Base tecnológica en programación, redes y fundamentos de sistemas.",
-            "portfolio-label": "05 - Portafolio",
-            "portfolio-title": "Ingeniería &amp; <em>arsenal técnico</em>",
-            "portfolio-intro": "Contribuciones upstream, monitores defensivos, herramientas en Go/Python y laboratorios con código abierto.",
+            "portfolio-label": "Proyectos de código abierto",
+            "portfolio-more": "Ver repositorios",
             "portfolio-learning-title": "Formación y herramientas",
             "portfolio-recons-tag": "Reconocimiento pasivo · CLI",
             "portfolio-recons-copy": "Herramienta en Python para enumerar hostnames publicados en Shodan CTL. Funciona en Windows, Linux y Termux sin una API key de Shodan ni paquetes de terceros.",
@@ -133,56 +128,52 @@ document.addEventListener('DOMContentLoaded', () => {
             "cert-carousel-title": "Certificaciones &amp; Credenciales",
             "cert-tag-cert": "Certificación",
             "cert-tag-comp": "Complementario",
-            "deck-title-badge": "Project Showcase Deck",
+            "deck-details": "Detalle técnico",
+            "deck-screenshot": "Ver captura",
+            "deck-close": "Cerrar",
+            "deck-tech": "Tecnologías",
+            "deck-platform": "Plataforma",
+            "deck-coverage": "Cobertura",
+            "deck-format": "Formato",
+            "deck-distribution": "Distribución",
+            "deck-checks": "Pruebas",
+            "deck-automation": "Automatización",
+            "deck-environment": "Entorno",
+            "deck-local": "Contenedores locales",
+            "deck-to-tab": "Ir a",
+            "deck-tabs-label": "Proyectos destacados",
+            "deck-chart-label": "Calendario de contribuciones en GitHub",
             "deck-btn-prev": "Anterior",
             "deck-btn-next": "Siguiente",
-            "deck-tab-0": "Upstream Research",
+            "deck-tab-0": "Contribuciones",
             "deck-tab-1": "BugBounty",
             "deck-tab-2": "BDB-Guardian",
             "deck-tab-3": "pullgoscript",
             "deck-tab-4": "Pentest Lab",
             "deck-tab-5": "dev101_bot",
-            "deck-tab-6": "Social Proof",
-            "portfolio-security-title": "Security Research · Proyecto Estrella",
-            "portfolio-flagship-tag": "Bug Bounty Workspace · HackerOne",
+            "deck-tab-6": "Perfiles",
             "portfolio-flagship-copy": "Workspace completo de bug bounty para investigadores de HackerOne: enforcement de scope, pipeline automatizado de recon/vulnerabilidades con <strong>400+ herramientas</strong>, plantillas de reportes, watchlists de CVE/CWE y un lab local en VM. Construido para hunting disciplinado y ético.",
             "portfolio-flagship-cta": "Ver el repositorio",
-            "portfolio-proof-title": "Engineering Presence · Social Proof",
-            "portfolio-github-status": "GitHub Status",
-            "portfolio-github-cta": "Acceder al código",
-            "portfolio-trailhead-cta": "Ver perfil oficial",
-            "trailhead-rank-label": "Rango Actual",
-            "portfolio-bdb-header": "Kernel Handle Correlation · CUHK ITSC Cited",
-            "portfolio-bdb-tag": "Defensive Windows Monitor · PowerShell &amp; Win32/C#",
+            "portfolio-proof-title": "Actividad y credenciales",
+            "portfolio-github-cta": "Ver GitHub",
+            "portfolio-trailhead-cta": "Ver Trailhead",
+            "trailhead-rank-label": "Rango actual",
             "portfolio-bdb-copy": "Monitor defensivo para ataques DoS tipo BigDiskBuster contra actualizaciones de Windows Defender. Correlaciona handles abiertos sobre <code>MRT.exe</code> y el volumen <code>C:</code> bajo un mismo PID mediante Restart Manager y <code>NtQuerySystemInformation</code>, e incluye reglas portables en Sigma y MDE KQL.",
             "portfolio-bdb-cta": "Ver BDB-Guardian",
             "portfolio-bdb-report-cta": "Reporte de evidencia",
-            "portfolio-pullgo-header": "Systems Security Engineering · Go &amp; Assembly",
-            "portfolio-pullgo-tag": "Windows Audit &amp; Hardened Console · Go + Assembly",
             "portfolio-pullgo-copy": "Toolkit en Go y Assembly para auditoría headless de exposición de credenciales en Windows orientada a equipos Blue Team y CI, junto a una consola endurecida en <code>127.0.0.1</code> con pruebas de fuzzing sobre guardas <code>Host</code>/<code>Origin</code> y análisis estático con <code>gosec</code>.",
-            "portfolio-research-cta": "Ver investigaciones",
-            "portfolio-lolbas-title": "Upstream Security Research · Contribuciones Oficiales",
-            "portfolio-lolbas-project-tag": "Upstream Security Research · MITRE ATT&amp;CK T1685 · T1202 · T1059 · T1555.005 · T1219",
-            "portfolio-lolbas-project-title": "LOLBAS, Nuclei, libzip, Azure Sentinel, Atomic Red Team, LOLRMM &amp; Maigret",
-            "portfolio-lolbas-badge": "&bull; 20 PRs Upstream Mergeados",
+            "portfolio-research-cta": "Matriz de contribuciones",
+            "portfolio-lolbas-title": "20 contribuciones aceptadas en 7 proyectos",
+            "portfolio-details": "Detalle técnico y otras propuestas",
             "portfolio-lolbas-project-copy": "Veinte contribuciones upstream fusionadas en librerías críticas, herramientas y estándares de seguridad, junto al reconocimiento <strong>Microsoft MSRC Special Mention (2027)</strong>: <strong>nih-at/libzip (#678)</strong> endureciendo desbordamientos de enteros/seek en C (<code>UNSIGNED_PLUS_SIGNED_FITS_CAPPED</code> y <code>zip_source_window.c</code> con pruebas ASan/UBSan); <strong>ProjectDiscovery Nuclei (#8378, #8379)</strong> corrigiendo el motor Go de matchers; <strong>LOLBAS (#525, #532, #539)</strong> en <code>Fsutil.exe</code> (T1685) y <code>Ssh.exe</code> (T1202); <strong>Microsoft Azure-Sentinel (#15693)</strong> con la consulta KQL <code>SshIndirectCommandExecution.yaml</code>; <strong>Red Canary Atomic Red Team (#3433, #3439)</strong>; <strong>LOLRMM (#253)</strong>; y <strong>Maigret (&times;10)</strong> eliminando falsos positivos OSINT (incl. <code>#3629</code> ChaturBate). En revisión activa: <strong>AOMediaCodec/libavif #3518/#3520</strong>, <strong>Elastic #6946 (Approved &times;2)</strong>, <strong>SigmaHQ #6310/#6323 (Approved) &amp; #6585</strong>, <strong>Atomic #3504</strong> y <strong>NVIDIA/garak #2357</strong>.",
             "portfolio-msrc-cta": "MSRC Special Mention",
-            "portfolio-libzip-cta": "libzip (#678)",
-            "portfolio-nuclei-cta": "Nuclei (#8378, #8379)",
-            "portfolio-lolbas-cta-pr": "LOLBAS (#525, #532, #539)",
-            "portfolio-atomic-cta": "Atomic Red Team (#3433, #3439)",
             "portfolio-lolbas-cta-cuhk": "Alerta CUHK",
-            "portfolio-backend-title": "Threat Intelligence Pipeline · Serverless",
-            "portfolio-pentestlab-header": "Docker Security Lab · Multi-Stage Kill Chain",
-            "portfolio-pentestlab-tag": "Pro Lab Simulation · Docker &amp; Python",
             "portfolio-pentestlab-guide-cta": "Arquitectura &amp; Guía",
-            "portfolio-aprendeapi-title": "dev101x-pentest-lab: Multi-Stage Red Team Box",
             "portfolio-aprendeapi-copy": "Laboratorio autocontenido en Docker estilo Pro Lab para entrenamiento de seguridad ofensiva: encadena SQL Injection ciego en el perímetro, pivoteo hacia red interna aislada y escalada de privilegios vía binarios SUID en Linux, con validación de banderas en tiempo real.",
-            "portfolio-dev101-title": "dev101_bot + cYHBernews",
             "portfolio-dev101-copy": "Sistema que recopila y resume inteligencia de amenazas e IA con Python y Groq, automatizado con Cloudflare Workers y GitHub Actions. Distribuye las alertas a Telegram y alimenta <strong>cYHBernews</strong>.",
             "portfolio-dev101-demo": "Ver cYHBernews",
             "portfolio-backend-project-cta": "Explorar Código",
-            "services-label": "06 - Servicios",
+            "services-label": "Servicios",
             "services-title": "Lo que puedo <em>aportar</em>",
             "services-copy": "Ingeniería de detección, seguridad en ecosistemas de IA y evaluación ofensiva respaldada por evidencia reproducible.",
             "services-1-title": "Detection Engineering &amp; Threat Emulation",
@@ -191,29 +182,27 @@ document.addEventListener('DOMContentLoaded', () => {
             "services-2-desc": "Auditoría de agentes autónomos, servidores MCP y guardrails de LLMs, junto a pipelines de reconocimiento y respuesta en Python y Go.",
             "services-3-title": "Pentesting &amp; Security Engineering",
             "services-3-desc": "Pruebas de penetración en infraestructura, web y APIs, desarrollo de herramientas defensivas en Go/PowerShell y endurecimiento AppSec (OWASP).",
-            "contact-label": "07 - Contacto",
-            "contact-signal-title": "Tu próxima idea.<br><em>La aseguramos y construimos.</em>",
-            "contact-signal-copy": "Detection Engineering, seguridad ofensiva e IA aplicada. Cuéntame qué quieres resolver.",
+            "contact-label": "Contacto",
+            "contact-signal-title": "Contacto directo",
+            "contact-signal-copy": "Cuéntame en qué estás trabajando y dónde necesitas apoyo.",
             "contact-signal-cta": "Hablemos por WhatsApp",
             "contact-signal-note": "Conversación directa, sin formularios.",
-            "contact-title": "¿Listo para <em>ejecutar?</em>",
-            "contact-copy": "Si buscas ingeniería de detección, investigación de amenazas, auditoría de agentes de IA o pentesting con evidencia reproducible, hablemos.",
+            "contact-title": "<em>Hablemos</em>",
+            "contact-copy": "Estoy abierto a colaborar en investigación de amenazas, ingeniería de detección y seguridad de agentes de IA. Puedes escribirme en español o en inglés.",
             "contact-cta-linkedin": "Perfil en LinkedIn",
             "contact-cta-htb": "Perfil en Hack The Box",
             "contact-cta-cv": "CV en inglés (PDF)",
             "contact-status-focus-v": "Detection · OffSec · IA",
             "contact-status-mod-v": "Research / Consultoría",
-            "github-scroll-hint": "Desliza para ver meses",
-            "github-chart-header": "Contribuciones en GitHub",
             "github-chart-range": "Últimos 12 meses",
             "github-chart-total-label": "contribuciones",
             "github-stars": "estrellas",
             "github-followers": "Seguidores",
             "github-public-repos": "Repositorios públicos",
-            "github-metrics-note": "Fuente: API de GitHub &amp; committers.top Colombia. Un guion indica un dato no disponible.",
-            "github-rank-colombia": "Rank Colombia",
+            "github-metrics-note": "Datos de GitHub y committers.top Colombia.",
+            "github-rank-colombia": "Ranking Colombia",
             "footer-copy": "Construido por",
-            "footer-colombia": "Detection Engineering &amp; AI Security · Cartagena, Colombia 🇨🇴",
+            "footer-colombia": "Detection Engineering &amp; AI Security · Cartagena, Colombia",
             "footer-courses": "Cursos",
             "aria-lang": "Cambiar idioma a inglés",
             "aria-theme": "Cambiar tema de color",
@@ -227,38 +216,34 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         en: {
             "skip-link": "Skip to main content",
+            "nav-hero": "Home",
             "nav-about": "About me",
             "nav-research": "Research",
             "nav-skills": "Skills",
-            "nav-resume": "Resume",
-            "nav-portfolio": "Portfolio",
+            "nav-resume": "Experience",
+            "nav-portfolio": "Projects",
             "nav-services": "Services",
             "nav-contact": "Contact",
-            "nav-cta": "Let's Talk",
-            "hero-title-main": "Security Researcher",
-            "hero-title-sub": "Detection Engineering, offensive security &amp; applied AI",
-            "hero-copy": "I research how to detect threats and turn my findings into open-source tools. I’ve contributed to <strong>Microsoft Sentinel</strong>, <strong>LOLBAS</strong> and <strong>Atomic Red Team</strong>.",
-            "hero-btn-research": "Read Deep Dives",
-            "hero-btn-portfolio": "View Portfolio",
-            "hero-stat-exp": "merged upstream PRs",
-            "hero-stat-tech": "LOLBAS &middot; Atomic &middot; Sigma &middot; KQL &middot; EQL",
-            "hero-stat-time": "GitHub Colombia &middot; committers.top",
-            "about-label": "01 - About me",
+            "hero-copy": "I’m a security researcher and penetration tester at <strong>Henkel</strong>. I study threats to Windows systems and evaluate the security of AI agents.",
+            "hero-btn-research": "Explore research",
+            "hero-btn-cv": "Download CV",
+            "hero-contributions": "Contributions",
+            "about-label": "About me",
             "chc-tag": "Cybersecurity News",
             "chc-arrow": "Visit",
-            "about-title": "From exploitation to <em>verified detection</em>",
-            "about-copy": "I am <strong>Yared Henriquez (Dev101x / DevCop95)</strong>, a Security Researcher specializing in <strong>Detection Engineering</strong> and <strong>Applied AI Security</strong> based in Cartagena, Colombia. Recognized in <strong>Microsoft MSRC Special Mentions (2027)</strong>, ranked <strong>Top #15 nationwide in Colombia on GitHub</strong> (committers.top) and listed in <strong>Open Source Colombia</strong>. My work turns real-world evasion tradecraft into open standards — with <strong>20+ merged PRs</strong> in <strong>ProjectDiscovery Nuclei</strong>, <strong>nih-at/libzip</strong>, <strong>LOLBAS</strong>, <strong>Microsoft Azure Sentinel</strong>, <strong>Red Canary Atomic Red Team</strong>, <strong>LOLRMM</strong> and <strong>Maigret</strong>, defensive research cited by <strong>The Chinese University of Hong Kong (CUHK ITSC)</strong>, penetration testing at <strong>Henkel</strong>, and an M.Sc. in Artificial Intelligence (Universitat de Barcelona).",
-            "about-meta-role": "Specialty",
-            "about-meta-role-v": "Detection &amp; AI Security",
-            "about-meta-city": "Location",
-            "about-meta-city-v": "Cartagena, Colombia 🇨🇴",
-            "about-meta-rank": "National Rank",
-            "about-meta-rank-v": "Top #15 GitHub Colombia",
-            "about-meta-dir": "Official Directory",
+            "about-title": "From research to <em>detection</em>",
+            "about-copy": "I’m <strong>Yared Henriquez</strong>. I go by <strong>DevCop95</strong> on GitHub and <strong>Dev101x</strong> in the security community. I work as a penetration tester at Henkel and I’m pursuing a master’s in Artificial Intelligence at Universitat de Barcelona.",
+            "about-impact": "I’m interested in the signals a threat leaves behind when it goes unnoticed. I’ve contributed to Microsoft Sentinel, LOLBAS, Nuclei and libzip, among other projects. The IT team at the Chinese University of Hong Kong cited my work on <strong>BDB-Guardian</strong>.",
+            "about-meta-role": "Open source",
+            "about-meta-role-v": "20+ merged PRs",
+            "about-meta-city": "Recognition",
+            "about-meta-city-v": "Microsoft MSRC · 2027",
+            "about-meta-rank": "GitHub activity",
+            "about-meta-rank-v": "Colombia ranking",
+            "about-meta-dir": "Community",
             "about-meta-dir-v": "Open Source Colombia",
-            "research-label": "02 - Research &amp; Deep Dives",
-            "research-title": "End-to-end <em>technical research</em>",
-            "research-intro": "Long-form engineering write-ups connecting Windows abuse mechanics with real endpoint telemetry, safe emulation, and production-verified detections.",
+            "research-label": "Featured research",
+            "research-method": "How I validate my findings",
             "research-pipe-1-title": "LOLBAS &amp; Win32",
             "research-pipe-1-sub": "Native abuse &amp; internals",
             "research-pipe-2-title": "Atomic Red Team",
@@ -267,17 +252,17 @@ document.addEventListener('DOMContentLoaded', () => {
             "research-pipe-3-sub": "Portable multi-SIEM coverage",
             "research-pipe-4-title": "ADX &amp; CI Harnesses",
             "research-pipe-4-sub": "Lab-measured TP/FP rates",
-            "research-1-title": "Windows OpenSSH Indirect Execution &amp; Pure-RE2 First-Match-Wins Bypass",
-            "research-1-copy": "Side-by-side breakdown of pre-auth <code>KnownHostsCommand</code> vs. post-auth <code>PermitLocalCommand</code>/<code>LocalCommand</code> (Star Blizzard RedFlick), catching hidden <code>-F</code>/<code>.ssh/config</code> runs via child-process lineage, and a pure-RE2 KQL automaton validated across 21 ADX test cases (merged in <strong>Azure-Sentinel #15693</strong>).",
+            "research-1-title": "Detecting indirect execution with OpenSSH on Windows",
+            "research-1-copy": "I tested a Microsoft Sentinel query against 21 cases in Azure Data Explorer. It identified all 12 positive cases and ruled out the nine controls.",
             "research-1-time": "9 min read",
             "research-2-stat": "Cited by CUHK ITSC",
-            "research-2-title": "Defender Disk-Exhaustion DoS (<code>fsutil.exe</code> / BigDiskBuster) &rarr; Multi-SIEM &amp; Kernel Handles",
-            "research-2-copy": "Tracing native NT allocation vs. <code>fsutil.exe file createnew</code>: <strong>BDB-Guardian</strong> Win32 architecture (fixing <code>0xC0000374</code> heap corruption in <code>RM_PROCESS_INFO</code> and pipe deadlocks), safe emulation in Atomic Red Team #3439, and approved rules in SigmaHQ #6310 &amp; Elastic #6946.",
+            "research-2-title": "BigDiskBuster and disk exhaustion in Windows Defender",
+            "research-2-copy": "I built <strong>BDB-Guardian</strong> to identify which processes are using disk space. The research led to contributions to LOLBAS and Atomic Red Team.",
             "research-2-time": "10 min read",
-            "research-read-cta": "Read Deep Dive",
-            "research-hub-cta": "Explore Research Hub &amp; Upstream Matrix",
+            "research-read-cta": "Read case study",
+            "research-hub-cta": "View all research",
             "research-rss-cta": "RSS Feed",
-            "skills-label": "03 - Skills",
+            "skills-label": "Skills",
             "skills-title": "Tech Stack<br><em>&amp; specialization</em>",
             "skills-copy": "Focused on cross-SIEM detection engineering, adversary emulation, and security engineering for AI systems and autonomous agents.",
             "skills-group-1": "Detection Engineering &amp; Threat Emulation",
@@ -285,7 +270,7 @@ document.addEventListener('DOMContentLoaded', () => {
             "skills-group-3": "Systems &amp; Security Engineering",
             "skills-group-4": "Web, Data &amp; Enterprise",
             "skills-win-internals": "Windows Internals",
-            "resume-label": "04 - Resume",
+            "resume-label": "Experience",
             "resume-exp-title": "Work Experience",
             "resume-date-0": "2026 - Present",
             "resume-date-3": "2020 - Present",
@@ -315,9 +300,8 @@ document.addEventListener('DOMContentLoaded', () => {
             "resume-edu-3-title": "<span class='text-bold'>Systems Technologist</span>",
             "resume-edu-3-org": "Technological University of Bolivar",
             "resume-edu-3-desc": "Technological foundation in programming, networks, and systems fundamentals.",
-            "portfolio-label": "05 - Portfolio",
-            "portfolio-title": "Engineering &amp; <em>security arsenal</em>",
-            "portfolio-intro": "Upstream contributions, defensive monitors, Go/Python tooling, and open-source labs.",
+            "portfolio-label": "Open-source projects",
+            "portfolio-more": "Browse repositories",
             "portfolio-learning-title": "Learning and tools",
             "portfolio-recons-tag": "Passive reconnaissance · CLI",
             "portfolio-recons-copy": "A Python tool for enumerating hostnames published in Shodan CTL. Runs on Windows, Linux and Termux without a Shodan API key or third-party packages.",
@@ -333,56 +317,52 @@ document.addEventListener('DOMContentLoaded', () => {
             "cert-carousel-title": "Official Certifications &amp; Credentials",
             "cert-tag-cert": "Certification",
             "cert-tag-comp": "Complementary",
-            "deck-title-badge": "Project Showcase Deck",
+            "deck-details": "Technical details",
+            "deck-screenshot": "View screenshot",
+            "deck-close": "Close",
+            "deck-tech": "Technologies",
+            "deck-platform": "Platform",
+            "deck-coverage": "Coverage",
+            "deck-format": "Format",
+            "deck-distribution": "Delivery",
+            "deck-checks": "Testing",
+            "deck-automation": "Automation",
+            "deck-environment": "Environment",
+            "deck-local": "Local containers",
+            "deck-to-tab": "Go to",
+            "deck-tabs-label": "Featured projects",
+            "deck-chart-label": "GitHub contribution calendar",
             "deck-btn-prev": "Previous",
             "deck-btn-next": "Next",
-            "deck-tab-0": "Upstream Research",
+            "deck-tab-0": "Contributions",
             "deck-tab-1": "BugBounty",
             "deck-tab-2": "BDB-Guardian",
             "deck-tab-3": "pullgoscript",
             "deck-tab-4": "Pentest Lab",
             "deck-tab-5": "dev101_bot",
-            "deck-tab-6": "Social Proof",
-            "portfolio-security-title": "Security Research · Flagship",
-            "portfolio-flagship-tag": "Bug Bounty Workspace · HackerOne",
+            "deck-tab-6": "Profiles",
             "portfolio-flagship-copy": "A complete bug bounty workspace for HackerOne researchers: scope enforcement, an automated recon/vulnerability pipeline with <strong>400+ tools</strong>, report templates, CVE/CWE watchlists and a local VM practice lab. Built for disciplined, ethical hunting.",
             "portfolio-flagship-cta": "View the repository",
-            "portfolio-proof-title": "Engineering Presence · Social Proof",
-            "portfolio-github-status": "GitHub Status",
-            "portfolio-github-cta": "Access Code",
-            "portfolio-trailhead-cta": "View Official Profile",
-            "trailhead-rank-label": "Current Rank",
-            "portfolio-bdb-header": "Kernel Handle Correlation · CUHK ITSC Cited",
-            "portfolio-bdb-tag": "Defensive Windows Monitor · PowerShell &amp; Win32/C#",
+            "portfolio-proof-title": "Activity and credentials",
+            "portfolio-github-cta": "View GitHub",
+            "portfolio-trailhead-cta": "View Trailhead",
+            "trailhead-rank-label": "Current rank",
             "portfolio-bdb-copy": "Defensive monitor for BigDiskBuster-style DoS attacks against Windows Defender updates. Correlates open handles on <code>MRT.exe</code> and volume <code>C:</code> under the same PID via Restart Manager and <code>NtQuerySystemInformation</code>, plus portable Sigma &amp; MDE KQL rules.",
             "portfolio-bdb-cta": "View BDB-Guardian",
             "portfolio-bdb-report-cta": "Evidence Report",
-            "portfolio-pullgo-header": "Systems Security Engineering · Go &amp; Assembly",
-            "portfolio-pullgo-tag": "Windows Audit &amp; Hardened Console · Go + Assembly",
             "portfolio-pullgo-copy": "Go and Assembly toolkit for headless Windows credential-exposure auditing built for Blue Teams and CI, paired with a hardened <code>127.0.0.1</code> console protected by fuzz-tested <code>Host</code>/<code>Origin</code> guards and <code>gosec</code> static analysis.",
-            "portfolio-research-cta": "Read Deep Dives",
-            "portfolio-lolbas-title": "Upstream Security Research · Official Contributions",
-            "portfolio-lolbas-project-tag": "Upstream Security Research · MITRE ATT&amp;CK T1685 · T1202 · T1059 · T1555.005 · T1219",
-            "portfolio-lolbas-project-title": "LOLBAS, Nuclei, libzip, Azure Sentinel, Atomic Red Team, LOLRMM &amp; Maigret",
-            "portfolio-lolbas-badge": "&bull; 20 Upstream PRs Merged",
+            "portfolio-research-cta": "Contribution matrix",
+            "portfolio-lolbas-title": "20 merged contributions across 7 projects",
+            "portfolio-details": "Technical notes and other submissions",
             "portfolio-lolbas-project-copy": "Twenty upstream PRs merged across critical C/Go libraries, security tools &amp; detection standards, alongside <strong>Microsoft MSRC Special Mention (2027)</strong> recognition: <strong>nih-at/libzip (#678)</strong> hardening C integer/seek overflow bounds (<code>UNSIGNED_PLUS_SIGNED_FITS_CAPPED</code> &amp; <code>zip_source_window.c</code> verified under ASan/UBSan); <strong>ProjectDiscovery Nuclei (#8378, #8379)</strong> fixing Go core matcher logic; <strong>LOLBAS (#525, #532, #539)</strong> on <code>Fsutil.exe</code> (T1685) and <code>Ssh.exe</code> (T1202); <strong>Microsoft Azure-Sentinel (#15693)</strong> adding KQL hunting query <code>SshIndirectCommandExecution.yaml</code>; <strong>Red Canary Atomic Red Team (#3433, #3439)</strong>; <strong>LOLRMM (#253)</strong>; and <strong>Maigret (&times;10)</strong> eliminating OSINT false positives (incl. <code>#3629</code> ChaturBate). Active in review: <strong>AOMediaCodec/libavif #3518/#3520</strong>, <strong>Elastic #6946 (Approved &times;2)</strong>, <strong>SigmaHQ #6310/#6323 (Approved) &amp; #6585</strong>, <strong>Atomic #3504</strong>, and <strong>NVIDIA/garak #2357</strong>.",
             "portfolio-msrc-cta": "MSRC Special Mention",
-            "portfolio-libzip-cta": "libzip (#678)",
-            "portfolio-nuclei-cta": "Nuclei (#8378, #8379)",
-            "portfolio-lolbas-cta-pr": "LOLBAS (#525, #532, #539)",
-            "portfolio-atomic-cta": "Atomic Red Team (#3433, #3439)",
             "portfolio-lolbas-cta-cuhk": "CUHK Advisory",
-            "portfolio-backend-title": "Threat Intelligence Pipeline · Serverless",
-            "portfolio-pentestlab-header": "Docker Security Lab · Multi-Stage Kill Chain",
-            "portfolio-pentestlab-tag": "Pro Lab Simulation · Docker &amp; Python",
             "portfolio-pentestlab-guide-cta": "Lab Walkthrough",
-            "portfolio-aprendeapi-title": "dev101x-pentest-lab: Multi-Stage Red Team Box",
             "portfolio-aprendeapi-copy": "Self-contained Pro Lab-style Docker environment for offensive security training: chains perimeter blind SQL injection, internal network pivoting, and SUID privilege escalation with live server-side flag validation.",
-            "portfolio-dev101-title": "dev101_bot + cYHBernews",
             "portfolio-dev101-copy": "Automated cybersecurity &amp; AI threat-intelligence pipeline powered by Python and Groq, orchestrated with Cloudflare Workers and GitHub Actions, streaming alerts to Telegram and <strong>cYHBernews</strong>.",
             "portfolio-dev101-demo": "View cYHBernews",
             "portfolio-backend-project-cta": "Explore Code",
-            "services-label": "06 - Services",
+            "services-label": "Services",
             "services-title": "What I can <em>offer</em>",
             "services-copy": "Detection engineering, AI ecosystem security, and offensive assessments backed by reproducible evidence.",
             "services-1-title": "Detection Engineering &amp; Threat Emulation",
@@ -391,29 +371,27 @@ document.addEventListener('DOMContentLoaded', () => {
             "services-2-desc": "Security auditing for autonomous AI agents, MCP servers, and LLM guardrails, plus Python/Go reconnaissance and response pipelines.",
             "services-3-title": "Pentesting &amp; Security Engineering",
             "services-3-desc": "Infrastructure, web and API penetration testing, defensive tooling in Go/PowerShell, and OWASP AppSec hardening.",
-            "contact-label": "07 - Contact",
-            "contact-signal-title": "Your next idea.<br><em>Secured &amp; built.</em>",
-            "contact-signal-copy": "Detection Engineering, offensive security, and applied AI. Tell me what you want to solve.",
+            "contact-label": "Contact",
+            "contact-signal-title": "Direct contact",
+            "contact-signal-copy": "Tell me what you’re working on and where you need support.",
             "contact-signal-cta": "Let's talk on WhatsApp",
             "contact-signal-note": "A direct conversation. No forms.",
-            "contact-title": "Ready to <em>execute?</em>",
-            "contact-copy": "Whether you need detection engineering, threat research, AI agent auditing, or reproducible pentesting, let's talk.",
+            "contact-title": "<em>Get in touch</em>",
+            "contact-copy": "I’m open to collaborations in threat research, detection engineering and AI agent security. You can reach me in English or Spanish.",
             "contact-cta-linkedin": "LinkedIn profile",
             "contact-cta-htb": "Hack The Box profile",
             "contact-cta-cv": "English CV (PDF)",
             "contact-status-focus-v": "Detection · OffSec · AI",
             "contact-status-mod-v": "Research / Consulting",
-            "github-scroll-hint": "Swipe for months",
-            "github-chart-header": "GitHub Contributions",
             "github-chart-range": "Last 12 months",
             "github-chart-total-label": "contributions",
             "github-stars": "stars",
             "github-followers": "Followers",
             "github-public-repos": "Public repositories",
-            "github-metrics-note": "Source: GitHub API &amp; committers.top Colombia. A dash indicates unavailable data.",
-            "github-rank-colombia": "Colombia Rank",
+            "github-metrics-note": "Data from GitHub and committers.top Colombia.",
+            "github-rank-colombia": "Colombia rank",
             "footer-copy": "Built by",
-            "footer-colombia": "Detection Engineering &amp; AI Security · Cartagena, Colombia 🇨🇴",
+            "footer-colombia": "Detection Engineering &amp; AI Security · Cartagena, Colombia",
             "footer-courses": "Courses",
             "aria-lang": "Switch language to Spanish",
             "aria-theme": "Toggle color theme",
@@ -484,8 +462,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const updateAriaLocale = (lang) => {
         const t = translations[lang];
+        chart?.setAttribute('aria-label', t['deck-chart-label']);
+        document.getElementById('deckTabs')?.setAttribute('aria-label', t['deck-tabs-label']);
+        document.querySelectorAll('.deck-dot').forEach((dot, i) => {
+            dot.setAttribute('aria-label', t['deck-to-tab'] + ' ' + t['deck-tab-' + i]);
+        });
         langToggle?.setAttribute('aria-label', t['aria-lang']);
+        mobileLangToggle?.setAttribute('aria-label', t['aria-lang']);
         themeToggle?.setAttribute('aria-label', t['aria-theme']);
+        mobileThemeToggle?.setAttribute('aria-label', t['aria-theme']);
         hamburgerBtn?.setAttribute('aria-label', t['aria-menu-open']);
         mobileClose?.setAttribute('aria-label', t['aria-menu-close']);
         scrollTopBtn?.setAttribute('aria-label', t['aria-scroll-top']);
@@ -505,12 +490,6 @@ document.addEventListener('DOMContentLoaded', () => {
             const key = el.getAttribute('data-i18n');
             if (translations[lang][key]) el.innerHTML = translations[lang][key];
         });
-
-        const ghost = document.getElementById('scramble-ghost');
-        const target = document.getElementById('scramble-target');
-        const text = translations[lang]["hero-title-main"];
-        if (ghost) ghost.textContent = text;
-        if (target) target.textContent = text;
 
         const toggleLabel = lang === 'es' ? 'EN' : 'ES';
         if (langToggle) langToggle.textContent = toggleLabel;
@@ -652,7 +631,12 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         }
         if (scrollTopBtn) scrollTopBtn.classList.toggle('vis', winScroll > 420);
-        navLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + current));
+        navLinks.forEach(link => {
+            const active = link.getAttribute('href') === '#' + current;
+            link.classList.toggle('active', active);
+            if (active) link.setAttribute('aria-current', 'location');
+            else link.removeAttribute('aria-current');
+        });
     };
 
     const scheduleScrollUpdate = () => {
@@ -683,9 +667,9 @@ document.addEventListener('DOMContentLoaded', () => {
     // ─── THEME ────────────────────────────────────────────────────────────────
     const syncThemeIcon = () => {
         const dark = root.getAttribute('data-theme') === 'dark';
-        if (themeIcon) themeIcon.className = dark ? 'bi bi-sun-fill' : 'bi bi-moon-stars-fill';
+        if (themeIcon) themeIcon.className = dark ? 'bi bi-sun' : 'bi bi-moon-stars';
         const mobileThemeIcon = mobileThemeToggle?.querySelector('i');
-        if (mobileThemeIcon) mobileThemeIcon.className = dark ? 'bi bi-sun-fill' : 'bi bi-moon-stars-fill';
+        if (mobileThemeIcon) mobileThemeIcon.className = dark ? 'bi bi-sun' : 'bi bi-moon-stars';
         themeToggle?.setAttribute('aria-pressed', String(dark));
         mobileThemeToggle?.setAttribute('aria-pressed', String(dark));
     };
@@ -949,117 +933,7 @@ document.addEventListener('DOMContentLoaded', () => {
         document.querySelectorAll('.reveal').forEach(el => io.observe(el));
     }
 
-    // ─── STAT COUNTER ANIMATION ───────────────────────────────────────────────
-    const animateCounter = (el, target, suffix = '', duration = 700) => {
-        const start = performance.now();
-        const update = (now) => {
-            const elapsed = now - start;
-            const progress = Math.min(elapsed / duration, 1);
-            const eased = 1 - Math.pow(1 - progress, 3);
-            const current = Math.round(eased * target);
-            el.textContent = current + suffix;
-            if (progress < 1) requestAnimationFrame(update);
-        };
-        requestAnimationFrame(update);
-    };
-
-    const statsObserver = new IntersectionObserver(entries => {
-        entries.forEach(entry => {
-            if (!entry.isIntersecting) return;
-            const el = entry.target;
-            const raw = el.dataset.count;
-            if (!raw) return;
-            const num = parseFloat(raw);
-            const suffix = el.dataset.suffix || '';
-            if (reducedMotion) el.textContent = num + suffix;
-            else animateCounter(el, num, suffix);
-            statsObserver.unobserve(el);
-        });
-    }, { threshold: 0.5 });
-
-    document.querySelectorAll('[data-count]').forEach(el => statsObserver.observe(el));
-
-    // ─── MAGNETIC BUTTON EFFECT ───────────────────────────────────────────────
-    if (!window.matchMedia('(hover: none)').matches && !reducedMotion) {
-        document.querySelectorAll('.btn-solid, .btn-line, .ncta').forEach(btn => {
-            btn.addEventListener('mousemove', e => {
-                const rect = btn.getBoundingClientRect();
-                const x = e.clientX - rect.left - rect.width / 2;
-                const y = e.clientY - rect.top - rect.height / 2;
-                btn.style.transform = `translate(${x * 0.18}px, ${y * 0.24}px)`;
-            });
-            btn.addEventListener('mouseleave', () => {
-                btn.style.transform = '';
-            });
-        });
-    }
-
-    // ─── HERO TEXT SCRAMBLE ───────────────────────────────────────────────────
-    let scrambleRAF = null;
-    const runHeroScramble = () => {
-        const target = document.getElementById('scramble-target');
-        if (!target || reducedMotion) return;
-
-        if (scrambleRAF) cancelAnimationFrame(scrambleRAF);
-
-        const currentLang = root.lang === 'en' ? 'en' : 'es';
-        const originalText = translations[currentLang]["hero-title-main"];
-        const chars = '▓░▒█!<>-_[]{}=+*^?#';
-        const length = originalText.length;
-        const duration = 420;
-        const queue = [];
-
-        for (let i = 0; i < length; i++) {
-            const char = originalText[i];
-            const start = Math.random() * duration * 0.2;
-            const end = start + duration * (0.45 + Math.random() * 0.35);
-            queue.push({ char, start, end });
-        }
-
-        const nodes = Array.from({ length }, () => document.createElement('span'));
-        target.textContent = '';
-        const fragment = document.createDocumentFragment();
-        nodes.forEach(n => fragment.appendChild(n));
-        target.appendChild(fragment);
-
-        const startedAt = performance.now();
-        const tick = (now) => {
-            const elapsed = now - startedAt;
-            let complete = 0;
-
-            for (let i = 0; i < length; i++) {
-                const { char, start, end } = queue[i];
-                const node = nodes[i];
-
-                if (char === ' ') {
-                    complete++;
-                    node.textContent = ' ';
-                    node.style.cssText = '';
-                } else if (elapsed >= end) {
-                    complete++;
-                    node.textContent = char;
-                    node.style.cssText = '';
-                } else if (elapsed >= start) {
-                    const symbol = chars[Math.floor(Math.random() * chars.length)];
-                    const opacity = Math.random() > 0.5 ? 1 : 0.7;
-                    node.textContent = symbol;
-                    node.style.cssText = `color:#00ff41;text-shadow:0 0 10px #00ff41;opacity:${opacity}`;
-                } else {
-                    node.textContent = '░▒'[Math.floor(Math.random() * 2)];
-                    node.style.cssText = 'color:#00ff41;opacity:0.4';
-                }
-            }
-
-            if (complete < length) {
-                scrambleRAF = requestAnimationFrame(tick);
-            } else {
-                target.textContent = originalText;
-                scrambleRAF = null;
-            }
-        };
-        tick(startedAt);
-    };
-
+    // ─── LANGUAGE CONTROLS ────────────────────────────────────────────────────
     let lastMainToggleTime = 0;
     const handleMainLangToggle = (e) => {
         const now = Date.now();
@@ -1068,7 +942,6 @@ document.addEventListener('DOMContentLoaded', () => {
         const current = root.getAttribute('lang') || root.lang || 'es';
         const nextLang = current === 'es' ? 'en' : 'es';
         updateLanguage(nextLang);
-        runHeroScramble();
     };
 
     langToggle?.addEventListener('click', handleMainLangToggle);
@@ -1086,15 +959,6 @@ document.addEventListener('DOMContentLoaded', () => {
     // ─── INIT ─────────────────────────────────────────────────────────────────
     const yearEl = document.getElementById('year');
     if (yearEl) yearEl.textContent = new Date().getFullYear();
-
-    const initHeroAnimation = () => {
-        if (body.dataset.scrambleRun) return;
-        body.dataset.scrambleRun = "true";
-        const heroReveal = document.querySelector('#hero .reveal');
-        if (heroReveal) heroReveal.classList.add('in');
-        runHeroScramble();
-    };
-    initHeroAnimation();
 
     scrollTopBtn?.addEventListener('click', () => {
         window.scrollTo({ top: 0, behavior: reducedMotion ? 'auto' : 'smooth' });
@@ -1243,7 +1107,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 const dot = document.createElement('button');
                 dot.type = 'button';
                 dot.className = `deck-dot ${idx === 0 ? 'active' : ''}`;
-                dot.setAttribute('aria-label', `Slide ${idx + 1} / ${totalSlides}`);
+                const t = translations[root.lang];
+                dot.setAttribute('aria-label', t['deck-to-tab'] + ' ' + t['deck-tab-' + idx]);
                 dot.addEventListener('click', () => goToSlide(idx));
                 dotsContainer.appendChild(dot);
             });
@@ -1251,30 +1116,42 @@ document.addEventListener('DOMContentLoaded', () => {
 
         function goToSlide(index) {
             if (index < 0 || index >= totalSlides) return;
-
-            slides[currentIndex]?.classList.remove('active');
-            slides[currentIndex]?.setAttribute('hidden', '');
-            tabs[currentIndex]?.classList.remove('active');
-            tabs[currentIndex]?.setAttribute('aria-selected', 'false');
-
-            const dots = dotsContainer?.querySelectorAll('.deck-dot');
-            if (dots && dots[currentIndex]) dots[currentIndex].classList.remove('active');
-
             currentIndex = index;
 
-            slides[currentIndex]?.removeAttribute('hidden');
-            slides[currentIndex]?.classList.add('active');
-            tabs[currentIndex]?.classList.add('active');
-            tabs[currentIndex]?.setAttribute('aria-selected', 'true');
-            if (dots && dots[currentIndex]) dots[currentIndex].classList.add('active');
+            const dots = dotsContainer?.querySelectorAll('.deck-dot');
+            tabs.forEach((tab, i) => {
+                const active = i === index;
+                tab.classList.toggle('active', active);
+                tab.setAttribute('aria-selected', String(active));
+                tab.tabIndex = active ? 0 : -1;
+                slides[i].inert = !active;
+                slides[i].classList.toggle('active', active);
+                dots?.[i]?.classList.toggle('active', active);
+            });
 
-            if (counterCurrent) counterCurrent.textContent = currentIndex + 1;
-            if (prevBtn) prevBtn.disabled = currentIndex === 0;
-            if (nextBtn) nextBtn.disabled = currentIndex === totalSlides - 1;
+            // Only pan the tab strip if the selected label is clipped.
+            const strip = tabs[index].parentElement;
+            const { left, right } = tabs[index].getBoundingClientRect();
+            const bounds = strip.getBoundingClientRect();
+            const inset = parseFloat(getComputedStyle(strip).paddingLeft);
+            if (left < bounds.left + inset) strip.scrollLeft += left - bounds.left - inset;
+            else if (right > bounds.right - inset) strip.scrollLeft += right - bounds.right + inset;
 
-            recomputeScrollMetrics();
-            scheduleScrollUpdate();
+            if (counterCurrent) counterCurrent.textContent = index + 1;
+            if (prevBtn) prevBtn.disabled = index === 0;
+            if (nextBtn) nextBtn.disabled = index === totalSlides - 1;
         }
+
+        deck.querySelectorAll('.deck-more').forEach(button => {
+            const dialog = document.getElementById(button.getAttribute('aria-controls'));
+            button.addEventListener('click', () => dialog.showModal());
+            dialog.addEventListener('click', e => {
+                if (e.target !== dialog) return;
+                const rect = dialog.getBoundingClientRect();
+                if (e.clientX < rect.left || e.clientX > rect.right ||
+                    e.clientY < rect.top || e.clientY > rect.bottom) dialog.close();
+            });
+        });
 
         prevBtn?.addEventListener('click', () => goToSlide(currentIndex - 1));
         nextBtn?.addEventListener('click', () => goToSlide(currentIndex + 1));
@@ -1288,20 +1165,17 @@ document.addEventListener('DOMContentLoaded', () => {
 
         goToSlide(0);
 
-        document.addEventListener('keydown', (e) => {
-            if (certModal?.classList.contains('active')) return;
-            if (mobileMenu?.classList.contains('open')) return;
-            if (e.target instanceof Element && e.target.closest('input, textarea, select')) return;
-
-            const rect = deck.getBoundingClientRect();
-            const inViewport = rect.top < window.innerHeight && rect.bottom > 0;
-            if (!inViewport) return;
-
-            if (e.key === 'ArrowLeft') {
-                goToSlide(currentIndex - 1);
-            } else if (e.key === 'ArrowRight') {
-                goToSlide(currentIndex + 1);
-            }
+        deck.querySelector('[role="tablist"]').addEventListener('keydown', (e) => {
+            const target = {
+                ArrowLeft: (currentIndex + totalSlides - 1) % totalSlides,
+                ArrowRight: (currentIndex + 1) % totalSlides,
+                Home: 0,
+                End: totalSlides - 1
+            }[e.key];
+            if (target === undefined) return;
+            e.preventDefault();
+            goToSlide(target);
+            tabs[target].focus({ preventScroll: true });
         });
     })();
 
