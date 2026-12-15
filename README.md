@@ -66,7 +66,7 @@ Responsive-PortfolioYHB/
     ├── img/                                    ← Assets WebP/PNG optimizados + OG cards (1200×630)
     └── docs/
         ├── CV_yared_Henriquez.en.html          ← Fuente del CV en inglés
-        ├── CV_yared_Henriquez.pdf              ← Versión PDF publicada (A4, 2 páginas)
+        ├── CV_yared_Henriquez.pdf              ← CV descargable (1 página A4)
         ├── Mythical.pdf                        ← Certificado HTB Mini Pro Labs: Mythical
         └── Puppet.pdf                          ← Certificado HTB Mini Pro Labs: Puppet
 ```
@@ -79,13 +79,15 @@ Desde la raíz del proyecto, ejecuta `python -m http.server 8000 --bind 127.0.0.
 
 ## CV en inglés
 
-La fuente editable es `assets/docs/CV_yared_Henriquez.en.html`, autocontenida y sin dependencias de red. El enlace de contacto abre `assets/docs/CV_yared_Henriquez.pdf`.
+La fuente editable es `assets/docs/CV_yared_Henriquez.en.html`, autocontenida y sin dependencias de red. La portada y la sección de contacto enlazan a `assets/docs/CV_yared_Henriquez.pdf`.
 
-Para regenerar el PDF con Chrome headless respetando las 2 páginas A4:
+Este comando regenera el PDF de una página A4 con Chrome desde la raíz del proyecto.
 
 ```powershell
 & "C:\Program Files\Google\Chrome\Application\chrome.exe" --headless=new --disable-gpu --no-pdf-header-footer --print-to-pdf="assets\docs\CV_yared_Henriquez.pdf" "file:///$(Resolve-Path assets/docs/CV_yared_Henriquez.en.html)"
 ```
+
+Después de regenerarlo, actualiza `?v=` en los dos enlaces al CV de `index.html` con los primeros 12 caracteres del SHA-256 del PDF en minúsculas. Así se evita que el navegador reutilice una descarga anterior.
 
 ---
 
