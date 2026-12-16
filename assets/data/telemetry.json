@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T16:48:02Z",
+  "generated_at": "2026-12-16T21:40:51Z",
   "github": {
     "followers": 171,
     "public_repos": 39,
     "bugbounty_lab101_stars": 597
   },
   "contributions": {
-    "total_last_year": 3216,
+    "total_last_year": 3222,
     "days": [
       {
         "date": "2025-12-14",
@@ -1840,12 +1840,12 @@
       },
       {
         "date": "2026-12-15",
-        "count": 19,
-        "level": 2
+        "count": 21,
+        "level": 3
       },
       {
         "date": "2026-12-16",
-        "count": 5,
+        "count": 9,
         "level": 1
       }
     ]
@@ -1892,6 +1892,14 @@
       "state": "closed",
       "merged": true
     },
+    "soxoj/maigret#3759": {
+      "state": "closed",
+      "merged": true
+    },
+    "soxoj/maigret#3760": {
+      "state": "closed",
+      "merged": true
+    },
     "elastic/detection-rules#6946": {
       "state": "open",
       "merged": false,
@@ -1925,6 +1933,14 @@
       "merged": true
     },
     "nih-at/libzip#678": {
+      "state": "closed",
+      "merged": true
+    },
+    "AeneasVerif/kraken#372": {
+      "state": "closed",
+      "merged": true
+    },
+    "AeneasVerif/kraken#373": {
       "state": "closed",
       "merged": true
     },

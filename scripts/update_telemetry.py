@@ -33,6 +33,8 @@ TRACKED_PRS = [
     "soxoj/maigret#3513",
     "soxoj/maigret#3514",
     "soxoj/maigret#3629",
+    "soxoj/maigret#3759",
+    "soxoj/maigret#3760",
     "elastic/detection-rules#6946",
     "SigmaHQ/sigma#6310",
     "SigmaHQ/sigma#6323",
@@ -41,6 +43,8 @@ TRACKED_PRS = [
     "projectdiscovery/nuclei#8378",
     "projectdiscovery/nuclei#8379",
     "nih-at/libzip#678",
+    "AeneasVerif/kraken#372",
+    "AeneasVerif/kraken#373",
     "NVIDIA/garak#2357",
 ]
 
