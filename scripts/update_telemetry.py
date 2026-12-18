@@ -42,9 +42,11 @@ TRACKED_PRS = [
     "Azure/Azure-Sentinel#15693",
     "projectdiscovery/nuclei#8378",
     "projectdiscovery/nuclei#8379",
+    "projectdiscovery/nuclei#8880",
     "nih-at/libzip#678",
     "AeneasVerif/kraken#372",
     "AeneasVerif/kraken#373",
+    "jaredpalmer/kev#312",
     "NVIDIA/garak#2357",
 ]
 

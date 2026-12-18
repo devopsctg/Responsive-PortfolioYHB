@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T12:32:36Z",
+  "generated_at": "2026-12-18T04:53:33Z",
   "github": {
-    "followers": 171,
+    "followers": 172,
     "public_repos": 39,
-    "bugbounty_lab101_stars": 598
+    "bugbounty_lab101_stars": 603
   },
   "contributions": {
-    "total_last_year": 3230,
+    "total_last_year": 3244,
     "days": [
       {
         "date": "2025-12-14",
@@ -1850,8 +1850,13 @@
       },
       {
         "date": "2026-12-17",
-        "count": 4,
-        "level": 1
+        "count": 18,
+        "level": 2
+      },
+      {
+        "date": "2026-12-18",
+        "count": 0,
+        "level": 0
       }
     ]
   },
@@ -1936,6 +1941,10 @@
       "state": "closed",
       "merged": true
     },
+    "projectdiscovery/nuclei#8880": {
+      "state": "closed",
+      "merged": true
+    },
     "nih-at/libzip#678": {
       "state": "closed",
       "merged": true
@@ -1945,6 +1954,10 @@
       "merged": true
     },
     "AeneasVerif/kraken#373": {
+      "state": "closed",
+      "merged": true
+    },
+    "jaredpalmer/kev#312": {
       "state": "closed",
       "merged": true
     },

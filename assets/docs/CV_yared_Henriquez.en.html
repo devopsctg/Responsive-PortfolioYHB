@@ -209,14 +209,14 @@
           to detect suspicious OpenSSH activity on Windows. In <a href="https://dev101x.online/research/windows-openssh-indirect-execution/#adx-validation">21&nbsp;simulated&nbsp;cases</a>,
           it flagged all 12 threats and none of the 9 benign events.</li>
         <li>Built <a href="https://github.com/DevCop95/BDB-Guardian"><strong>BDB-Guardian</strong></a> to identify Windows processes
-          that exhaust disk space. The Chinese University of Hong Kong cited the tool in a
-          <a href="https://www.itsc.cuhk.edu.hk/en/all-it/information-security/information-security-alerts/microsoft-denial-of-service-vulnerability-bigdiskbuster-cve-unknown/">security advisory</a>.</li>
-        <li>Fixed pattern matching in
+          that exhaust disk space (cited by <a href="https://www.itsc.cuhk.edu.hk/en/all-it/information-security/information-security-alerts/microsoft-denial-of-service-vulnerability-bigdiskbuster-cve-unknown/">CUHK ITSC</a>),
+          and merged an EQL rule in <a href="https://github.com/elastic/detection-rules/pull/6946"><strong>Elastic Security</strong></a>.</li>
+        <li>Fixed matchers &amp; auth scoping in
           <a href="https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged">Nuclei</a> (Go),
-          hardened integer checks in <a href="https://github.com/nih-at/libzip/pull/678">libzip</a> (C), and added
-          AVX-512/SDE fuzzing &amp; AT&amp;T fixes in
-          <a href="https://github.com/AeneasVerif/kraken/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged">Kraken</a> (Lean&nbsp;4) &mdash;
-          among <strong>24 pull requests</strong> merged across eight projects.</li>
+          integer checks in <a href="https://github.com/nih-at/libzip/pull/678">libzip</a> (C), x64 fuzzing in
+          <a href="https://github.com/AeneasVerif/kraken/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged">Kraken</a> (Lean&nbsp;4),
+          and HTTP limits in <a href="https://github.com/jaredpalmer/kev/pull/312">Kev</a> (Python) &mdash;
+          <strong>27 pull requests</strong> merged across ten projects.</li>
       </ul>
     </section>
 

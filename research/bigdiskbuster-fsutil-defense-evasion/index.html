@@ -41,7 +41,7 @@
         "mainEntityOfPage": "https://dev101x.online/research/bigdiskbuster-fsutil-defense-evasion/",
         "image": "https://dev101x.online/assets/img/og-research-bigdiskbuster.jpg?v=dd513403c7b4",
         "datePublished": "2026-11-20",
-        "dateModified": "2026-11-22",
+        "dateModified": "2026-12-17",
         "author": {
           "@type": "Person",
           "name": "Yared Henriquez",
@@ -124,7 +124,7 @@
 <div class="rkicker" data-i18n="bdb-art-kicker"><i aria-hidden="true" class="bi bi-hdd-stack"></i> Deep Dive 02 · Defense Evasion Engineering</div>
 <h1 class="rtitle" data-i18n="bdb-art-title">From Defender Disk-Exhaustion DoS (<code>fsutil.exe</code> / <em>BigDiskBuster</em>) to Multi-SIEM &amp; Kernel-Handle Detection</h1>
 <p class="rlead" data-i18n="bdb-lead">
-        Disk-space starvation against Microsoft Defender updates (<code>ERROR_DISK_FULL</code> / <code>0x80070070</code>) silently freezes platform and signature updates while keeping Defender services superficially nominal. This case study traces how a single threat model became a 5-stage defensive ecosystem—from Win32 kernel-handle correlation in <strong>BDB-Guardian</strong> (formally cited by <strong>CUHK ITSC</strong>) to merged documentation in <strong>LOLBAS</strong>, safe adversary emulation in <strong>Red Canary Atomic Red Team</strong>, and approved detections in <strong>SigmaHQ</strong> and <strong>Elastic Security</strong>.
+        Disk-space starvation against Microsoft Defender updates (<code>ERROR_DISK_FULL</code> / <code>0x80070070</code>) silently freezes platform and signature updates while keeping Defender services superficially nominal. This case study traces how a single threat model became a 5-stage defensive ecosystem—from Win32 kernel-handle correlation in <strong>BDB-Guardian</strong> (formally cited by <strong>CUHK ITSC</strong>) to merged documentation in <strong>LOLBAS</strong>, safe adversary emulation in <strong>Red Canary Atomic Red Team</strong>, a merged EQL rule in <strong>Elastic Security</strong>, and approved coverage in <strong>SigmaHQ</strong>.
       </p>
 <div class="rmeta-row">
 <span class="rmeta-pill accent" data-i18n="bdb-meta-mitre"><i aria-hidden="true" class="bi bi-shield-exclamation"></i> MITRE ATT&amp;CK: T1685 · T1562.001</span>
@@ -157,7 +157,7 @@
 <a class="pipe-node" data-pr="elastic/detection-rules#6946" href="https://github.com/elastic/detection-rules/pull/6946" rel="noopener" target="_blank">
 <span class="pipe-stage" data-i18n="pipe-bdb-s5-stage">05 · Process EQL</span>
 <span class="pipe-title" data-i18n="pipe-bdb-s5-title">Elastic #6946</span>
-<span class="pipe-status status-approved" data-i18n="pipe-bdb-s5-status"><i aria-hidden="true" class="bi bi-patch-check-fill"></i> Approved (×2)</span>
+<span class="pipe-status status-merged" data-i18n="pipe-bdb-s5-status"><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Merged &amp; Live</span>
 </a>
 </div>
 </header>
@@ -208,7 +208,7 @@
 <!-- Middle: 3 Detection Layers -->
 <rect class="rdiag-box" height="62" rx="10" width="356" x="284" y="16"></rect>
 <text class="rdiag-kicker" x="300" y="37">Layer 1 · Process Creation (EQL)</text>
-<text class="rdiag-title" x="300" y="55">Elastic Security #6946 (Approved ×2)</text>
+<text class="rdiag-title" x="300" y="55">Elastic Security #6946 (Merged)</text>
 <text class="rdiag-sub" x="300" y="69">Catches Variant B via fsutil.exe + OriginalFileName</text>
 <rect class="rdiag-box" height="62" rx="10" width="356" x="284" y="100"></rect>
 <text class="rdiag-kicker" x="300" y="121">Layer 2 · File Creation (Sysmon EID 11)</text>
@@ -398,7 +398,7 @@ detection:
     condition: selection and not 1 of filter_main_* and not 1 of filter_optional_*
 level: medium</code></pre>
 </div>
-<h3 data-i18n="bdb-s4-h3-elastic" id="elastic-eql">Elastic Security EQL Rule — <code>elastic/detection-rules #6946</code> (Approved ×2)</h3>
+<h3 data-i18n="bdb-s4-h3-elastic" id="elastic-eql">Elastic Security EQL Rule — <code>elastic/detection-rules #6946</code> (Merged)</h3>
 <p data-i18n="bdb-s4-p-elastic">
             For the LOLBin variant, <a href="https://github.com/elastic/detection-rules/pull/6946" rel="noopener" target="_blank"><code>elastic/detection-rules #6946</code></a> detects <code>fsutil.exe file createnew</code> across Elastic Defend, Microsoft Defender XDR, CrowdStrike, SentinelOne, Sysmon, and Windows Security Event Logs, resilient to binary renaming via <code>?process.pe.original_file_name</code>:
           </p>
@@ -441,7 +441,7 @@ level: medium</code></pre>
 <a class="artifact-card" href="https://github.com/elastic/detection-rules/pull/6946" rel="noopener" target="_blank">
 <span class="artifact-kind" data-i18n="art-bdb-k4">Elastic EQL</span>
 <strong class="artifact-title">suspicious_file_creation_fsutil</strong>
-<span class="artifact-meta" data-i18n="art-bdb-m4">Elastic #6946 (Approved ×2)</span>
+<span class="artifact-meta" data-i18n="art-bdb-m4">Elastic #6946 (Merged)</span>
 </a>
 </div>
 </section>
@@ -453,7 +453,7 @@ level: medium</code></pre>
 <li data-i18n="bdb-ref-3"><a href="https://lolbas-project.github.io/lolbas/Binaries/Fsutil/" rel="noopener" target="_blank">LOLBAS Project — Official <code>Fsutil.exe</code> Documentation</a> (<a href="https://github.com/LOLBAS-Project/LOLBAS/pull/525" rel="noopener" target="_blank">PR #525, Merged</a>)</li>
 <li data-i18n="bdb-ref-4"><a href="https://atomicredteam.io/docs/atomics/T1685" rel="noopener" target="_blank">Red Canary Atomic Red Team — T1685 Test #79</a> (<a href="https://github.com/redcanaryco/atomic-red-team/pull/3439" rel="noopener" target="_blank">PR #3439, Merged</a>)</li>
 <li data-i18n="bdb-ref-5"><a href="https://github.com/SigmaHQ/sigma/pull/6310" rel="noopener" target="_blank">SigmaHQ/sigma #6310 — Potential BigDiskBuster-Like Buster-File Creation in TEMP (Approved)</a></li>
-<li data-i18n="bdb-ref-6"><a href="https://github.com/elastic/detection-rules/pull/6946" rel="noopener" target="_blank">elastic/detection-rules #6946 — Suspicious File Creation with Fsutil (Approved ×2)</a></li>
+<li data-i18n="bdb-ref-6"><a href="https://github.com/elastic/detection-rules/pull/6946" rel="noopener" target="_blank">elastic/detection-rules #6946 — Suspicious File Creation with Fsutil (Merged)</a></li>
 <li data-i18n="bdb-ref-7"><a href="https://www.levelblue.com/blogs/spiderlabs-blog/filling-the-well-nightmare-eclipses-bigdiskbuster-and-the-defender-update-that-never-lands" rel="noopener" target="_blank">LevelBlue SpiderLabs — Filling the Well: BigDiskBuster and the Defender Update That Never Lands</a></li>
 <li data-i18n="bdb-ref-8"><a href="https://github.com/MSNightmare/BigDiskBuster" rel="noopener" target="_blank">MSNightmare/BigDiskBuster (Original Threat Research PoC)</a></li>
 </ul>

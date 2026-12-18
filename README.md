@@ -21,7 +21,7 @@
 | # | Sección | Contenido |
 |---|---------|-----------|
 | 01 | Investigación | Casos de estudio, metodología de validación, archivo de investigación y RSS |
-| 02 | Proyectos | Contribuciones en ocho repositorios, proyectos propios, perfiles, certificaciones y tecnologías |
+| 02 | Proyectos | Contribuciones en diez repositorios, proyectos propios, perfiles, certificaciones y tecnologías |
 | 03 | Sobre mí | Perfil, reconocimiento de Microsoft MSRC, clasificación de GitHub Colombia y comunidad de código abierto |
 | 04 | Habilidades | Detección de amenazas, seguridad de IA, sistemas y desarrollo web |
 | 05 | Trayectoria | Experiencia profesional y formación universitaria |
