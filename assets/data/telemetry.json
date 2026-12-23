@@ -1946,10 +1946,13 @@
       "state": "closed",
       "merged": true
     },
+    "jaredpalmer/kev#316": {
+      "state": "closed",
+      "merged": true
+    },
     "NVIDIA/garak#2357": {
-      "state": "open",
-      "merged": false,
-      "approvals": 0
+      "state": "closed",
+      "merged": true
     }
   }
 }

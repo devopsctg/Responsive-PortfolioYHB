@@ -112,7 +112,7 @@
 </div>
 <div aria-label="Research impact summary" class="rkpi-grid">
 <div class="rkpi-card">
-<div class="rkpi-val" id="kpiMergedCount">27</div>
+<div class="rkpi-val" id="kpiMergedCount">29</div>
 <div class="rkpi-lbl" data-i18n="kpi-merged-lbl">Merged Upstream PRs</div>
 </div>
 <div class="rkpi-card">
@@ -120,7 +120,7 @@
 <div class="rkpi-lbl" data-i18n="kpi-approved-lbl">Approved Detections</div>
 </div>
 <div class="rkpi-card">
-<div class="rkpi-val" id="kpiReviewCount">3</div>
+<div class="rkpi-val" id="kpiReviewCount">2</div>
 <div class="rkpi-lbl" data-i18n="kpi-review-lbl">Active PRs in Review</div>
 </div>
 <div class="rkpi-card">
@@ -264,14 +264,14 @@
 </div>
 <div class="matrix-toolbar">
 <div aria-label="Filter PRs by status" class="matrix-filters" role="group">
-<button aria-pressed="true" class="mfilt-btn active" data-filter="all" type="button">All (<span class="mfilt-count">21</span>)</button>
-<button aria-pressed="false" class="mfilt-btn" data-filter="merged" type="button">Merged (<span class="mfilt-count">16</span>)</button>
+<button aria-pressed="true" class="mfilt-btn active" data-filter="all" type="button">All (<span class="mfilt-count">22</span>)</button>
+<button aria-pressed="false" class="mfilt-btn" data-filter="merged" type="button">Merged (<span class="mfilt-count">18</span>)</button>
 <button aria-pressed="false" class="mfilt-btn" data-filter="approved" type="button">Approved (<span class="mfilt-count">2</span>)</button>
-<button aria-pressed="false" class="mfilt-btn" data-filter="review" type="button">In Review (<span class="mfilt-count">3</span>)</button>
+<button aria-pressed="false" class="mfilt-btn" data-filter="review" type="button">In Review (<span class="mfilt-count">2</span>)</button>
 </div>
 <div class="matrix-search-wrap">
 <input aria-label="Filter upstream matrix" class="matrix-search" id="matrixSearch" placeholder="Filter repo, T-code, Sigma, KQL..." type="search"/>
-<span class="matrix-meta" id="matrixCount">Showing 21 / 21</span>
+<span class="matrix-meta" id="matrixCount">Showing 22 / 22</span>
 </div>
 </div>
 <div class="table-wrap">
@@ -399,11 +399,17 @@
 <td data-i18n="matrix-r21-scope">Bound HTTP request bodies (<code>413</code> / <code>KEV_MAX_BODY_BYTES</code>) before JSON parsing or tokenization</td>
 <td><span class="pipe-status status-merged" data-i18n="matrix-status-merged"><i aria-hidden="true" class="bi bi-check-circle-fill"></i> MERGED</span></td>
 </tr>
-<tr data-pr="NVIDIA/garak#2357" data-status="review">
+<tr data-pr="jaredpalmer/kev#316" data-status="merged">
+<td><a href="https://github.com/jaredpalmer/kev/pull/316" rel="noopener" target="_blank">jaredpalmer/kev #316</a></td>
+<td data-i18n="matrix-r21-dom">LLM Serving Security (Python / ASGI)</td>
+<td data-i18n="matrix-r22-scope">Limit pending requests and move tokenization off the event loop</td>
+<td><span class="pipe-status status-merged" data-i18n="matrix-status-merged"><i aria-hidden="true" class="bi bi-check-circle-fill"></i> MERGED</span></td>
+</tr>
+<tr data-pr="NVIDIA/garak#2357" data-status="merged">
 <td><a href="https://github.com/NVIDIA/garak/pull/2357" rel="noopener" target="_blank">NVIDIA/garak #2357</a></td>
 <td data-i18n="matrix-r13-dom">AI Red Teaming Engineering</td>
 <td data-i18n="matrix-r13-scope">Prevent duplicate attachment payload in NVMultimodal</td>
-<td><span class="pipe-status status-review" data-i18n="matrix-status-review"><i aria-hidden="true" class="bi bi-hourglass-split"></i> IN REVIEW</span></td>
+<td><span class="pipe-status status-merged" data-i18n="matrix-status-merged"><i aria-hidden="true" class="bi bi-check-circle-fill"></i> MERGED</span></td>
 </tr>
 <tr data-pr="redcanaryco/atomic-red-team#3504" data-status="review">
 <td><a href="https://github.com/redcanaryco/atomic-red-team/pull/3504" rel="noopener" target="_blank">redcanaryco/atomic-red-team #3504</a></td>
@@ -427,6 +433,6 @@
 </footer>
 <button aria-label="Back to top" class="scroll-top" data-i18n-aria="btn-back-to-top" id="scrollTop" type="button"><i aria-hidden="true" class="bi bi-arrow-up"></i></button>
 <div aria-live="polite" class="sr-only" id="researchLiveRegion"></div>
-<script src="research.js?v=4"></script>
+<script src="research.js?v=5"></script>
 </body>
 </html>

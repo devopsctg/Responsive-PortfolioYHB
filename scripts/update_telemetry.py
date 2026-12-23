@@ -47,6 +47,7 @@ TRACKED_PRS = [
     "AeneasVerif/kraken#372",
     "AeneasVerif/kraken#373",
     "jaredpalmer/kev#312",
+    "jaredpalmer/kev#316",
     "NVIDIA/garak#2357",
 ]
 

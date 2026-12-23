@@ -234,6 +234,14 @@ nav.scrolled {
   font-size: clamp(1.32rem, 2.1vw, 2rem);
   letter-spacing: -.027em; font-weight: 550; line-height: 1.25;
 }
+.hero-msrc {
+  display: inline-flex; align-items: center; gap: .46rem;
+  max-width: 100%; margin-top: .95rem; color: var(--ink);
+  font: 600 clamp(.88rem, 1.15vw, 1rem)/1.4 var(--fh);
+}
+.hero-msrc .bi-award { font-size: 1.3em; color: var(--accent); }
+.hero-msrc .bi-arrow-up-right { font-size: .82em; }
+.hero-msrc:is(:hover, :focus-visible) span { text-decoration: underline; text-underline-offset: .2em; }
 .hero-copy {
   max-width: min(49vw, 35rem);
   margin-top: 1.25rem;
