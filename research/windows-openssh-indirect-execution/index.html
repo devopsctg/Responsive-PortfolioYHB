@@ -392,8 +392,8 @@ tags:
     - attack.t1202
     - attack.t1218
 detection:
-    selection_cli_args:
-        - CommandLine|contains: 'ProxyCommand'
+    selection_cli_flags:
+        - CommandLine|contains: 'ProxyCommand='
         - CommandLine|contains|all:
               - 'PermitLocalCommand=yes'
               - ' LocalCommand'
