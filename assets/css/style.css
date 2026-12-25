@@ -239,7 +239,8 @@ nav.scrolled {
   max-width: 100%; margin-top: .95rem; color: var(--ink);
   font: 600 clamp(.88rem, 1.15vw, 1rem)/1.4 var(--fh);
 }
-.hero-msrc .bi-award { font-size: 1.3em; color: var(--accent); }
+.hero-msrc + .hero-msrc { margin-top: .4rem; }
+.hero-msrc :is(.bi-award, .bi-shield-check) { font-size: 1.3em; color: var(--accent); }
 .hero-msrc .bi-arrow-up-right { font-size: .82em; }
 .hero-msrc:is(:hover, :focus-visible) span { text-decoration: underline; text-underline-offset: .2em; }
 .hero-copy {

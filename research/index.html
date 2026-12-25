@@ -112,7 +112,7 @@
 </div>
 <div aria-label="Research impact summary" class="rkpi-grid">
 <div class="rkpi-card">
-<div class="rkpi-val" id="kpiMergedCount">29</div>
+<div class="rkpi-val" id="kpiMergedCount">33</div>
 <div class="rkpi-lbl" data-i18n="kpi-merged-lbl">Merged Upstream PRs</div>
 </div>
 <div class="rkpi-card">
@@ -264,14 +264,14 @@
 </div>
 <div class="matrix-toolbar">
 <div aria-label="Filter PRs by status" class="matrix-filters" role="group">
-<button aria-pressed="true" class="mfilt-btn active" data-filter="all" type="button">All (<span class="mfilt-count">22</span>)</button>
-<button aria-pressed="false" class="mfilt-btn" data-filter="merged" type="button">Merged (<span class="mfilt-count">18</span>)</button>
+<button aria-pressed="true" class="mfilt-btn active" data-filter="all" type="button">All (<span class="mfilt-count">26</span>)</button>
+<button aria-pressed="false" class="mfilt-btn" data-filter="merged" type="button">Merged (<span class="mfilt-count">22</span>)</button>
 <button aria-pressed="false" class="mfilt-btn" data-filter="approved" type="button">Approved (<span class="mfilt-count">2</span>)</button>
 <button aria-pressed="false" class="mfilt-btn" data-filter="review" type="button">In Review (<span class="mfilt-count">2</span>)</button>
 </div>
 <div class="matrix-search-wrap">
 <input aria-label="Filter upstream matrix" class="matrix-search" id="matrixSearch" placeholder="Filter repo, T-code, Sigma, KQL..." type="search"/>
-<span class="matrix-meta" id="matrixCount">Showing 22 / 22</span>
+<span class="matrix-meta" id="matrixCount">Showing 26 / 26</span>
 </div>
 </div>
 <div class="table-wrap">
@@ -285,6 +285,24 @@
 </tr>
 </thead>
 <tbody>
+<tr data-pr="OWASP/wstg#1900" data-status="merged">
+<td><a href="https://github.com/OWASP/wstg/pull/1900" rel="noopener" target="_blank">OWASP/wstg #1900</a></td>
+<td data-i18n="matrix-r24-dom">Web Security Testing Guide</td>
+<td data-i18n="matrix-r24-scope">SSRF filter bypasses: IPv6, parser differentials, redirects and DNS rebinding (WSTG-INJT-23)</td>
+<td><span class="pipe-status status-merged" data-i18n="matrix-status-merged"><i aria-hidden="true" class="bi bi-check-circle-fill"></i> MERGED</span></td>
+</tr>
+<tr data-pr="OWASP/wstg#1901" data-status="merged">
+<td><a href="https://github.com/OWASP/wstg/pull/1901" rel="noopener" target="_blank">OWASP/wstg #1901</a></td>
+<td data-i18n="matrix-r24-dom">Web Security Testing Guide</td>
+<td data-i18n="matrix-r25-scope">Soft 404s, SPA fallbacks and HTTP 200 bot challenges in account enumeration (WSTG-IDNT-04)</td>
+<td><span class="pipe-status status-merged" data-i18n="matrix-status-merged"><i aria-hidden="true" class="bi bi-check-circle-fill"></i> MERGED</span></td>
+</tr>
+<tr data-pr="OWASP/wstg#1907" data-status="merged">
+<td><a href="https://github.com/OWASP/wstg/pull/1907" rel="noopener" target="_blank">OWASP/wstg #1907</a></td>
+<td data-i18n="matrix-r24-dom">Web Security Testing Guide</td>
+<td data-i18n="matrix-r26-scope">Listed in the guide's Authors</td>
+<td><span class="pipe-status status-merged" data-i18n="matrix-status-merged"><i aria-hidden="true" class="bi bi-check-circle-fill"></i> MERGED</span></td>
+</tr>
 <tr data-pr="LOLBAS-Project/LOLBAS#525" data-status="merged">
 <td><a href="https://github.com/LOLBAS-Project/LOLBAS/pull/525" rel="noopener" target="_blank">LOLBAS-Project/LOLBAS #525</a></td>
 <td data-i18n="matrix-r1-dom">Living-Off-The-Land Docs</td>
@@ -405,6 +423,12 @@
 <td data-i18n="matrix-r22-scope">Limit pending requests and move tokenization off the event loop</td>
 <td><span class="pipe-status status-merged" data-i18n="matrix-status-merged"><i aria-hidden="true" class="bi bi-check-circle-fill"></i> MERGED</span></td>
 </tr>
+<tr data-pr="jaredpalmer/kev#321" data-status="merged">
+<td><a href="https://github.com/jaredpalmer/kev/pull/321" rel="noopener" target="_blank">jaredpalmer/kev #321</a></td>
+<td data-i18n="matrix-r21-dom">LLM Serving Security (Python / ASGI)</td>
+<td data-i18n="matrix-r23-scope">Fail queued requests that have not started with <code>503</code> during shutdown</td>
+<td><span class="pipe-status status-merged" data-i18n="matrix-status-merged"><i aria-hidden="true" class="bi bi-check-circle-fill"></i> MERGED</span></td>
+</tr>
 <tr data-pr="NVIDIA/garak#2357" data-status="merged">
 <td><a href="https://github.com/NVIDIA/garak/pull/2357" rel="noopener" target="_blank">NVIDIA/garak #2357</a></td>
 <td data-i18n="matrix-r13-dom">AI Red Teaming Engineering</td>
@@ -433,6 +457,6 @@
 </footer>
 <button aria-label="Back to top" class="scroll-top" data-i18n-aria="btn-back-to-top" id="scrollTop" type="button"><i aria-hidden="true" class="bi bi-arrow-up"></i></button>
 <div aria-live="polite" class="sr-only" id="researchLiveRegion"></div>
-<script src="research.js?v=5"></script>
+<script src="research.js?v=6"></script>
 </body>
 </html>
