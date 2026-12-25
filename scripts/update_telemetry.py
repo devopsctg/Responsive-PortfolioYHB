@@ -48,7 +48,11 @@ TRACKED_PRS = [
     "AeneasVerif/kraken#373",
     "jaredpalmer/kev#312",
     "jaredpalmer/kev#316",
+    "jaredpalmer/kev#321",
     "NVIDIA/garak#2357",
+    "OWASP/wstg#1900",
+    "OWASP/wstg#1901",
+    "OWASP/wstg#1907",
 ]
 
 

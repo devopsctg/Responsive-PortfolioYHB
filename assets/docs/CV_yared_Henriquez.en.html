@@ -176,6 +176,10 @@
         break-inside: avoid;
       }
 
+      li + li {
+        margin-top: 1.8mm;
+      }
+
       h2 {
         break-after: avoid;
       }
@@ -211,11 +215,13 @@
         <li>Built <a href="https://github.com/DevCop95/BDB-Guardian"><strong>BDB-Guardian</strong></a> to identify Windows processes
           that exhaust disk space (cited by <a href="https://www.itsc.cuhk.edu.hk/en/all-it/information-security/information-security-alerts/microsoft-denial-of-service-vulnerability-bigdiskbuster-cve-unknown/">CUHK ITSC</a>),
           and merged an EQL rule in <a href="https://github.com/elastic/detection-rules/pull/6946"><strong>Elastic Security</strong></a>.</li>
-        <li>Contributed <strong>29 merged pull requests across 11 projects</strong>. Fixed duplicate attachments in
-          <a href="https://github.com/NVIDIA/garak/pull/2357">NVIDIA garak</a> and added
+        <li>Listed author of the <a href="https://wstg.owasp.org/latest/01-About/"><strong>OWASP Web Security Testing Guide</strong></a>
+          (<a href="https://github.com/OWASP/wstg/pull/1900">SSRF</a>, <a href="https://github.com/OWASP/wstg/pull/1901">account enumeration</a>).</li>
+        <li>Contributed <strong>33 merged pull requests across 12 projects</strong>, including
+          <a href="https://github.com/NVIDIA/garak/pull/2357">NVIDIA garak</a>,
           <a href="https://github.com/jaredpalmer/kev/pull/312">HTTP limits</a> and
-          <a href="https://github.com/jaredpalmer/kev/pull/316">bounded request queues</a> to Kev.
-          Other work includes <a href="https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged">Nuclei</a> auth fixes,
+          <a href="https://github.com/jaredpalmer/kev/pull/316">request queues</a> in Kev,
+          <a href="https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged">Nuclei</a> auth fixes,
           <a href="https://github.com/nih-at/libzip/pull/678">libzip</a> integer checks and
           <a href="https://github.com/AeneasVerif/kraken/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged">Kraken</a> x64 fuzzing.</li>
       </ul>

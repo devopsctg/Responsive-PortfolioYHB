@@ -1955,7 +1955,23 @@
       "state": "closed",
       "merged": true
     },
+    "jaredpalmer/kev#321": {
+      "state": "closed",
+      "merged": true
+    },
     "NVIDIA/garak#2357": {
+      "state": "closed",
+      "merged": true
+    },
+    "OWASP/wstg#1900": {
+      "state": "closed",
+      "merged": true
+    },
+    "OWASP/wstg#1901": {
+      "state": "closed",
+      "merged": true
+    },
+    "OWASP/wstg#1907": {
       "state": "closed",
       "merged": true
     }
