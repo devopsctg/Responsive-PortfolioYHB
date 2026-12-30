@@ -176,8 +176,16 @@
         break-inside: avoid;
       }
 
-      li + li {
-        margin-top: 1.8mm;
+      li + li, .entry + .entry, .skills p + p {
+        margin-top: 1.6mm;
+      }
+
+      article + article {
+        margin-top: 3.1mm;
+      }
+
+      section {
+        margin-top: 4.8mm;
       }
 
       h2 {
@@ -216,8 +224,9 @@
           that exhaust disk space (cited by <a href="https://www.itsc.cuhk.edu.hk/en/all-it/information-security/information-security-alerts/microsoft-denial-of-service-vulnerability-bigdiskbuster-cve-unknown/">CUHK ITSC</a>),
           and merged an EQL rule in <a href="https://github.com/elastic/detection-rules/pull/6946"><strong>Elastic Security</strong></a>.</li>
         <li>Listed author of the <a href="https://wstg.owasp.org/latest/01-About/"><strong>OWASP Web Security Testing Guide</strong></a>
-          (<a href="https://github.com/OWASP/wstg/pull/1900">SSRF</a>, <a href="https://github.com/OWASP/wstg/pull/1901">account enumeration</a>).</li>
-        <li>Contributed <strong>33 merged pull requests across 12 projects</strong>, including
+          (<a href="https://wstg.owasp.org/latest/16-API_Testing/13-JSON-RPC_and_MCP/">JSON-RPC/MCP</a>,
+          <a href="https://github.com/OWASP/wstg/pull/1900">SSRF</a>, <a href="https://github.com/OWASP/wstg/pull/1901">account enumeration</a>).</li>
+        <li>Contributed <strong>35 merged pull requests across 12 projects</strong>, including
           <a href="https://github.com/NVIDIA/garak/pull/2357">NVIDIA garak</a>,
           <a href="https://github.com/jaredpalmer/kev/pull/312">HTTP limits</a> and
           <a href="https://github.com/jaredpalmer/kev/pull/316">request queues</a> in Kev,

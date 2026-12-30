@@ -112,7 +112,7 @@
 </div>
 <div aria-label="Research impact summary" class="rkpi-grid">
 <div class="rkpi-card">
-<div class="rkpi-val" id="kpiMergedCount">33</div>
+<div class="rkpi-val" id="kpiMergedCount">35</div>
 <div class="rkpi-lbl" data-i18n="kpi-merged-lbl">Merged Upstream PRs</div>
 </div>
 <div class="rkpi-card">
@@ -260,18 +260,18 @@
 <section aria-label="Upstream Traceability Matrix" class="matrix-section" id="contributions">
 <div class="matrix-header">
 <div class="rkicker" data-i18n="matrix-kicker"><i aria-hidden="true" class="bi bi-table"></i> Upstream Traceability Matrix</div>
-<span class="sync-pill" data-i18n="matrix-sync-pill" id="telemetrySyncBadge">Snapshot: 2026-12-17</span>
+<span class="sync-pill" data-i18n="matrix-sync-pill" id="telemetrySyncBadge">Snapshot: 2026-12-30</span>
 </div>
 <div class="matrix-toolbar">
 <div aria-label="Filter PRs by status" class="matrix-filters" role="group">
-<button aria-pressed="true" class="mfilt-btn active" data-filter="all" type="button">All (<span class="mfilt-count">26</span>)</button>
-<button aria-pressed="false" class="mfilt-btn" data-filter="merged" type="button">Merged (<span class="mfilt-count">22</span>)</button>
+<button aria-pressed="true" class="mfilt-btn active" data-filter="all" type="button">All (<span class="mfilt-count">28</span>)</button>
+<button aria-pressed="false" class="mfilt-btn" data-filter="merged" type="button">Merged (<span class="mfilt-count">24</span>)</button>
 <button aria-pressed="false" class="mfilt-btn" data-filter="approved" type="button">Approved (<span class="mfilt-count">2</span>)</button>
 <button aria-pressed="false" class="mfilt-btn" data-filter="review" type="button">In Review (<span class="mfilt-count">2</span>)</button>
 </div>
 <div class="matrix-search-wrap">
 <input aria-label="Filter upstream matrix" class="matrix-search" id="matrixSearch" placeholder="Filter repo, T-code, Sigma, KQL..." type="search"/>
-<span class="matrix-meta" id="matrixCount">Showing 26 / 26</span>
+<span class="matrix-meta" id="matrixCount">Showing 28 / 28</span>
 </div>
 </div>
 <div class="table-wrap">
@@ -303,6 +303,12 @@
 <td data-i18n="matrix-r26-scope">Listed in the guide's Authors</td>
 <td><span class="pipe-status status-merged" data-i18n="matrix-status-merged"><i aria-hidden="true" class="bi bi-check-circle-fill"></i> MERGED</span></td>
 </tr>
+<tr data-pr="OWASP/wstg#1911" data-status="merged">
+<td><a href="https://github.com/OWASP/wstg/pull/1911" rel="noopener" target="_blank">OWASP/wstg #1911</a></td>
+<td data-i18n="matrix-r24-dom">Web Security Testing Guide</td>
+<td data-i18n="matrix-r27-scope">Authored JSON-RPC 2.0 &amp; HTTP-based MCP test case (WSTG-APIT-13)</td>
+<td><span class="pipe-status status-merged" data-i18n="matrix-status-merged"><i aria-hidden="true" class="bi bi-check-circle-fill"></i> MERGED</span></td>
+</tr>
 <tr data-pr="LOLBAS-Project/LOLBAS#525" data-status="merged">
 <td><a href="https://github.com/LOLBAS-Project/LOLBAS/pull/525" rel="noopener" target="_blank">LOLBAS-Project/LOLBAS #525</a></td>
 <td data-i18n="matrix-r1-dom">Living-Off-The-Land Docs</td>
@@ -319,6 +325,12 @@
 <td><a href="https://github.com/LOLBAS-Project/LOLBAS/pull/532" rel="noopener" target="_blank">LOLBAS-Project/LOLBAS #532</a></td>
 <td data-i18n="matrix-r3-dom">Living-Off-The-Land Docs</td>
 <td data-i18n="matrix-r3-scope"><code>Ssh.exe</code> <code>PermitLocalCommand=yes</code> (T1202)</td>
+<td><span class="pipe-status status-merged" data-i18n="matrix-status-merged"><i aria-hidden="true" class="bi bi-check-circle-fill"></i> MERGED</span></td>
+</tr>
+<tr data-pr="LOLBAS-Project/LOLBAS#558" data-status="merged">
+<td><a href="https://github.com/LOLBAS-Project/LOLBAS/pull/558" rel="noopener" target="_blank">LOLBAS-Project/LOLBAS #558</a></td>
+<td data-i18n="matrix-r1-dom">Living-Off-The-Land Docs</td>
+<td data-i18n="matrix-r28-scope"><code>Scp.exe</code> / <code>Sftp.exe</code> pre-auth <code>KnownHostsCommand</code> &amp; <code>sftp -S</code> direct spawn (T1202)</td>
 <td><span class="pipe-status status-merged" data-i18n="matrix-status-merged"><i aria-hidden="true" class="bi bi-check-circle-fill"></i> MERGED</span></td>
 </tr>
 <tr data-pr="redcanaryco/atomic-red-team#3433" data-status="merged">
@@ -457,6 +469,6 @@
 </footer>
 <button aria-label="Back to top" class="scroll-top" data-i18n-aria="btn-back-to-top" id="scrollTop" type="button"><i aria-hidden="true" class="bi bi-arrow-up"></i></button>
 <div aria-live="polite" class="sr-only" id="researchLiveRegion"></div>
-<script src="research.js?v=6"></script>
+<script src="research.js?v=7"></script>
 </body>
 </html>
