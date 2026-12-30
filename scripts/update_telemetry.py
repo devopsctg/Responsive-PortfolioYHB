@@ -26,6 +26,7 @@ TRACKED_PRS = [
     "LOLBAS-Project/LOLBAS#525",
     "LOLBAS-Project/LOLBAS#532",
     "LOLBAS-Project/LOLBAS#539",
+    "LOLBAS-Project/LOLBAS#558",
     "redcanaryco/atomic-red-team#3433",
     "redcanaryco/atomic-red-team#3439",
     "redcanaryco/atomic-red-team#3504",
@@ -53,6 +54,7 @@ TRACKED_PRS = [
     "OWASP/wstg#1900",
     "OWASP/wstg#1901",
     "OWASP/wstg#1907",
+    "OWASP/wstg#1911",
 ]
 
 
